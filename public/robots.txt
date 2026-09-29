@@ -1,0 +1,20 @@
+# robots.txt for lake-maps.us
+User-agent: *
+Allow: /
+Allow: /lake/
+Allow: /lakes/
+Allow: /largest-lakes/
+Allow: /deepest-lakes/
+Allow: /lake-maps/
+Allow: /lake-fishing/
+Allow: /lake-boating/
+Allow: /lake-camping/
+Allow: /lake-comparisons/
+
+# Block internal search query parameters to protect crawl budget
+Disallow: /*?*
+Disallow: /api/
+Disallow: /_dev/
+
+# XML Sitemap
+Sitemap: https://lake-maps.us/sitemap.xml

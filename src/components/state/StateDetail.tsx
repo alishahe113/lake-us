@@ -1,0 +1,285 @@
+import React, { useState } from 'react';
+import {
+  MapPin,
+  Waves,
+  Ruler,
+  Compass,
+  ArrowRight,
+  Filter,
+  CheckCircle2,
+  ExternalLink,
+  Search
+} from 'lucide-react';
+import { StateData, Lake } from '../../types/lake';
+import { StateMap } from '../map/StateMap';
+import { getLakeWaterConditions } from '../../utils/waterConditions';
+
+interface StateDetailProps {
+  state: StateData;
+  lakes: Lake[];
+  onNavigate: (path: string) => void;
+}
+
+export const StateDetail: React.FC<StateDetailProps> = ({ state, lakes, onNavigate }) => {
+  const [searchTerm, setSearchTerm] = useState('');
+  const [sortOption, setSortOption] = useState<'area' | 'depth' | 'name'>('area');
+
+  // Filter and sort lakes in this state
+  const filteredLakes = lakes
+    .filter(l => l.name.toLowerCase().includes(searchTerm.toLowerCase()) || l.county.toLowerCase().includes(searchTerm.toLowerCase()))
+    .sort((a, b) => {
+      if (sortOption === 'area') return b.surfaceArea - a.surfaceArea;
+      if (sortOption === 'depth') return b.maximumDepth - a.maximumDepth;
+      return a.name.localeCompare(b.name);
+    });
+
+  const largestLake = lakes.length > 0 ? [...lakes].sort((a, b) => b.surfaceArea - a.surfaceArea)[0] : null;
+  const deepestLake = lakes.length > 0 ? [...lakes].sort((a, b) => b.maximumDepth - a.maximumDepth)[0] : null;
+
+  return (
+    <div className="min-h-screen bg-slate-950 text-slate-100 pb-20">
+      
+      {/* State Hero */}
+      <section className="border-b border-slate-800 bg-gradient-to-b from-slate-900 via-slate-950 to-slate-950 pt-8 pb-12">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+          
+          <div className="flex items-center gap-2 mb-3 text-xs font-semibold text-cyan-400">
+            <span className="px-2.5 py-1 rounded-full bg-cyan-950 border border-cyan-800 uppercase tracking-wider">
+              {state.region} Region
+            </span>
+            <span className="text-slate-600">•</span>
+            <span className="text-slate-400">State Capital: {state.capital}</span>
+          </div>
+
+          <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
+            Lakes in {state.name}
+          </h1>
+
+          <p className="mt-3 text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed">
+            {state.description} Explore interactive maps, depths, surface areas, public boat ramps, and fishing spots for lakes across {state.name}.
+          </p>
+
+          {/* Quick State Water Summary Bar */}
+          <div className="grid grid-cols-2 sm:grid-cols-4 gap-3 mt-8">
+            <div className="bg-slate-900/90 border border-slate-800 p-4 rounded-xl">
+              <div className="text-xs text-slate-400 mb-1">Estimated Water Bodies</div>
+              <div className="text-xl font-bold text-white">
+                {state.lakeCountEstimate.toLocaleString()}+
+              </div>
+              <div className="text-[11px] text-cyan-400">Freshwater Basins</div>
+            </div>
+
+            <div className="bg-slate-900/90 border border-slate-800 p-4 rounded-xl">
+              <div className="text-xs text-slate-400 mb-1">State Capital</div>
+              <div className="text-xl font-bold text-white">{state.capital}</div>
+              <div className="text-[11px] text-slate-400">{state.code}</div>
+            </div>
+
+            <div className="bg-slate-900/90 border border-slate-800 p-4 rounded-xl">
+              <div className="text-xs text-slate-400 mb-1">Largest Cataloged Lake</div>
+              <div className="text-xl font-bold text-white truncate" title={largestLake?.name || 'N/A'}>
+                {largestLake?.name || 'In Survey'}
+              </div>
+              <div className="text-[11px] text-cyan-400">
+                {largestLake ? `${largestLake.surfaceArea.toLocaleString()} acres` : 'USGS Data'}
+              </div>
+            </div>
+
+            <div className="bg-slate-900/90 border border-slate-800 p-4 rounded-xl">
+              <div className="text-xs text-slate-400 mb-1">Deepest Cataloged Lake</div>
+              <div className="text-xl font-bold text-white truncate" title={deepestLake?.name || 'N/A'}>
+                {deepestLake?.name || 'In Survey'}
+              </div>
+              <div className="text-[11px] text-cyan-400">
+                {deepestLake ? `${deepestLake.maximumDepth} ft max` : 'USGS Data'}
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </section>
+
+      {/* Main State Content */}
+      <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-10 space-y-12">
+        
+        {/* Interactive State Lake Map */}
+        <section aria-labelledby="state-map-heading">
+          <div className="flex items-center justify-between mb-4">
+            <h2 id="state-map-heading" className="text-xl sm:text-2xl font-bold text-white flex items-center gap-2">
+              <Compass className="w-6 h-6 text-cyan-400" />
+              <span>Interactive Lake Map of {state.name}</span>
+            </h2>
+            <span className="text-xs text-slate-400 hidden sm:inline">
+              Click pin to view lake metrics & jump to page
+            </span>
+          </div>
+
+          <StateMap
+            state={state}
+            lakes={lakes}
+            onSelectLake={slug => onNavigate(`/lake/${slug}/`)}
+            className="h-[400px] sm:h-[460px]"
+          />
+        </section>
+
+        {/* Lake Directory & Search */}
+        <section aria-labelledby="directory-heading" className="space-y-6">
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h2 id="directory-heading" className="text-xl sm:text-2xl font-bold text-white">
+                {state.name} Lake Directory
+              </h2>
+              <p className="text-xs sm:text-sm text-slate-400">
+                Showing {filteredLakes.length} verified lake{filteredLakes.length === 1 ? '' : 's'} in {state.name}
+              </p>
+            </div>
+
+            {/* Filter and Sort controls */}
+            <div className="flex items-center gap-3">
+              <div className="relative">
+                <Search className="w-4 h-4 absolute left-3 top-1/2 -translate-y-1/2 text-slate-400" />
+                <input
+                  type="text"
+                  placeholder="Filter lakes or county..."
+                  value={searchTerm}
+                  onChange={e => setSearchTerm(e.target.value)}
+                  className="pl-9 pr-3 py-1.5 text-xs bg-slate-900 border border-slate-700 rounded-lg text-slate-200 placeholder-slate-500 focus:outline-none focus:border-cyan-500"
+                />
+              </div>
+
+              <div className="flex items-center gap-1.5 bg-slate-900 border border-slate-700 rounded-lg px-2.5 py-1 text-xs">
+                <Filter className="w-3.5 h-3.5 text-cyan-400" />
+                <select
+                  value={sortOption}
+                  onChange={e => setSortOption(e.target.value as 'area' | 'depth' | 'name')}
+                  aria-label="Sort lakes by"
+                  className="bg-transparent text-slate-200 focus:outline-none cursor-pointer"
+                >
+                  <option value="area" className="bg-slate-900 text-slate-200">Largest First</option>
+                  <option value="depth" className="bg-slate-900 text-slate-200">Deepest First</option>
+                  <option value="name" className="bg-slate-900 text-slate-200">Alphabetical</option>
+                </select>
+              </div>
+            </div>
+          </div>
+
+          {/* Lake Cards Grid */}
+          {filteredLakes.length > 0 ? (
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
+              {filteredLakes.map(lake => (
+                <div
+                  key={lake.slug}
+                  className="bg-slate-900/90 border border-slate-800 rounded-2xl overflow-hidden hover:border-slate-700 hover:shadow-xl transition-all flex flex-col justify-between group"
+                >
+                  <div>
+                    {/* Image Header */}
+                    <div className="relative h-44 overflow-hidden bg-slate-950">
+                      <img
+                        src={lake.image}
+                        alt={lake.imageAlt}
+                        className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                        loading="lazy"
+                      />
+                      <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent" />
+                      <div className="absolute top-3 left-3 bg-slate-950/80 backdrop-blur-md px-2.5 py-1 rounded-md text-[11px] font-semibold text-cyan-300 border border-slate-700/80">
+                        {lake.lakeType}
+                      </div>
+                      <div className="absolute top-3 right-3 bg-slate-950/90 backdrop-blur-md px-2 py-0.5 rounded-md text-[10px] font-semibold text-emerald-400 border border-emerald-700/80 flex items-center gap-1">
+                        <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
+                        <span>{getLakeWaterConditions(lake).levelStatus}</span>
+                      </div>
+                    </div>
+
+                    {/* Card Content */}
+                    <div className="p-5 space-y-3">
+                      <div>
+                        <h3 className="text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">
+                          {lake.name}
+                        </h3>
+                        <p className="text-xs text-slate-400 flex items-center gap-1 mt-0.5">
+                          <MapPin className="w-3.5 h-3.5 text-slate-500" />
+                          <span>{lake.county} County, {state.code}</span>
+                        </p>
+                      </div>
+
+                      {/* Stat pills */}
+                      <div className="grid grid-cols-3 gap-2 py-2 border-y border-slate-800/80 text-center text-xs">
+                        <div>
+                          <div className="text-slate-400 text-[10px] uppercase">Area</div>
+                          <div className="font-bold text-slate-200">{lake.surfaceArea.toLocaleString()} ac</div>
+                        </div>
+                        <div>
+                          <div className="text-slate-400 text-[10px] uppercase">Max Depth</div>
+                          <div className="font-bold text-slate-200">{lake.maximumDepth} ft</div>
+                        </div>
+                        <div>
+                          <div className="text-slate-400 text-[10px] uppercase">Elevation</div>
+                          <div className="font-bold text-slate-200">{lake.elevation.toLocaleString()} ft</div>
+                        </div>
+                      </div>
+
+                      <p className="text-xs text-slate-300 line-clamp-2 leading-relaxed">
+                        {lake.description}
+                      </p>
+                    </div>
+                  </div>
+
+                  {/* Card Footer Button */}
+                  <div className="p-5 pt-0">
+                    <button
+                      onClick={() => onNavigate(`/lake/${lake.slug}/`)}
+                      className="w-full py-2 px-3 bg-slate-850 hover:bg-cyan-600 text-slate-200 hover:text-white rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
+                    >
+                      <span>Explore {lake.name} Map & Facts</span>
+                      <ArrowRight className="w-3.5 h-3.5" />
+                    </button>
+                  </div>
+                </div>
+              ))}
+            </div>
+          ) : (
+            <div className="p-12 text-center bg-slate-900/50 border border-slate-800 rounded-2xl">
+              <p className="text-slate-400 text-sm">
+                No lakes matched "{searchTerm}".
+              </p>
+              <button
+                onClick={() => setSearchTerm('')}
+                className="mt-3 text-xs text-cyan-400 underline cursor-pointer"
+              >
+                Clear search filter
+              </button>
+            </div>
+          )}
+        </section>
+
+        {/* State Lake FAQ */}
+        <section aria-labelledby="state-faq-heading" className="bg-slate-900/60 border border-slate-800 p-6 sm:p-8 rounded-2xl">
+          <h2 id="state-faq-heading" className="text-xl sm:text-2xl font-bold text-white mb-4">
+            Frequently Asked Questions about Lakes in {state.name}
+          </h2>
+          <div className="space-y-4 text-xs sm:text-sm text-slate-300">
+            <div>
+              <h3 className="font-semibold text-white mb-1">
+                What is the largest lake in {state.name}?
+              </h3>
+              <p>
+                {largestLake
+                  ? `${largestLake.name} is the largest lake in ${state.name} documented in our verified directory, spanning roughly ${largestLake.surfaceArea.toLocaleString()} acres.`
+                  : `${state.name} contains numerous natural and impoundment basins monitored by state wildlife agencies.`}
+              </p>
+            </div>
+            <div>
+              <h3 className="font-semibold text-white mb-1">
+                How many lakes does {state.name} have?
+              </h3>
+              <p>
+                Official hydrological estimates catalog over {state.lakeCountEstimate.toLocaleString()} named lakes, reservoirs, ponds, and impoundments across {state.name}.
+              </p>
+            </div>
+          </div>
+        </section>
+
+      </div>
+    </div>
+  );
+};

@@ -1,0 +1,8 @@
+{
+  "name": "Remix Lake Maps – US Lake Database \u0026 Interactive Maps",
+  "description": "Authoritative US lake directory with interactive maps, depth, surface area, elevation, coordinates, fishing, boating, and nearby recreation across all 50 states.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
