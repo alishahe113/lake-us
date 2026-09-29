@@ -328,7 +328,6 @@ export default function App() {
         currentPath={currentPath}
         onNavigate={navigate}
         onOpenSearch={() => setSearchModalOpen(true)}
-        onOpenSeoAudit={() => setSeoAuditModalOpen(true)}
         onOpenSitemap={() => setSitemapModalOpen(true)}
       />
 

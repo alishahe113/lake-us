@@ -8,7 +8,6 @@ import {
   Menu,
   X,
   FileCode,
-  ShieldCheck,
   ChevronDown,
   Fish,
   Anchor,
@@ -19,7 +18,6 @@ interface HeaderProps {
   currentPath: string;
   onNavigate: (path: string) => void;
   onOpenSearch: () => void;
-  onOpenSeoAudit: () => void;
   onOpenSitemap: () => void;
 }
 
@@ -27,7 +25,6 @@ export const Header: React.FC<HeaderProps> = ({
   currentPath,
   onNavigate,
   onOpenSearch,
-  onOpenSeoAudit,
   onOpenSitemap,
 }) => {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -172,18 +169,8 @@ export const Header: React.FC<HeaderProps> = ({
             </button>
           </nav>
 
-          {/* Right SEO & Audit Tools */}
+          {/* Right Tools */}
           <div className="flex items-center gap-2">
-            <button
-              type="button"
-              onClick={onOpenSeoAudit}
-              title="Open Technical SEO Validator Audit Panel"
-              className="hidden sm:inline-flex items-center gap-1.5 px-2.5 py-1.5 text-xs font-semibold text-emerald-300 bg-emerald-950/60 hover:bg-emerald-900/60 border border-emerald-800/80 rounded-lg shadow-sm transition-colors cursor-pointer"
-            >
-              <ShieldCheck className="w-3.5 h-3.5" />
-              <span>SEO Audit</span>
-            </button>
-
             <button
               type="button"
               onClick={onOpenSitemap}
@@ -277,18 +264,13 @@ export const Header: React.FC<HeaderProps> = ({
               <span>Lakeside Camping</span>
             </button>
           </div>
-          <div className="pt-3 border-t border-slate-800/80 flex gap-2">
-            <button
-              onClick={() => { onOpenSeoAudit(); setMobileMenuOpen(false); }}
-              className="flex-1 py-2 text-center text-xs font-semibold text-emerald-300 bg-emerald-950/70 border border-emerald-800 rounded-lg"
-            >
-              SEO Audit Tool
-            </button>
+          <div className="pt-3 border-t border-slate-800/80">
             <button
               onClick={() => { onOpenSitemap(); setMobileMenuOpen(false); }}
-              className="flex-1 py-2 text-center text-xs font-semibold text-slate-300 bg-slate-900 border border-slate-700 rounded-lg"
+              className="w-full py-2 text-center text-xs font-semibold text-slate-300 bg-slate-900 border border-slate-700 rounded-lg flex items-center justify-center gap-1.5"
             >
-              XML Sitemap
+              <FileCode className="w-3.5 h-3.5 text-cyan-400" />
+              <span>XML Sitemap</span>
             </button>
           </div>
         </div>
