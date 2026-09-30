@@ -11,7 +11,8 @@ import {
   ChevronDown,
   Fish,
   Anchor,
-  Tent
+  Tent,
+  Calculator
 } from 'lucide-react';
 
 interface HeaderProps {
@@ -159,6 +160,16 @@ export const Header: React.FC<HeaderProps> = ({
             </div>
 
             <button
+              onClick={() => handleNav('/water-level-calculator/')}
+              className={`px-3 py-1.5 rounded-md hover:text-white hover:bg-slate-800/60 transition-colors flex items-center gap-1.5 cursor-pointer ${
+                currentPath === '/water-level-calculator/' ? 'text-cyan-400 bg-slate-850' : ''
+              }`}
+            >
+              <Calculator className="w-4 h-4 text-cyan-400" />
+              <span>Water Calculator</span>
+            </button>
+
+            <button
               onClick={() => handleNav('/lake-comparisons/')}
               className={`px-3 py-1.5 rounded-md hover:text-white hover:bg-slate-800/60 transition-colors flex items-center gap-1.5 cursor-pointer ${
                 currentPath === '/lake-comparisons/' ? 'text-cyan-400 bg-slate-850' : ''
@@ -232,6 +243,13 @@ export const Header: React.FC<HeaderProps> = ({
             className="w-full text-left py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 text-sm font-medium"
           >
             Deepest US Lakes
+          </button>
+          <button
+            onClick={() => handleNav('/water-level-calculator/')}
+            className="w-full text-left py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 flex items-center gap-2 text-sm font-medium"
+          >
+            <Calculator className="w-4 h-4 text-cyan-400" />
+            <span>Water Level & Volume Calculator</span>
           </button>
           <button
             onClick={() => handleNav('/lake-comparisons/')}

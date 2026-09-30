@@ -82,6 +82,14 @@ export const Footer: React.FC<FooterProps> = ({
               </li>
               <li>
                 <button
+                  onClick={() => onNavigate('/water-level-calculator/')}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer text-cyan-300"
+                >
+                  Lake Water Level & Storage Calculator
+                </button>
+              </li>
+              <li>
+                <button
                   onClick={() => onNavigate('/lakes/')}
                   className="hover:text-cyan-400 transition-colors cursor-pointer"
                 >

@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import { FileCode, Copy, Check, Download, X } from 'lucide-react';
 import {
+  generateAllUrlsSitemapXml,
   generateSitemapIndexXml,
   generateLakesSitemapXml,
   generateStatesSitemapXml,
@@ -17,7 +18,7 @@ export const SitemapViewerModal: React.FC<SitemapViewerModalProps> = ({
   isOpen,
   onClose,
 }) => {
-  const [selectedFile, setSelectedFile] = useState<'index' | 'lakes' | 'states' | 'pages' | 'robots'>('index');
+  const [selectedFile, setSelectedFile] = useState<'all' | 'index' | 'lakes' | 'states' | 'pages' | 'robots'>('all');
   const [copied, setCopied] = useState(false);
 
   if (!isOpen) return null;
@@ -25,9 +26,12 @@ export const SitemapViewerModal: React.FC<SitemapViewerModalProps> = ({
   let content = '';
   let filename = 'sitemap.xml';
 
-  if (selectedFile === 'index') {
-    content = generateSitemapIndexXml();
+  if (selectedFile === 'all') {
+    content = generateAllUrlsSitemapXml();
     filename = 'sitemap.xml';
+  } else if (selectedFile === 'index') {
+    content = generateSitemapIndexXml();
+    filename = 'sitemap-index.xml';
   } else if (selectedFile === 'lakes') {
     content = generateLakesSitemapXml();
     filename = 'sitemap-lakes.xml';
@@ -94,20 +98,20 @@ export const SitemapViewerModal: React.FC<SitemapViewerModalProps> = ({
         {/* File Tabs */}
         <div className="flex border-b border-slate-800 bg-slate-900/60 px-6 pt-2 overflow-x-auto no-scrollbar gap-1 text-xs">
           <button
-            onClick={() => setSelectedFile('index')}
+            onClick={() => setSelectedFile('all')}
             className={`py-2 px-3 font-semibold border-b-2 whitespace-nowrap cursor-pointer transition-colors ${
-              selectedFile === 'index' ? 'border-cyan-400 text-cyan-400' : 'border-transparent text-slate-400 hover:text-white'
+              selectedFile === 'all' ? 'border-cyan-400 text-cyan-400' : 'border-transparent text-slate-400 hover:text-white'
             }`}
           >
-            sitemap.xml (Index)
+            sitemap.xml (All URLs)
           </button>
           <button
-            onClick={() => setSelectedFile('lakes')}
+            onClick={() => setSelectedFile('pages')}
             className={`py-2 px-3 font-semibold border-b-2 whitespace-nowrap cursor-pointer transition-colors ${
-              selectedFile === 'lakes' ? 'border-cyan-400 text-cyan-400' : 'border-transparent text-slate-400 hover:text-white'
+              selectedFile === 'pages' ? 'border-cyan-400 text-cyan-400' : 'border-transparent text-slate-400 hover:text-white'
             }`}
           >
-            sitemap-lakes.xml
+            sitemap-pages.xml (Core Pages)
           </button>
           <button
             onClick={() => setSelectedFile('states')}
@@ -118,12 +122,20 @@ export const SitemapViewerModal: React.FC<SitemapViewerModalProps> = ({
             sitemap-states.xml (50 States)
           </button>
           <button
-            onClick={() => setSelectedFile('pages')}
+            onClick={() => setSelectedFile('lakes')}
             className={`py-2 px-3 font-semibold border-b-2 whitespace-nowrap cursor-pointer transition-colors ${
-              selectedFile === 'pages' ? 'border-cyan-400 text-cyan-400' : 'border-transparent text-slate-400 hover:text-white'
+              selectedFile === 'lakes' ? 'border-cyan-400 text-cyan-400' : 'border-transparent text-slate-400 hover:text-white'
             }`}
           >
-            sitemap-pages.xml (Core Pages)
+            sitemap-lakes.xml
+          </button>
+          <button
+            onClick={() => setSelectedFile('index')}
+            className={`py-2 px-3 font-semibold border-b-2 whitespace-nowrap cursor-pointer transition-colors ${
+              selectedFile === 'index' ? 'border-cyan-400 text-cyan-400' : 'border-transparent text-slate-400 hover:text-white'
+            }`}
+          >
+            sitemap-index.xml
           </button>
           <button
             onClick={() => setSelectedFile('robots')}

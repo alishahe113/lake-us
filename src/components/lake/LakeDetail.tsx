@@ -16,7 +16,8 @@ import {
   Calendar,
   Compass,
   ArrowRight,
-  Info
+  Info,
+  Calculator
 } from 'lucide-react';
 import { Lake } from '../../types/lake';
 import { LakeMap } from '../map/LakeMap';
@@ -199,6 +200,28 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
         
         {/* Interactive Water Level Status & Wind Conditions Visualization */}
         <LakeConditionsVisualizer lake={lake} />
+
+        {/* Quick Link to Water Level Calculator */}
+        <div className="flex flex-col sm:flex-row items-center justify-between gap-4 p-4 rounded-xl bg-slate-900/80 border border-slate-800 text-xs">
+          <div className="flex items-center gap-3">
+            <div className="w-8 h-8 rounded-lg bg-cyan-950 border border-cyan-800 text-cyan-400 flex items-center justify-center shrink-0">
+              <Calculator className="w-4 h-4" />
+            </div>
+            <div>
+              <span className="font-bold text-white block">Calculate Water Level & Volume Changes</span>
+              <span className="text-slate-400">
+                Model acre-feet storage loss, shoreline recession, and drought reserve projections for {lake.name}.
+              </span>
+            </div>
+          </div>
+          <button
+            onClick={() => onNavigate('/water-level-calculator/')}
+            className="px-3.5 py-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white font-semibold flex items-center gap-1.5 cursor-pointer shrink-0 transition-colors"
+          >
+            <span>Open Calculator</span>
+            <ArrowRight className="w-3.5 h-3.5" />
+          </button>
+        </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
           

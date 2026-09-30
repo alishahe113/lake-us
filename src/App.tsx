@@ -13,6 +13,7 @@ import { LakeFishingGuide } from './components/cluster/LakeFishingGuide';
 import { LakeBoatingGuide } from './components/cluster/LakeBoatingGuide';
 import { LakeCampingGuide } from './components/cluster/LakeCampingGuide';
 import { LakeComparisonTool } from './components/cluster/LakeComparisonTool';
+import { WaterLevelCalculator } from './components/cluster/WaterLevelCalculator';
 import { LakeSearchModal } from './components/search/LakeSearchModal';
 import { SeoAuditModal } from './components/seo/SeoAuditModal';
 import { SitemapViewerModal } from './components/seo/SitemapViewerModal';
@@ -249,6 +250,35 @@ export default function App() {
       ],
     });
     currentComponent = <LakeComparisonTool onNavigate={navigate} />;
+  } else if (normalized === '/water-level-calculator/' || normalized === '/lake-water-calculator/') {
+    // 12. Water Level & Storage Volume Calculator
+    activeSeo = {
+      title: 'Lake Water Level & Storage Volume Calculator | Lake Maps',
+      description: 'Calculate reservoir water level departure, storage volume fluctuations in acre-feet and gallons, horizontal shoreline displacement, and refill projections.',
+      canonicalUrl: getCanonicalUrl('/water-level-calculator/'),
+      h1: 'Lake Water Level, Storage Volume & Shoreline Calculator',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Water Level Calculator', path: '/water-level-calculator/' },
+      ],
+      schema: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'WebApplication',
+          name: 'Lake Water Level & Storage Volume Calculator',
+          url: 'https://lake-maps.us/water-level-calculator/',
+          applicationCategory: 'UtilityApplication',
+          operatingSystem: 'All',
+          description: 'Calculate reservoir water level departure, storage volume fluctuations in acre-feet and gallons, horizontal shoreline displacement, and refill projections.',
+          offers: {
+            '@type': 'Offer',
+            price: '0',
+            priceCurrency: 'USD',
+          },
+        },
+      ],
+    };
+    currentComponent = <WaterLevelCalculator onNavigate={navigate} />;
   } else if (normalized === '/about/') {
     // 12. About
     activeSeo = generatePageSeo({

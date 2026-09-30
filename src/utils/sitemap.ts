@@ -4,6 +4,7 @@ import { BASE_CANONICAL_DOMAIN, getCanonicalUrl } from './canonical';
 
 export const CORE_PAGES = [
   { path: '/', priority: '1.0', changefreq: 'daily' },
+  { path: '/water-level-calculator/', priority: '0.9', changefreq: 'weekly' },
   { path: '/lakes/', priority: '0.9', changefreq: 'weekly' },
   { path: '/largest-lakes/', priority: '0.8', changefreq: 'weekly' },
   { path: '/deepest-lakes/', priority: '0.8', changefreq: 'weekly' },
@@ -17,6 +18,47 @@ export const CORE_PAGES = [
   { path: '/privacy-policy/', priority: '0.3', changefreq: 'yearly' },
   { path: '/terms/', priority: '0.3', changefreq: 'yearly' },
 ];
+
+/**
+ * Generate Unified XML Sitemap with ALL URLs listed in a single standard urlset
+ * Matches the Google-supported sitemaps.org format:
+ * <?xml version="1.0" encoding="UTF-8"?>
+ * <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+ *   <url>
+ *     <loc>https://lake-maps.us/...</loc>
+ *     <lastmod>YYYY-MM-DD</lastmod>
+ *   </url>
+ * </urlset>
+ */
+export function generateAllUrlsSitemapXml(): string {
+  const currentDate = new Date().toISOString().split('T')[0];
+
+  // 1. Core pages
+  const coreEntries = CORE_PAGES.map(p => `  <url>
+    <loc>${getCanonicalUrl(p.path)}</loc>
+    <lastmod>${currentDate}</lastmod>
+  </url>`);
+
+  // 2. 50 US State directories
+  const stateEntries = US_STATES.map(s => `  <url>
+    <loc>${getCanonicalUrl(`/lakes/${s.slug}/`)}</loc>
+    <lastmod>${currentDate}</lastmod>
+  </url>`);
+
+  // 3. All indexable lake detail records
+  const indexableLakes = LAKES_DATA.filter(l => l.indexable);
+  const lakeEntries = indexableLakes.map(l => `  <url>
+    <loc>${getCanonicalUrl(`/lake/${l.slug}/`)}</loc>
+    <lastmod>${l.lastVerified || currentDate}</lastmod>
+  </url>`);
+
+  const allEntries = [...coreEntries, ...stateEntries, ...lakeEntries].join('\n');
+
+  return `<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+${allEntries}
+</urlset>`;
+}
 
 /**
  * Generate XML string for core static and topic cluster pages
@@ -102,6 +144,7 @@ export function generateRobotsTxt(): string {
   return `# robots.txt for lake-maps.us
 User-agent: *
 Allow: /
+Allow: /water-level-calculator/
 Allow: /lake/
 Allow: /lakes/
 Allow: /largest-lakes/

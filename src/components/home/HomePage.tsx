@@ -13,7 +13,8 @@ import {
   Tent,
   HelpCircle,
   TrendingUp,
-  Sparkles
+  Sparkles,
+  Calculator
 } from 'lucide-react';
 import { LAKES_DATA } from '../../data/lakes';
 import { US_STATES } from '../../data/states';
@@ -368,12 +369,30 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
           </div>
         </section>
 
-        {/* Section 5: Water Recreation Categories */}
+        {/* Section 5: Water Recreation & Hydrologic Calculators */}
         <section aria-labelledby="recreation-title">
           <h2 id="recreation-title" className="text-2xl font-bold text-white mb-6">
-            Lake Recreation Directories
+            Lake Recreation & Hydrologic Tools
           </h2>
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div
+              onClick={() => onNavigate('/water-level-calculator/')}
+              className="bg-gradient-to-br from-slate-900 to-slate-950 p-6 rounded-2xl border border-cyan-800/60 hover:border-cyan-400 transition-all cursor-pointer group shadow-lg shadow-cyan-950/30"
+            >
+              <div className="w-12 h-12 rounded-xl bg-cyan-950 border border-cyan-800 text-cyan-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
+                <Calculator className="w-6 h-6" />
+              </div>
+              <h3 className="text-lg font-bold text-white group-hover:text-cyan-400 mb-2">
+                Water Level Calculator
+              </h3>
+              <p className="text-xs text-slate-400 leading-relaxed mb-4">
+                Calculate reservoir water volume departure in acre-feet, billions of gallons, and horizontal beach displacement.
+              </p>
+              <span className="text-xs text-cyan-400 font-semibold flex items-center gap-1">
+                Open Water Calculator →
+              </span>
+            </div>
+
             <div
               onClick={() => onNavigate('/lake-fishing/')}
               className="bg-gradient-to-br from-slate-900 to-slate-950 p-6 rounded-2xl border border-slate-800 hover:border-cyan-500/50 transition-all cursor-pointer group"

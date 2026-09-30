@@ -1,6 +1,7 @@
 # robots.txt for lake-maps.us
 User-agent: *
 Allow: /
+Allow: /water-level-calculator/
 Allow: /lake/
 Allow: /lakes/
 Allow: /largest-lakes/
