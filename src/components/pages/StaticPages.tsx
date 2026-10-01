@@ -32,13 +32,22 @@ export const NotFoundPage: React.FC<PageProps> = ({ onNavigate, onOpenSearch }) 
             <span>Search All Lakes</span>
           </button>
           
-          <button
-            onClick={() => onNavigate('/lakes/')}
+          <a
+            href="/lakes/"
+            onClick={(e) => { e.preventDefault(); onNavigate('/lakes/'); }}
             className="w-full sm:w-auto px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 rounded-xl text-sm font-semibold flex items-center justify-center gap-2 transition-colors cursor-pointer"
           >
             <Compass className="w-4 h-4 text-emerald-400" />
             <span>Browse 50 States</span>
-          </button>
+          </a>
+
+          <a
+            href="/"
+            onClick={(e) => { e.preventDefault(); onNavigate('/'); }}
+            className="w-full sm:w-auto px-5 py-2.5 bg-slate-900 hover:bg-slate-800 text-slate-200 border border-slate-700 rounded-xl text-sm font-semibold flex items-center justify-center gap-2 transition-colors cursor-pointer"
+          >
+            <span>Return Home</span>
+          </a>
         </div>
 
         <div className="pt-8 border-t border-slate-800 text-xs text-slate-500">
@@ -176,12 +185,19 @@ export const PrivacyPage: React.FC = () => {
         <h1 className="text-3xl font-extrabold text-white">Privacy Policy</h1>
         <p>Last updated: March 2026</p>
         <p>
-          Lake Maps (https://lake-maps.us/) respects your privacy. We do not sell, rent, or trade your personal information. Our mapping functions use client-side OpenStreetMap tiles without tracking cookies or advertising pixels.
+          Lake Maps (<a href="/" className="text-cyan-400 hover:underline">https://lake-maps.us/</a>) respects your privacy. We do not sell, rent, or trade your personal information. Our mapping functions use client-side OpenStreetMap tiles without tracking cookies or advertising pixels.
         </p>
         <h2 className="text-xl font-bold text-white pt-4">Data Collection</h2>
         <p>
           We do not require user account registration to access lake coordinates, depths, maps, or guides. Anonymous web server access logs are retained strictly for security, load balancing, and performance monitoring.
         </p>
+        <div className="pt-6 border-t border-slate-800 flex flex-wrap gap-4 text-xs text-slate-400">
+          <span>Explore our directory:</span>
+          <a href="/lakes/" className="text-cyan-400 hover:underline">Browse All 50 States</a>
+          <a href="/lake-maps/" className="text-cyan-400 hover:underline">National Map Explorer</a>
+          <a href="/about/" className="text-cyan-400 hover:underline">About Us</a>
+          <a href="/contact/" className="text-cyan-400 hover:underline">Contact Editorial Team</a>
+        </div>
       </div>
     </div>
   );
@@ -194,12 +210,19 @@ export const TermsPage: React.FC = () => {
         <h1 className="text-3xl font-extrabold text-white">Terms of Use</h1>
         <p>Last updated: March 2026</p>
         <p>
-          By accessing Lake Maps (https://lake-maps.us/), you agree to use our data responsibly. All hydrographic information, elevation gauges, coordinates, and depths are published for informational and recreational purposes.
+          By accessing Lake Maps (<a href="/" className="text-cyan-400 hover:underline">https://lake-maps.us/</a>), you agree to use our data responsibly. All hydrographic information, elevation gauges, coordinates, and depths are published for informational and recreational purposes.
         </p>
         <h2 className="text-xl font-bold text-white pt-4">Navigation Disclaimer</h2>
         <p>
           Lake Maps bathymetric charts and coordinates are not certified for commercial navigational or maritime pilotage. Always consult official NOAA and USACE nautical charts, local buoys, and state DNR markers when operating watercraft.
         </p>
+        <div className="pt-6 border-t border-slate-800 flex flex-wrap gap-4 text-xs text-slate-400">
+          <span>Explore our resources:</span>
+          <a href="/lakes/" className="text-cyan-400 hover:underline">50 States Lake Directory</a>
+          <a href="/largest-lakes/" className="text-cyan-400 hover:underline">Largest US Lakes</a>
+          <a href="/deepest-lakes/" className="text-cyan-400 hover:underline">Deepest US Lakes</a>
+          <a href="/contact/" className="text-cyan-400 hover:underline">Contact Editorial Team</a>
+        </div>
       </div>
     </div>
   );

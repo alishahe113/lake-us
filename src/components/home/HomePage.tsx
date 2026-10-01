@@ -262,13 +262,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
                 </div>
 
                 <div className="p-5 pt-0">
-                  <button
-                    onClick={() => onNavigate(`/lake/${lake.slug}/`)}
+                  <a
+                    href={`/lake/${lake.slug}/`}
+                    onClick={(e) => { e.preventDefault(); onNavigate(`/lake/${lake.slug}/`); }}
                     className="w-full py-2.5 px-3 bg-slate-850 hover:bg-cyan-600 text-slate-200 hover:text-white rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
                   >
                     <span>View Map & Lake Details</span>
                     <ArrowRight className="w-3.5 h-3.5" />
-                  </button>
+                  </a>
                 </div>
               </div>
             ))}
@@ -286,25 +287,27 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
                 Detailed lake directories and interactive maps for all 50 US States
               </p>
             </div>
-            <button
-              onClick={() => onNavigate('/lakes/')}
+            <a
+              href="/lakes/"
+              onClick={(e) => { e.preventDefault(); onNavigate('/lakes/'); }}
               className="text-xs text-cyan-400 font-semibold hover:underline flex items-center gap-1 cursor-pointer"
             >
               <span>Explore All 50 States</span>
               <ArrowRight className="w-3.5 h-3.5" />
-            </button>
+            </a>
           </div>
 
           <div className="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-5 lg:grid-cols-10 gap-2 text-xs">
             {US_STATES.map(state => (
-              <button
+              <a
                 key={state.slug}
-                onClick={() => onNavigate(`/lakes/${state.slug}/`)}
-                className="p-2.5 rounded-xl bg-slate-950/60 hover:bg-slate-800 border border-slate-800 text-slate-300 hover:text-white text-left transition-colors flex items-center justify-between cursor-pointer group"
+                href={`/lakes/${state.slug}/`}
+                onClick={(e) => { e.preventDefault(); onNavigate(`/lakes/${state.slug}/`); }}
+                className="p-2.5 rounded-xl bg-slate-950/60 hover:bg-slate-800 border border-slate-800 text-slate-300 hover:text-white text-left transition-colors flex items-center justify-between cursor-pointer group block"
               >
                 <span className="truncate group-hover:text-cyan-300">{state.name}</span>
                 <span className="text-[10px] font-mono text-slate-400 group-hover:text-cyan-400">{state.code}</span>
-              </button>
+              </a>
             ))}
           </div>
         </section>
@@ -321,13 +324,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
                 Largest Lakes in the United States
               </h2>
             </div>
-            <button
-              onClick={() => onNavigate('/largest-lakes/')}
+            <a
+              href="/largest-lakes/"
+              onClick={(e) => { e.preventDefault(); onNavigate('/largest-lakes/'); }}
               className="text-xs font-semibold text-cyan-400 hover:underline flex items-center gap-1 cursor-pointer"
             >
               <span>View Full Rankings</span>
               <ArrowRight className="w-3.5 h-3.5" />
-            </button>
+            </a>
           </div>
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
@@ -356,13 +360,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
                 </div>
 
                 <div className="mt-4 pt-3 border-t border-slate-800">
-                  <button
-                    onClick={() => onNavigate(`/lake/${lake.slug}/`)}
+                  <a
+                    href={`/lake/${lake.slug}/`}
+                    onClick={(e) => { e.preventDefault(); onNavigate(`/lake/${lake.slug}/`); }}
                     className="text-xs text-cyan-400 hover:text-cyan-300 font-semibold flex items-center gap-1 cursor-pointer"
                   >
                     <span>View Map & Depth</span>
                     <ArrowRight className="w-3 h-3" />
-                  </button>
+                  </a>
                 </div>
               </div>
             ))}
@@ -375,9 +380,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
             Lake Recreation & Hydrologic Tools
           </h2>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
-            <div
-              onClick={() => onNavigate('/water-level-calculator/')}
-              className="bg-gradient-to-br from-slate-900 to-slate-950 p-6 rounded-2xl border border-cyan-800/60 hover:border-cyan-400 transition-all cursor-pointer group shadow-lg shadow-cyan-950/30"
+            <a
+              href="/water-level-calculator/"
+              onClick={(e) => { e.preventDefault(); onNavigate('/water-level-calculator/'); }}
+              className="bg-gradient-to-br from-slate-900 to-slate-950 p-6 rounded-2xl border border-cyan-800/60 hover:border-cyan-400 transition-all cursor-pointer group shadow-lg shadow-cyan-950/30 block"
             >
               <div className="w-12 h-12 rounded-xl bg-cyan-950 border border-cyan-800 text-cyan-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
                 <Calculator className="w-6 h-6" />
@@ -391,11 +397,12 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
               <span className="text-xs text-cyan-400 font-semibold flex items-center gap-1">
                 Open Water Calculator →
               </span>
-            </div>
+            </a>
 
-            <div
-              onClick={() => onNavigate('/lake-fishing/')}
-              className="bg-gradient-to-br from-slate-900 to-slate-950 p-6 rounded-2xl border border-slate-800 hover:border-cyan-500/50 transition-all cursor-pointer group"
+            <a
+              href="/lake-fishing/"
+              onClick={(e) => { e.preventDefault(); onNavigate('/lake-fishing/'); }}
+              className="bg-gradient-to-br from-slate-900 to-slate-950 p-6 rounded-2xl border border-slate-800 hover:border-cyan-500/50 transition-all cursor-pointer group block"
             >
               <div className="w-12 h-12 rounded-xl bg-cyan-950 border border-cyan-800 text-cyan-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
                 <Fish className="w-6 h-6" />
@@ -409,11 +416,12 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
               <span className="text-xs text-cyan-400 font-semibold flex items-center gap-1">
                 Explore Fishing Lakes →
               </span>
-            </div>
+            </a>
 
-            <div
-              onClick={() => onNavigate('/lake-boating/')}
-              className="bg-gradient-to-br from-slate-900 to-slate-950 p-6 rounded-2xl border border-slate-800 hover:border-blue-500/50 transition-all cursor-pointer group"
+            <a
+              href="/lake-boating/"
+              onClick={(e) => { e.preventDefault(); onNavigate('/lake-boating/'); }}
+              className="bg-gradient-to-br from-slate-900 to-slate-950 p-6 rounded-2xl border border-slate-800 hover:border-blue-500/50 transition-all cursor-pointer group block"
             >
               <div className="w-12 h-12 rounded-xl bg-blue-950 border border-blue-800 text-blue-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
                 <Anchor className="w-6 h-6" />
@@ -427,11 +435,12 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
               <span className="text-xs text-blue-400 font-semibold flex items-center gap-1">
                 View Boating Ramps →
               </span>
-            </div>
+            </a>
 
-            <div
-              onClick={() => onNavigate('/lake-camping/')}
-              className="bg-gradient-to-br from-slate-900 to-slate-950 p-6 rounded-2xl border border-slate-800 hover:border-emerald-500/50 transition-all cursor-pointer group"
+            <a
+              href="/lake-camping/"
+              onClick={(e) => { e.preventDefault(); onNavigate('/lake-camping/'); }}
+              className="bg-gradient-to-br from-slate-900 to-slate-950 p-6 rounded-2xl border border-slate-800 hover:border-emerald-500/50 transition-all cursor-pointer group block"
             >
               <div className="w-12 h-12 rounded-xl bg-emerald-950 border border-emerald-800 text-emerald-400 flex items-center justify-center mb-4 group-hover:scale-105 transition-transform">
                 <Tent className="w-6 h-6" />
@@ -445,7 +454,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
               <span className="text-xs text-emerald-400 font-semibold flex items-center gap-1">
                 Find Camping Lakes →
               </span>
-            </div>
+            </a>
           </div>
         </section>
 

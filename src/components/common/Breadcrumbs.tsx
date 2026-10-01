@@ -28,14 +28,17 @@ export const Breadcrumbs: React.FC<BreadcrumbsProps> = ({ items, onNavigate }) =
                   {item.name}
                 </span>
               ) : (
-                <button
-                  type="button"
-                  onClick={() => onNavigate(item.path)}
+                <a
+                  href={item.path}
+                  onClick={(e) => {
+                    e.preventDefault();
+                    onNavigate(item.path);
+                  }}
                   className="flex items-center gap-1.5 hover:text-white transition-colors cursor-pointer"
                 >
                   {isFirst && <Home className="w-3.5 h-3.5 shrink-0" />}
                   <span>{item.name}</span>
-                </button>
+                </a>
               )}
             </li>
           );

@@ -31,7 +31,8 @@ export const Header: React.FC<HeaderProps> = ({
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [guidesDropdownOpen, setGuidesDropdownOpen] = useState(false);
 
-  const handleNav = (path: string) => {
+  const handleNav = (path: string, e?: React.MouseEvent) => {
+    if (e) e.preventDefault();
     onNavigate(path);
     setMobileMenuOpen(false);
     setGuidesDropdownOpen(false);
@@ -44,8 +45,9 @@ export const Header: React.FC<HeaderProps> = ({
           
           {/* Logo & Brand */}
           <div className="flex items-center gap-3 shrink-0">
-            <button
-              onClick={() => handleNav('/')}
+            <a
+              href="/"
+              onClick={(e) => handleNav('/', e)}
               className="flex items-center gap-2.5 text-left group cursor-pointer"
             >
               <div className="w-10 h-10 rounded-xl bg-gradient-to-tr from-cyan-600 to-emerald-500 p-0.5 shadow-lg shadow-cyan-950/50 group-hover:scale-105 transition-transform">
@@ -61,7 +63,7 @@ export const Header: React.FC<HeaderProps> = ({
                   US Lake Database
                 </span>
               </div>
-            </button>
+            </a>
           </div>
 
           {/* Search Trigger */}
@@ -83,43 +85,47 @@ export const Header: React.FC<HeaderProps> = ({
 
           {/* Desktop Navigation */}
           <nav className="hidden lg:flex items-center gap-1 text-sm font-medium text-slate-300">
-            <button
-              onClick={() => handleNav('/lake-maps/')}
+            <a
+              href="/lake-maps/"
+              onClick={(e) => handleNav('/lake-maps/', e)}
               className={`px-3 py-1.5 rounded-md hover:text-white hover:bg-slate-800/60 transition-colors flex items-center gap-1.5 cursor-pointer ${
                 currentPath === '/lake-maps/' ? 'text-cyan-400 bg-slate-850' : ''
               }`}
             >
               <Compass className="w-4 h-4 text-cyan-400" />
               <span>Map Explorer</span>
-            </button>
+            </a>
 
-            <button
-              onClick={() => handleNav('/lakes/')}
+            <a
+              href="/lakes/"
+              onClick={(e) => handleNav('/lakes/', e)}
               className={`px-3 py-1.5 rounded-md hover:text-white hover:bg-slate-800/60 transition-colors flex items-center gap-1.5 cursor-pointer ${
                 currentPath.startsWith('/lakes') ? 'text-cyan-400 bg-slate-850' : ''
               }`}
             >
               <MapPin className="w-4 h-4 text-emerald-400" />
               <span>Browse by State</span>
-            </button>
+            </a>
 
-            <button
-              onClick={() => handleNav('/largest-lakes/')}
+            <a
+              href="/largest-lakes/"
+              onClick={(e) => handleNav('/largest-lakes/', e)}
               className={`px-3 py-1.5 rounded-md hover:text-white hover:bg-slate-800/60 transition-colors cursor-pointer ${
                 currentPath === '/largest-lakes/' ? 'text-cyan-400 bg-slate-850' : ''
               }`}
             >
               Largest Lakes
-            </button>
+            </a>
 
-            <button
-              onClick={() => handleNav('/deepest-lakes/')}
+            <a
+              href="/deepest-lakes/"
+              onClick={(e) => handleNav('/deepest-lakes/', e)}
               className={`px-3 py-1.5 rounded-md hover:text-white hover:bg-slate-800/60 transition-colors cursor-pointer ${
                 currentPath === '/deepest-lakes/' ? 'text-cyan-400 bg-slate-850' : ''
               }`}
             >
               Deepest
-            </button>
+            </a>
 
             {/* Guides Dropdown */}
             <div className="relative">
@@ -134,50 +140,55 @@ export const Header: React.FC<HeaderProps> = ({
 
               {guidesDropdownOpen && (
                 <div className="absolute top-full right-0 mt-1 w-48 bg-slate-900 border border-slate-800 rounded-xl shadow-xl py-1.5 z-50">
-                  <button
-                    onClick={() => handleNav('/lake-fishing/')}
+                  <a
+                    href="/lake-fishing/"
+                    onClick={(e) => handleNav('/lake-fishing/', e)}
                     className="w-full text-left px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-slate-800 flex items-center gap-2 cursor-pointer"
                   >
                     <Fish className="w-4 h-4 text-cyan-400" />
                     <span>Fishing Guide</span>
-                  </button>
-                  <button
-                    onClick={() => handleNav('/lake-boating/')}
+                  </a>
+                  <a
+                    href="/lake-boating/"
+                    onClick={(e) => handleNav('/lake-boating/', e)}
                     className="w-full text-left px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-slate-800 flex items-center gap-2 cursor-pointer"
                   >
                     <Anchor className="w-4 h-4 text-cyan-400" />
                     <span>Boating & Marinas</span>
-                  </button>
-                  <button
-                    onClick={() => handleNav('/lake-camping/')}
+                  </a>
+                  <a
+                    href="/lake-camping/"
+                    onClick={(e) => handleNav('/lake-camping/', e)}
                     className="w-full text-left px-4 py-2 text-sm text-slate-300 hover:text-white hover:bg-slate-800 flex items-center gap-2 cursor-pointer"
                   >
                     <Tent className="w-4 h-4 text-emerald-400" />
                     <span>Lakeside Camping</span>
-                  </button>
+                  </a>
                 </div>
               )}
             </div>
 
-            <button
-              onClick={() => handleNav('/water-level-calculator/')}
+            <a
+              href="/water-level-calculator/"
+              onClick={(e) => handleNav('/water-level-calculator/', e)}
               className={`px-3 py-1.5 rounded-md hover:text-white hover:bg-slate-800/60 transition-colors flex items-center gap-1.5 cursor-pointer ${
                 currentPath === '/water-level-calculator/' ? 'text-cyan-400 bg-slate-850' : ''
               }`}
             >
               <Calculator className="w-4 h-4 text-cyan-400" />
               <span>Water Calculator</span>
-            </button>
+            </a>
 
-            <button
-              onClick={() => handleNav('/lake-comparisons/')}
+            <a
+              href="/lake-comparisons/"
+              onClick={(e) => handleNav('/lake-comparisons/', e)}
               className={`px-3 py-1.5 rounded-md hover:text-white hover:bg-slate-800/60 transition-colors flex items-center gap-1.5 cursor-pointer ${
                 currentPath === '/lake-comparisons/' ? 'text-cyan-400 bg-slate-850' : ''
               }`}
             >
               <Scale className="w-4 h-4 text-amber-400" />
               <span>Compare</span>
-            </button>
+            </a>
           </nav>
 
           {/* Right Tools */}
@@ -218,69 +229,78 @@ export const Header: React.FC<HeaderProps> = ({
       {/* Mobile Drawer */}
       {mobileMenuOpen && (
         <div className="lg:hidden border-t border-slate-800 bg-slate-950 px-4 pt-3 pb-6 space-y-2">
-          <button
-            onClick={() => handleNav('/lake-maps/')}
+          <a
+            href="/lake-maps/"
+            onClick={(e) => handleNav('/lake-maps/', e)}
             className="w-full text-left py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 flex items-center gap-2 text-sm font-medium"
           >
             <Compass className="w-4 h-4 text-cyan-400" />
             <span>Interactive Map Explorer</span>
-          </button>
-          <button
-            onClick={() => handleNav('/lakes/')}
+          </a>
+          <a
+            href="/lakes/"
+            onClick={(e) => handleNav('/lakes/', e)}
             className="w-full text-left py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 flex items-center gap-2 text-sm font-medium"
           >
             <MapPin className="w-4 h-4 text-emerald-400" />
             <span>Browse Lakes by 50 States</span>
-          </button>
-          <button
-            onClick={() => handleNav('/largest-lakes/')}
-            className="w-full text-left py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 text-sm font-medium"
+          </a>
+          <a
+            href="/largest-lakes/"
+            onClick={(e) => handleNav('/largest-lakes/', e)}
+            className="w-full text-left py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 text-sm font-medium block"
           >
             Largest US Lakes
-          </button>
-          <button
-            onClick={() => handleNav('/deepest-lakes/')}
-            className="w-full text-left py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 text-sm font-medium"
+          </a>
+          <a
+            href="/deepest-lakes/"
+            onClick={(e) => handleNav('/deepest-lakes/', e)}
+            className="w-full text-left py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 text-sm font-medium block"
           >
             Deepest US Lakes
-          </button>
-          <button
-            onClick={() => handleNav('/water-level-calculator/')}
+          </a>
+          <a
+            href="/water-level-calculator/"
+            onClick={(e) => handleNav('/water-level-calculator/', e)}
             className="w-full text-left py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 flex items-center gap-2 text-sm font-medium"
           >
             <Calculator className="w-4 h-4 text-cyan-400" />
             <span>Water Level & Volume Calculator</span>
-          </button>
-          <button
-            onClick={() => handleNav('/lake-comparisons/')}
+          </a>
+          <a
+            href="/lake-comparisons/"
+            onClick={(e) => handleNav('/lake-comparisons/', e)}
             className="w-full text-left py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 flex items-center gap-2 text-sm font-medium"
           >
             <Scale className="w-4 h-4 text-amber-400" />
             <span>Side-by-Side Comparison Tool</span>
-          </button>
+          </a>
           <div className="pt-2 border-t border-slate-800/80">
             <span className="text-xs uppercase tracking-wider text-slate-400 font-semibold px-3 block mb-1">Recreation</span>
-            <button
-              onClick={() => handleNav('/lake-fishing/')}
+            <a
+              href="/lake-fishing/"
+              onClick={(e) => handleNav('/lake-fishing/', e)}
               className="w-full text-left py-1.5 px-3 rounded-lg text-slate-300 hover:bg-slate-800 flex items-center gap-2 text-sm"
             >
               <Fish className="w-4 h-4 text-cyan-400" />
               <span>Fishing Guide</span>
-            </button>
-            <button
-              onClick={() => handleNav('/lake-boating/')}
+            </a>
+            <a
+              href="/lake-boating/"
+              onClick={(e) => handleNav('/lake-boating/', e)}
               className="w-full text-left py-1.5 px-3 rounded-lg text-slate-300 hover:bg-slate-800 flex items-center gap-2 text-sm"
             >
               <Anchor className="w-4 h-4 text-cyan-400" />
               <span>Boating & Ramps</span>
-            </button>
-            <button
-              onClick={() => handleNav('/lake-camping/')}
+            </a>
+            <a
+              href="/lake-camping/"
+              onClick={(e) => handleNav('/lake-camping/', e)}
               className="w-full text-left py-1.5 px-3 rounded-lg text-slate-300 hover:bg-slate-800 flex items-center gap-2 text-sm"
             >
               <Tent className="w-4 h-4 text-emerald-400" />
               <span>Lakeside Camping</span>
-            </button>
+            </a>
           </div>
           <div className="pt-3 border-t border-slate-800/80">
             <button

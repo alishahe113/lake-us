@@ -49,52 +49,58 @@ export const Footer: React.FC<FooterProps> = ({
             </h4>
             <ul className="space-y-2.5 text-xs">
               <li>
-                <button
-                  onClick={() => onNavigate('/lake-maps/')}
-                  className="hover:text-cyan-400 transition-colors cursor-pointer"
+                <a
+                  href="/lake-maps/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('/lake-maps/'); }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
                   US Interactive Map Explorer
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('/largest-lakes/')}
-                  className="hover:text-cyan-400 transition-colors cursor-pointer"
+                <a
+                  href="/largest-lakes/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('/largest-lakes/'); }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
                   Largest US Lakes by Surface Area
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('/deepest-lakes/')}
-                  className="hover:text-cyan-400 transition-colors cursor-pointer"
+                <a
+                  href="/deepest-lakes/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('/deepest-lakes/'); }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
                   Deepest US Lakes & Cryptodepressions
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('/lake-comparisons/')}
-                  className="hover:text-cyan-400 transition-colors cursor-pointer"
+                <a
+                  href="/lake-comparisons/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('/lake-comparisons/'); }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
                   Side-by-Side Lake Comparison Tool
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('/water-level-calculator/')}
-                  className="hover:text-cyan-400 transition-colors cursor-pointer text-cyan-300"
+                <a
+                  href="/water-level-calculator/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('/water-level-calculator/'); }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer text-cyan-300 block"
                 >
                   Lake Water Level & Storage Calculator
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('/lakes/')}
-                  className="hover:text-cyan-400 transition-colors cursor-pointer"
+                <a
+                  href="/lakes/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('/lakes/'); }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
                   Directory of All 50 States
-                </button>
+                </a>
               </li>
             </ul>
           </div>
@@ -106,44 +112,49 @@ export const Footer: React.FC<FooterProps> = ({
             </h4>
             <ul className="space-y-2.5 text-xs">
               <li>
-                <button
-                  onClick={() => onNavigate('/lake-fishing/')}
-                  className="hover:text-cyan-400 transition-colors cursor-pointer"
+                <a
+                  href="/lake-fishing/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('/lake-fishing/'); }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
                   Freshwater Fishing & Game Species
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('/lake-boating/')}
-                  className="hover:text-cyan-400 transition-colors cursor-pointer"
+                <a
+                  href="/lake-boating/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('/lake-boating/'); }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
                   Boating, Public Ramps & Marinas
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('/lake-camping/')}
-                  className="hover:text-cyan-400 transition-colors cursor-pointer"
+                <a
+                  href="/lake-camping/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('/lake-camping/'); }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
                   Lakeside Camping & State Parks
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('/about/')}
-                  className="hover:text-cyan-400 transition-colors cursor-pointer"
+                <a
+                  href="/about/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('/about/'); }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
                   About the Lake Maps Database
-                </button>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={() => onNavigate('/contact/')}
-                  className="hover:text-cyan-400 transition-colors cursor-pointer"
+                <a
+                  href="/contact/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('/contact/'); }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
                   Submit Lake Verification Data
-                </button>
+                </a>
               </li>
             </ul>
           </div>
@@ -215,23 +226,25 @@ export const Footer: React.FC<FooterProps> = ({
             <h4 className="text-xs font-bold uppercase tracking-wider text-slate-200">
               Browse Lakes by All 50 US States
             </h4>
-            <button
-              onClick={() => onNavigate('/lakes/')}
+            <a
+              href="/lakes/"
+              onClick={(e) => { e.preventDefault(); onNavigate('/lakes/'); }}
               className="text-xs text-cyan-400 hover:underline cursor-pointer"
             >
               View Full State Directory →
-            </button>
+            </a>
           </div>
           <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-10 gap-x-2 gap-y-1.5 text-[11px]">
             {US_STATES.map(state => (
-              <button
+              <a
                 key={state.slug}
-                onClick={() => onNavigate(`/lakes/${state.slug}/`)}
-                className="text-left text-slate-400 hover:text-cyan-300 transition-colors truncate cursor-pointer py-0.5"
+                href={`/lakes/${state.slug}/`}
+                onClick={(e) => { e.preventDefault(); onNavigate(`/lakes/${state.slug}/`); }}
+                className="text-left text-slate-400 hover:text-cyan-300 transition-colors truncate cursor-pointer py-0.5 block"
                 title={`Explore lakes in ${state.name}`}
               >
                 {state.name}
-              </button>
+              </a>
             ))}
           </div>
         </div>
@@ -242,30 +255,36 @@ export const Footer: React.FC<FooterProps> = ({
             © {new Date().getFullYear()} Lake Maps (https://lake-maps.us/). All data verified through official USGS, USACE, and State DNR repositories.
           </div>
           <div className="flex items-center space-x-6">
-            <button
-              onClick={() => onNavigate('/privacy-policy/')}
+            <a
+              href="/privacy-policy/"
+              onClick={(e) => { e.preventDefault(); onNavigate('/privacy-policy/'); }}
               className="hover:text-slate-300 transition-colors cursor-pointer"
             >
               Privacy Policy
-            </button>
-            <button
-              onClick={() => onNavigate('/terms/')}
+            </a>
+            <a
+              href="/terms/"
+              onClick={(e) => { e.preventDefault(); onNavigate('/terms/'); }}
               className="hover:text-slate-300 transition-colors cursor-pointer"
             >
               Terms of Use
-            </button>
-            <button
-              onClick={onOpenSitemap}
+            </a>
+            <a
+              href="/sitemap.xml"
+              target="_blank"
+              rel="noopener noreferrer"
               className="hover:text-slate-300 transition-colors cursor-pointer"
             >
               sitemap.xml
-            </button>
-            <button
-              onClick={onOpenSitemap}
+            </a>
+            <a
+              href="/robots.txt"
+              target="_blank"
+              rel="noopener noreferrer"
               className="hover:text-slate-300 transition-colors cursor-pointer"
             >
               robots.txt
-            </button>
+            </a>
           </div>
         </div>
       </div>

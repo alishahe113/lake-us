@@ -224,12 +224,18 @@ export function applySeoToDom(seo: SeoMetadata): void {
   setMeta('property', 'og:description', seo.description);
   setMeta('property', 'og:url', seo.canonicalUrl);
   setMeta('property', 'og:type', seo.ogType || 'website');
+  setMeta('property', 'og:site_name', 'Lake Maps');
   setMeta('name', 'twitter:title', seo.title);
   setMeta('name', 'twitter:description', seo.description);
-  if (seo.ogImage) {
-    setMeta('property', 'og:image', seo.ogImage);
-    setMeta('name', 'twitter:image', seo.ogImage);
-  }
+  setMeta('name', 'twitter:url', seo.canonicalUrl);
+  
+  const ogImg = seo.ogImage || 'https://lake-maps.us/og-image.jpg';
+  setMeta('property', 'og:image', ogImg);
+  setMeta('property', 'og:image:secure_url', ogImg);
+  setMeta('property', 'og:image:width', '1200');
+  setMeta('property', 'og:image:height', '630');
+  setMeta('property', 'og:image:alt', seo.title);
+  setMeta('name', 'twitter:image', ogImg);
 
   // Canonical Link Tag
   let canonicalEl = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
