@@ -109,10 +109,11 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
             {searchResults.length > 0 && (
               <div className="absolute top-full left-0 right-0 mt-2 bg-slate-900 border border-slate-700 rounded-xl shadow-2xl overflow-hidden z-50 text-left">
                 {searchResults.map(lake => (
-                  <button
+                  <a
                     key={lake.slug}
-                    onClick={() => onNavigate(`/lake/${lake.slug}/`)}
-                    className="w-full px-4 py-3 hover:bg-slate-800 flex items-center justify-between border-b border-slate-800/80 last:border-b-0 text-left transition-colors cursor-pointer"
+                    href={`/lake/${lake.slug}/`}
+                    onClick={(e) => { e.preventDefault(); onNavigate(`/lake/${lake.slug}/`); }}
+                    className="w-full px-4 py-3 hover:bg-slate-800 flex items-center justify-between border-b border-slate-800/80 last:border-b-0 text-left transition-colors cursor-pointer block"
                   >
                     <div>
                       <div className="font-bold text-white text-sm">{lake.name}</div>
@@ -122,7 +123,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
                       <div>{lake.surfaceArea.toLocaleString()} ac</div>
                       <div className="text-slate-400">{lake.maximumDepth} ft max</div>
                     </div>
-                  </button>
+                  </a>
                 ))}
               </div>
             )}
@@ -130,21 +131,41 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
             {/* Quick popular tags */}
             <div className="flex flex-wrap items-center justify-center gap-2 mt-4 text-xs text-slate-400">
               <span className="font-medium text-slate-400">Popular:</span>
-              <button onClick={() => onNavigate('/lake/lake-tahoe-ca/')} className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors cursor-pointer">
+              <a
+                href="/lake/lake-tahoe-ca/"
+                onClick={(e) => { e.preventDefault(); onNavigate('/lake/lake-tahoe-ca/'); }}
+                className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors cursor-pointer"
+              >
                 Lake Tahoe
-              </button>
-              <button onClick={() => onNavigate('/lake/lake-lanier-ga/')} className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors cursor-pointer">
+              </a>
+              <a
+                href="/lake/lake-lanier-ga/"
+                onClick={(e) => { e.preventDefault(); onNavigate('/lake/lake-lanier-ga/'); }}
+                className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors cursor-pointer"
+              >
                 Lake Lanier
-              </button>
-              <button onClick={() => onNavigate('/lake/crater-lake-or/')} className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors cursor-pointer">
+              </a>
+              <a
+                href="/lake/crater-lake-or/"
+                onClick={(e) => { e.preventDefault(); onNavigate('/lake/crater-lake-or/'); }}
+                className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors cursor-pointer"
+              >
                 Crater Lake
-              </button>
-              <button onClick={() => onNavigate('/lake/lake-mead-nv/')} className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors cursor-pointer">
+              </a>
+              <a
+                href="/lake/lake-mead-nv/"
+                onClick={(e) => { e.preventDefault(); onNavigate('/lake/lake-mead-nv/'); }}
+                className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors cursor-pointer"
+              >
                 Lake Mead
-              </button>
-              <button onClick={() => onNavigate('/lake/lake-superior-mi/')} className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors cursor-pointer">
+              </a>
+              <a
+                href="/lake/lake-superior-mi/"
+                onClick={(e) => { e.preventDefault(); onNavigate('/lake/lake-superior-mi/'); }}
+                className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors cursor-pointer"
+              >
                 Lake Superior
-              </button>
+              </a>
             </div>
           </div>
 
@@ -166,13 +187,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
                 Explore Lakes Across the United States
               </h2>
             </div>
-            <button
-              onClick={() => onNavigate('/lake-maps/')}
+            <a
+              href="/lake-maps/"
+              onClick={(e) => { e.preventDefault(); onNavigate('/lake-maps/'); }}
               className="text-xs font-semibold text-cyan-400 hover:underline flex items-center gap-1 cursor-pointer"
             >
               <span>Open Fullscreen Map Explorer</span>
               <ArrowRight className="w-3.5 h-3.5" />
-            </button>
+            </a>
           </div>
 
           <div className="bg-slate-900 border border-slate-800 rounded-2xl overflow-hidden p-2 shadow-2xl">
@@ -196,13 +218,14 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
                 Popular US Lakes
               </h2>
             </div>
-            <button
-              onClick={() => onNavigate('/lakes/')}
+            <a
+              href="/lakes/"
+              onClick={(e) => { e.preventDefault(); onNavigate('/lakes/'); }}
               className="text-xs font-semibold text-cyan-400 hover:underline flex items-center gap-1 cursor-pointer"
             >
               <span>View All Lakes</span>
               <ArrowRight className="w-3.5 h-3.5" />
-            </button>
+            </a>
           </div>
 
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

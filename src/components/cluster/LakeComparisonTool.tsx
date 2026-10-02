@@ -114,13 +114,14 @@ export const LakeComparisonTool: React.FC<LakeComparisonToolProps> = ({ onNaviga
               <div className="text-xs text-slate-300 mb-4 line-clamp-3">
                 {lake.description}
               </div>
-              <button
-                onClick={() => onNavigate(`/lake/${lake.slug}/`)}
+              <a
+                href={`/lake/${lake.slug}/`}
+                onClick={(e) => { e.preventDefault(); onNavigate(`/lake/${lake.slug}/`); }}
                 className="w-full py-2 px-3 bg-slate-800 hover:bg-slate-700 text-white rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
               >
                 <span>Full {lake.name} Guide</span>
                 <ArrowRight className="w-3.5 h-3.5" />
-              </button>
+              </a>
             </div>
           ))}
         </div>

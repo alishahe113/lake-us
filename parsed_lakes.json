@@ -1,0 +1,7430 @@
+[
+  {
+    "name": "Big Lake",
+    "type": "Natural lake",
+    "acres": 3085,
+    "stateCode": "AK"
+  },
+  {
+    "name": "Aliceville Lake",
+    "type": "Reservoir",
+    "acres": 8300,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Bankhead Lake",
+    "type": "Reservoir",
+    "acres": 9200,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Bear Creek Lake",
+    "type": "Reservoir",
+    "acres": 670,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Cedar Creek Lake",
+    "type": "Reservoir",
+    "acres": 4200,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Demopolis Lake",
+    "type": "Reservoir",
+    "acres": 10000,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Holt Lake",
+    "type": "Reservoir",
+    "acres": 3296,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Lake Guntersville",
+    "type": "Reservoir",
+    "acres": 67900,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Lake Harris",
+    "type": "Reservoir",
+    "acres": 9780,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Lake Jordan",
+    "type": "Reservoir",
+    "acres": 6800,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Lake Martin",
+    "type": "Reservoir",
+    "acres": 41150,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Lake Mitchell",
+    "type": "Reservoir",
+    "acres": 5850,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Lake Tuscaloosa",
+    "type": "Reservoir",
+    "acres": 5885,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Lay Lake",
+    "type": "Reservoir",
+    "acres": 12000,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Lewis Smith Lake",
+    "type": "Reservoir",
+    "acres": 21200,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Little Bear Creek Lake",
+    "type": "Reservoir",
+    "acres": 1560,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Logan Martin Lake",
+    "type": "Reservoir",
+    "acres": 15263,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Neely Henry Lake",
+    "type": "Reservoir",
+    "acres": 11200,
+    "stateCode": "AL"
+  },
+  {
+    "name": "R.E. \"Bob\" Woodruff Lake",
+    "type": "Reservoir",
+    "acres": 12510,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Thurlow Lake",
+    "type": "Reservoir",
+    "acres": 574,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Upper Bear Creek Lake",
+    "type": "Reservoir",
+    "acres": 1850,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Walter F. George Lake",
+    "type": "Reservoir",
+    "acres": 45181,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Weiss Lake",
+    "type": "Reservoir",
+    "acres": 30200,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Wheeler Lake",
+    "type": "Reservoir",
+    "acres": 67070,
+    "stateCode": "AL"
+  },
+  {
+    "name": "William \"Bill\" Dannelly",
+    "type": "Reservoir",
+    "acres": 17200,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Wilson Lake",
+    "type": "Reservoir",
+    "acres": 15500,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Yates Lake",
+    "type": "Reservoir",
+    "acres": 2000,
+    "stateCode": "AL"
+  },
+  {
+    "name": "Beaver Lake",
+    "type": "Reservoir",
+    "acres": 28200,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Blue Mountain Lake",
+    "type": "Reservoir",
+    "acres": 2890,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Bull Shoals Lake",
+    "type": "Reservoir",
+    "acres": 45440,
+    "stateCode": "AR"
+  },
+  {
+    "name": "De Queen Lake",
+    "type": "Reservoir",
+    "acres": 1680,
+    "stateCode": "AR"
+  },
+  {
+    "name": "DeGray Lake",
+    "type": "Reservoir",
+    "acres": 13800,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Dierks Lake",
+    "type": "Reservoir",
+    "acres": 1360,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Gillham Lake",
+    "type": "Reservoir",
+    "acres": 1370,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Greers Ferry Lake",
+    "type": "Reservoir",
+    "acres": 31500,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Lake Catherine",
+    "type": "Reservoir",
+    "acres": 1940,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Lake Dardanelle",
+    "type": "Reservoir",
+    "acres": 34300,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Lake Erling",
+    "type": "Reservoir",
+    "acres": 7000,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Lake Greeson",
+    "type": "Reservoir",
+    "acres": 7260,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Lake Hamilton",
+    "type": "Reservoir",
+    "acres": 7200,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Lake Maumelle",
+    "type": "Reservoir",
+    "acres": 8900,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Lake Ouachita",
+    "type": "Reservoir",
+    "acres": 40100,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Millwood Lake",
+    "type": "Reservoir",
+    "acres": 29200,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Nimrod Lake",
+    "type": "Reservoir",
+    "acres": 3236,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Norfork Lake",
+    "type": "Reservoir",
+    "acres": 22000,
+    "stateCode": "AR"
+  },
+  {
+    "name": "Alamo Lake",
+    "type": "Reservoir",
+    "acres": 3665,
+    "stateCode": "AZ"
+  },
+  {
+    "name": "Apache Lake",
+    "type": "Reservoir",
+    "acres": 2568,
+    "stateCode": "AZ"
+  },
+  {
+    "name": "Bartlett Lake",
+    "type": "Reservoir",
+    "acres": 2815,
+    "stateCode": "AZ"
+  },
+  {
+    "name": "C.C. Cragin Reservoir",
+    "type": "Reservoir",
+    "acres": 198,
+    "stateCode": "AZ"
+  },
+  {
+    "name": "Canyon Lake",
+    "type": "Reservoir",
+    "acres": 950,
+    "stateCode": "AZ"
+  },
+  {
+    "name": "Horseshoe Lake",
+    "type": "Reservoir",
+    "acres": 3656,
+    "stateCode": "AZ"
+  },
+  {
+    "name": "Imperial Reservoir",
+    "type": "Reservoir",
+    "acres": 5756,
+    "stateCode": "AZ"
+  },
+  {
+    "name": "Lake Havasu",
+    "type": "Reservoir",
+    "acres": 19300,
+    "stateCode": "AZ"
+  },
+  {
+    "name": "Lake Pleasant",
+    "type": "Reservoir",
+    "acres": 9970,
+    "stateCode": "AZ"
+  },
+  {
+    "name": "Lake Powell",
+    "type": "Reservoir",
+    "acres": 161390,
+    "stateCode": "AZ"
+  },
+  {
+    "name": "Lyman Lake",
+    "type": "Reservoir",
+    "acres": 1500,
+    "stateCode": "AZ"
+  },
+  {
+    "name": "Saguaro Lake",
+    "type": "Reservoir",
+    "acres": 1264,
+    "stateCode": "AZ"
+  },
+  {
+    "name": "San Carlos Lake",
+    "type": "Reservoir",
+    "acres": 19500,
+    "stateCode": "AZ"
+  },
+  {
+    "name": "Theodore Roosevelt Lake",
+    "type": "Reservoir",
+    "acres": 21493,
+    "stateCode": "AZ"
+  },
+  {
+    "name": "Antelope Lake",
+    "type": "Reservoir",
+    "acres": 931,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Bass Lake",
+    "type": "Reservoir",
+    "acres": 1166,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Beardsley Lake",
+    "type": "Reservoir",
+    "acres": 720,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Big Bear Lake",
+    "type": "Reservoir",
+    "acres": 2971,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Black Butte Lake",
+    "type": "Reservoir",
+    "acres": 4460,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Boca Reservoir",
+    "type": "Reservoir",
+    "acres": 980,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Bridgeport Reservoir",
+    "type": "Reservoir",
+    "acres": 3150,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Bucks Lake",
+    "type": "Reservoir",
+    "acres": 1827,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Calaveras Reservoir",
+    "type": "Reservoir",
+    "acres": 1450,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Calero Reservoir",
+    "type": "Reservoir",
+    "acres": 349,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Camanche Reservoir",
+    "type": "Reservoir",
+    "acres": 7700,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Camp Far West Reservoir",
+    "type": "Reservoir",
+    "acres": 2000,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Castaic Lake",
+    "type": "Reservoir",
+    "acres": 2235,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Cherry Lake",
+    "type": "Reservoir",
+    "acres": 1600,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Clear Lake",
+    "type": "Natural lake",
+    "acres": 43785,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Courtright",
+    "type": "Reservoir",
+    "acres": 1630,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Diamond Valley Lake",
+    "type": "Reservoir",
+    "acres": 4500,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Don Pedro",
+    "type": "Reservoir",
+    "acres": 12960,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Donner Lake",
+    "type": "Natural lake",
+    "acres": 840,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Eastman Lake",
+    "type": "Reservoir",
+    "acres": 1780,
+    "stateCode": "CA"
+  },
+  {
+    "name": "El Capitan",
+    "type": "Reservoir",
+    "acres": 1530,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Englebright Lake",
+    "type": "Reservoir",
+    "acres": 815,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Folsom Lake",
+    "type": "Reservoir",
+    "acres": 11450,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Fordyce Lake",
+    "type": "Reservoir",
+    "acres": 716,
+    "stateCode": "CA"
+  },
+  {
+    "name": "French Meadows",
+    "type": "Reservoir",
+    "acres": 1408,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Frenchman Lake",
+    "type": "Reservoir",
+    "acres": 1580,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Hensley Lake",
+    "type": "Reservoir",
+    "acres": 1500,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Hetch Hetchy",
+    "type": "Reservoir",
+    "acres": 1972,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Huntington Lake",
+    "type": "Reservoir",
+    "acres": 1441,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Ice House",
+    "type": "Reservoir",
+    "acres": 650,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Independence Lake",
+    "type": "Reservoir",
+    "acres": 700,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Indian Valley",
+    "type": "Reservoir",
+    "acres": 3800,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Keswick",
+    "type": "Reservoir",
+    "acres": 630,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Almanor",
+    "type": "Reservoir",
+    "acres": 28000,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Berryessa",
+    "type": "Reservoir",
+    "acres": 20700,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Cachuma",
+    "type": "Reservoir",
+    "acres": 3250,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Casitas",
+    "type": "Reservoir",
+    "acres": 2760,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Davis",
+    "type": "Reservoir",
+    "acres": 4025,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Del Valle",
+    "type": "Reservoir",
+    "acres": 708,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Eleanor",
+    "type": "Reservoir",
+    "acres": 953,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Isabella",
+    "type": "Reservoir",
+    "acres": 11000,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Kaweah",
+    "type": "Reservoir",
+    "acres": 2154,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake McClure",
+    "type": "Reservoir",
+    "acres": 7147,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Mendocino",
+    "type": "Reservoir",
+    "acres": 1922,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Nacimiento",
+    "type": "Reservoir",
+    "acres": 5400,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Natoma",
+    "type": "Reservoir",
+    "acres": 500,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Oroville",
+    "type": "Reservoir",
+    "acres": 15805,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Perris",
+    "type": "Reservoir",
+    "acres": 2200,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Pillsbury",
+    "type": "Reservoir",
+    "acres": 2280,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Piru",
+    "type": "Reservoir",
+    "acres": 1240,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake San Antonio",
+    "type": "Reservoir",
+    "acres": 5500,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Shastina",
+    "type": "Reservoir",
+    "acres": 1800,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Skinner",
+    "type": "Reservoir",
+    "acres": 1400,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Sonoma",
+    "type": "Reservoir",
+    "acres": 2700,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Tahoe",
+    "type": "Natural lake",
+    "acres": 122200,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Tulloch",
+    "type": "Reservoir",
+    "acres": 1260,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lake Yosemite",
+    "type": "Reservoir",
+    "acres": 500,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lewiston Lake",
+    "type": "Reservoir",
+    "acres": 750,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Loon Lake",
+    "type": "Reservoir",
+    "acres": 1100,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lopez Lake",
+    "type": "Reservoir",
+    "acres": 974,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Los Banos",
+    "type": "Reservoir",
+    "acres": 410,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lower Bear River",
+    "type": "Reservoir",
+    "acres": 727,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Lower Crystal Springs",
+    "type": "Reservoir",
+    "acres": 1323,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Martis Creek Lake",
+    "type": "Reservoir",
+    "acres": 70,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Millerton Lake",
+    "type": "Reservoir",
+    "acres": 4900,
+    "stateCode": "CA"
+  },
+  {
+    "name": "New Bullards Bar",
+    "type": "Reservoir",
+    "acres": 4790,
+    "stateCode": "CA"
+  },
+  {
+    "name": "New Hogan Lake",
+    "type": "Reservoir",
+    "acres": 4410,
+    "stateCode": "CA"
+  },
+  {
+    "name": "New Melones Lake",
+    "type": "Reservoir",
+    "acres": 12500,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Pardee",
+    "type": "Reservoir",
+    "acres": 2134,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Pine Flat Lake",
+    "type": "Reservoir",
+    "acres": 5970,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Prosser Creek",
+    "type": "Reservoir",
+    "acres": 740,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Pyramid Lake",
+    "type": "Reservoir",
+    "acres": 1297,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Rollins Lake",
+    "type": "Reservoir",
+    "acres": 825,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Salton Sea",
+    "type": "Natural lake",
+    "acres": 203520,
+    "stateCode": "CA"
+  },
+  {
+    "name": "San Luis",
+    "type": "Reservoir",
+    "acres": 12700,
+    "stateCode": "CA"
+  },
+  {
+    "name": "San Vicente",
+    "type": "Reservoir",
+    "acres": 1600,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Scotts Flat",
+    "type": "Reservoir",
+    "acres": 850,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Shasta Lake",
+    "type": "Reservoir",
+    "acres": 30000,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Silverwood Lake",
+    "type": "Reservoir",
+    "acres": 976,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Sly Creek",
+    "type": "Reservoir",
+    "acres": 562,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Stampede",
+    "type": "Reservoir",
+    "acres": 3340,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Success Lake",
+    "type": "Reservoir",
+    "acres": 2450,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Thermalito Forebay",
+    "type": "Reservoir",
+    "acres": 300,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Trinity Lake",
+    "type": "Reservoir",
+    "acres": 16400,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Union Valley",
+    "type": "Reservoir",
+    "acres": 2890,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Uvas",
+    "type": "Reservoir",
+    "acres": 270,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Vail Lake",
+    "type": "Reservoir",
+    "acres": 1030,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Whiskeytown Lake",
+    "type": "Reservoir",
+    "acres": 3220,
+    "stateCode": "CA"
+  },
+  {
+    "name": "Antero Reservoir",
+    "type": "Reservoir",
+    "acres": 2500,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Blue Mesa Reservoir",
+    "type": "Reservoir",
+    "acres": 9180,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Boulder Reservoir",
+    "type": "Reservoir",
+    "acres": 700,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Carter Lake",
+    "type": "Reservoir",
+    "acres": 1110,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Chatfield Reservoir",
+    "type": "Reservoir",
+    "acres": 1500,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Cheesman Lake",
+    "type": "Reservoir",
+    "acres": 877,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Cherry Creek Reservoir",
+    "type": "Reservoir",
+    "acres": 880,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Crawford Reservoir",
+    "type": "Reservoir",
+    "acres": 406,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Dillon Reservoir",
+    "type": "Reservoir",
+    "acres": 3233,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Eleven Mile Canyon Reservoir",
+    "type": "Reservoir",
+    "acres": 3405,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Fruitgrowers Reservoir",
+    "type": "Reservoir",
+    "acres": 476,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Grand Lake",
+    "type": "Natural lake",
+    "acres": 507,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Green Mountain Reservoir",
+    "type": "Reservoir",
+    "acres": 2125,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Gross Reservoir",
+    "type": "Reservoir",
+    "acres": 440,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Horsetooth Reservoir",
+    "type": "Reservoir",
+    "acres": 1899,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Jackson Gulch",
+    "type": "Reservoir",
+    "acres": 217,
+    "stateCode": "CO"
+  },
+  {
+    "name": "John Martin",
+    "type": "Reservoir",
+    "acres": 11658,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Lake Estes",
+    "type": "Reservoir",
+    "acres": 185,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Lake Granby",
+    "type": "Reservoir",
+    "acres": 7260,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Lake Nighthorse",
+    "type": "Reservoir",
+    "acres": 1500,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Lemon",
+    "type": "Reservoir",
+    "acres": 622,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Marston Lake",
+    "type": "Reservoir",
+    "acres": 652,
+    "stateCode": "CO"
+  },
+  {
+    "name": "McPhee",
+    "type": "Reservoir",
+    "acres": 4470,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Paonia",
+    "type": "Reservoir",
+    "acres": 334,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Pearl Lake",
+    "type": "Reservoir",
+    "acres": 167,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Pinewood",
+    "type": "Reservoir",
+    "acres": 97,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Platoro",
+    "type": "Reservoir",
+    "acres": 990,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Pueblo",
+    "type": "Reservoir",
+    "acres": 4646,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Ralston",
+    "type": "Reservoir",
+    "acres": 160,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Ridgway",
+    "type": "Reservoir",
+    "acres": 1065,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Rifle Gap",
+    "type": "Reservoir",
+    "acres": 359,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Ruedi",
+    "type": "Reservoir",
+    "acres": 1000,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Shadow Mountain Lake",
+    "type": "Reservoir",
+    "acres": 1346,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Silver Jack",
+    "type": "Reservoir",
+    "acres": 293,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Skaguay",
+    "type": "Reservoir",
+    "acres": 88,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Spinney Mountain",
+    "type": "Reservoir",
+    "acres": 2520,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Standley Lake",
+    "type": "Reservoir",
+    "acres": 1063,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Strontia Springs",
+    "type": "Reservoir",
+    "acres": 98,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Taylor Park",
+    "type": "Reservoir",
+    "acres": 2000,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Trinidad Lake",
+    "type": "Reservoir",
+    "acres": 589,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Turquoise Lake",
+    "type": "Reservoir",
+    "acres": 1780,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Twin Lakes",
+    "type": "Reservoir",
+    "acres": 2700,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Union",
+    "type": "Reservoir",
+    "acres": 717,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Vallecito",
+    "type": "Reservoir",
+    "acres": 2720,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Vega",
+    "type": "Reservoir",
+    "acres": 900,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Williams Fork",
+    "type": "Reservoir",
+    "acres": 1860,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Willow Creek",
+    "type": "Reservoir",
+    "acres": 303,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Wolford Mountain",
+    "type": "Reservoir",
+    "acres": 1550,
+    "stateCode": "CO"
+  },
+  {
+    "name": "Bantam Lake",
+    "type": "Natural lake",
+    "acres": 947,
+    "stateCode": "CT"
+  },
+  {
+    "name": "Candlewood Lake",
+    "type": "Natural lake",
+    "acres": 5420,
+    "stateCode": "CT"
+  },
+  {
+    "name": "Colebrook River Lake",
+    "type": "Reservoir",
+    "acres": 750,
+    "stateCode": "CT"
+  },
+  {
+    "name": "Coventry Lake",
+    "type": "Natural lake",
+    "acres": 373,
+    "stateCode": "CT"
+  },
+  {
+    "name": "East Twin Lake",
+    "type": "Natural lake",
+    "acres": 569,
+    "stateCode": "CT"
+  },
+  {
+    "name": "Lake Quassapaug",
+    "type": "Natural lake",
+    "acres": 296,
+    "stateCode": "CT"
+  },
+  {
+    "name": "Lake Waramaug",
+    "type": "Natural lake",
+    "acres": 656,
+    "stateCode": "CT"
+  },
+  {
+    "name": "Mansfield Hollow Lake",
+    "type": "Reservoir",
+    "acres": 450,
+    "stateCode": "CT"
+  },
+  {
+    "name": "West Thompson Lake",
+    "type": "Reservoir",
+    "acres": 239,
+    "stateCode": "CT"
+  },
+  {
+    "name": "Lums Pond",
+    "type": "Reservoir",
+    "acres": 189,
+    "stateCode": "DE"
+  },
+  {
+    "name": "Alligator Lake",
+    "type": "Natural lake",
+    "acres": 3484,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Crescent Lake",
+    "type": "Natural lake",
+    "acres": 15960,
+    "stateCode": "FL"
+  },
+  {
+    "name": "East Lake Tohopekaliga",
+    "type": "Natural lake",
+    "acres": 11968,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Apopka",
+    "type": "Natural lake",
+    "acres": 30800,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Bradford",
+    "type": "Natural lake",
+    "acres": 178,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Center",
+    "type": "Natural lake",
+    "acres": 351,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Cypress",
+    "type": "Natural lake",
+    "acres": 3192,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Dora",
+    "type": "Natural lake",
+    "acres": 4475,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Eustis",
+    "type": "Natural lake",
+    "acres": 7773,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Gentry",
+    "type": "Natural lake",
+    "acres": 1799,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake George",
+    "type": "Natural lake",
+    "acres": 46000,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Harris",
+    "type": "Natural lake",
+    "acres": 13788,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Hatchineha",
+    "type": "Natural lake",
+    "acres": 5872,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Istokpoga",
+    "type": "Natural lake",
+    "acres": 27692,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Kissimmee",
+    "type": "Natural lake",
+    "acres": 34948,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Lizzie",
+    "type": "Natural lake",
+    "acres": 787,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Marian",
+    "type": "Natural lake",
+    "acres": 5739,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Marion",
+    "type": "Natural lake",
+    "acres": 3021,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Mary Jane",
+    "type": "Natural lake",
+    "acres": 1050,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Minneola",
+    "type": "Natural lake",
+    "acres": 1907,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Monroe",
+    "type": "Natural lake",
+    "acres": 9406,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Okeechobee",
+    "type": "Natural lake",
+    "acres": 448000,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Panasoffkee",
+    "type": "Natural lake",
+    "acres": 4820,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Rosalie",
+    "type": "Natural lake",
+    "acres": 4537,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Talquin",
+    "type": "Reservoir",
+    "acres": 8800,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Tohopekaliga",
+    "type": "Natural lake",
+    "acres": 18810,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Trafford",
+    "type": "Natural lake",
+    "acres": 1500,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Weir",
+    "type": "Natural lake",
+    "acres": 5685,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lake Weohyakapka (Walk-in-Water)",
+    "type": "Natural lake",
+    "acres": 7528,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Lochloosa Lake",
+    "type": "Natural lake",
+    "acres": 5700,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Newnans Lake",
+    "type": "Natural lake",
+    "acres": 7200,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Orange Lake",
+    "type": "Natural lake",
+    "acres": 12550,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Trout Lake",
+    "type": "Natural lake",
+    "acres": 275,
+    "stateCode": "FL"
+  },
+  {
+    "name": "Blue Ridge Lake",
+    "type": "Reservoir",
+    "acres": 3290,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Carters Lake",
+    "type": "Reservoir",
+    "acres": 3220,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Chatuge Lake",
+    "type": "Reservoir",
+    "acres": 7000,
+    "stateCode": "GA"
+  },
+  {
+    "name": "J. Strom Thurmond Lake",
+    "type": "Reservoir",
+    "acres": 71100,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Jackson Lake",
+    "type": "Reservoir",
+    "acres": 4750,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Lake Allatoona",
+    "type": "Reservoir",
+    "acres": 12010,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Lake Blackshear",
+    "type": "Reservoir",
+    "acres": 8500,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Lake Burton",
+    "type": "Reservoir",
+    "acres": 2775,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Lake Harding",
+    "type": "Reservoir",
+    "acres": 5850,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Lake Horton",
+    "type": "Reservoir",
+    "acres": 780,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Lake Kedron",
+    "type": "Reservoir",
+    "acres": 235,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Lake Lanier",
+    "type": "Reservoir",
+    "acres": 38000,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Lake McIntosh",
+    "type": "Reservoir",
+    "acres": 650,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Lake Nottely",
+    "type": "Reservoir",
+    "acres": 4180,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Lake Oconee",
+    "type": "Reservoir",
+    "acres": 19071,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Lake Rabun",
+    "type": "Reservoir",
+    "acres": 835,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Lake Seminole",
+    "type": "Reservoir",
+    "acres": 37500,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Lake Sinclair",
+    "type": "Reservoir",
+    "acres": 15330,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Randy Poynter Lake",
+    "type": "Reservoir",
+    "acres": 650,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Seed Lake",
+    "type": "Reservoir",
+    "acres": 240,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Tallulah Falls Lake",
+    "type": "Reservoir",
+    "acres": 63,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Tugalo Lake",
+    "type": "Reservoir",
+    "acres": 597,
+    "stateCode": "GA"
+  },
+  {
+    "name": "West Point Lake",
+    "type": "Reservoir",
+    "acres": 25900,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Yonah Lake",
+    "type": "Reservoir",
+    "acres": 325,
+    "stateCode": "GA"
+  },
+  {
+    "name": "Wahiawa Reservoir (Lake Wilson)",
+    "type": "Reservoir",
+    "acres": 302,
+    "stateCode": "HI"
+  },
+  {
+    "name": "Big Spirit Lake",
+    "type": "Natural lake",
+    "acres": 5684,
+    "stateCode": "IA"
+  },
+  {
+    "name": "Black Hawk Lake",
+    "type": "Natural lake",
+    "acres": 957,
+    "stateCode": "IA"
+  },
+  {
+    "name": "Clear Lake",
+    "type": "Natural lake",
+    "acres": 3684,
+    "stateCode": "IA"
+  },
+  {
+    "name": "Coralville Lake",
+    "type": "Reservoir",
+    "acres": 5430,
+    "stateCode": "IA"
+  },
+  {
+    "name": "Lake Macbride",
+    "type": "Reservoir",
+    "acres": 940,
+    "stateCode": "IA"
+  },
+  {
+    "name": "Lake Panorama",
+    "type": "Reservoir",
+    "acres": 1270,
+    "stateCode": "IA"
+  },
+  {
+    "name": "Lake Red Rock",
+    "type": "Reservoir",
+    "acres": 15250,
+    "stateCode": "IA"
+  },
+  {
+    "name": "Rathbun Lake",
+    "type": "Reservoir",
+    "acres": 11000,
+    "stateCode": "IA"
+  },
+  {
+    "name": "Saylorville Lake",
+    "type": "Reservoir",
+    "acres": 5950,
+    "stateCode": "IA"
+  },
+  {
+    "name": "Storm Lake",
+    "type": "Natural lake",
+    "acres": 3097,
+    "stateCode": "IA"
+  },
+  {
+    "name": "West Lake Okoboji",
+    "type": "Natural lake",
+    "acres": 3847,
+    "stateCode": "IA"
+  },
+  {
+    "name": "American Falls Reservoir",
+    "type": "Reservoir",
+    "acres": 56000,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Anderson Ranch Reservoir",
+    "type": "Reservoir",
+    "acres": 4815,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Arrowrock Reservoir",
+    "type": "Reservoir",
+    "acres": 3100,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Blackfoot Reservoir",
+    "type": "Reservoir",
+    "acres": 16900,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Brownlee Reservoir",
+    "type": "Reservoir",
+    "acres": 15000,
+    "stateCode": "ID"
+  },
+  {
+    "name": "C.J. Strike Reservoir",
+    "type": "Reservoir",
+    "acres": 7500,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Deadwood Reservoir",
+    "type": "Reservoir",
+    "acres": 3180,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Dworshak Reservoir",
+    "type": "Reservoir",
+    "acres": 17090,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Henrys Lake",
+    "type": "Natural lake",
+    "acres": 6078,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Island Park Reservoir",
+    "type": "Reservoir",
+    "acres": 7280,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Lake Cascade",
+    "type": "Reservoir",
+    "acres": 27700,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Lake Coeur d'Alene",
+    "type": "Natural lake",
+    "acres": 31800,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Lake Lowell",
+    "type": "Reservoir",
+    "acres": 9025,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Lake Pend Oreille",
+    "type": "Natural lake",
+    "acres": 94720,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Lake Waha",
+    "type": "Reservoir",
+    "acres": 91,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Lake Walcott",
+    "type": "Reservoir",
+    "acres": 11000,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Little Wood River",
+    "type": "Reservoir",
+    "acres": 572,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Lucky Peak Lake",
+    "type": "Reservoir",
+    "acres": 3019,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Mackay",
+    "type": "Reservoir",
+    "acres": 1392,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Magic",
+    "type": "Reservoir",
+    "acres": 3740,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Mann Creek",
+    "type": "Reservoir",
+    "acres": 283,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Palisades",
+    "type": "Reservoir",
+    "acres": 16000,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Payette Lake",
+    "type": "Natural lake",
+    "acres": 5330,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Priest Lake",
+    "type": "Natural lake",
+    "acres": 23335,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Redfish Lake",
+    "type": "Natural lake",
+    "acres": 1505,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Ririe",
+    "type": "Reservoir",
+    "acres": 1500,
+    "stateCode": "ID"
+  },
+  {
+    "name": "Carlyle Lake",
+    "type": "Reservoir",
+    "acres": 26000,
+    "stateCode": "IL"
+  },
+  {
+    "name": "Clinton Lake",
+    "type": "Reservoir",
+    "acres": 4900,
+    "stateCode": "IL"
+  },
+  {
+    "name": "Crab Orchard Lake",
+    "type": "Reservoir",
+    "acres": 6965,
+    "stateCode": "IL"
+  },
+  {
+    "name": "Devils Kitchen Lake",
+    "type": "Reservoir",
+    "acres": 810,
+    "stateCode": "IL"
+  },
+  {
+    "name": "Fox Chain o'Lakes",
+    "type": "Natural lake",
+    "acres": 6500,
+    "stateCode": "IL"
+  },
+  {
+    "name": "Lake Decatur",
+    "type": "Reservoir",
+    "acres": 2800,
+    "stateCode": "IL"
+  },
+  {
+    "name": "Lake Mattoon",
+    "type": "Reservoir",
+    "acres": 1050,
+    "stateCode": "IL"
+  },
+  {
+    "name": "Lake Shelbyville",
+    "type": "Reservoir",
+    "acres": 11100,
+    "stateCode": "IL"
+  },
+  {
+    "name": "Lake Springfield",
+    "type": "Reservoir",
+    "acres": 3965,
+    "stateCode": "IL"
+  },
+  {
+    "name": "Little Grassy Lake",
+    "type": "Reservoir",
+    "acres": 1200,
+    "stateCode": "IL"
+  },
+  {
+    "name": "Rend Lake",
+    "type": "Reservoir",
+    "acres": 18900,
+    "stateCode": "IL"
+  },
+  {
+    "name": "Brookville Lake",
+    "type": "Reservoir",
+    "acres": 5248,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Cataract Lake",
+    "type": "Reservoir",
+    "acres": 1400,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Cecil M. Harden Lake",
+    "type": "Reservoir",
+    "acres": 2060,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Cedar Lake",
+    "type": "Natural lake",
+    "acres": 781,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Clear Lake",
+    "type": "Natural lake",
+    "acres": 800,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Eagle Creek Reservoir",
+    "type": "Reservoir",
+    "acres": 1350,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Geist Reservoir",
+    "type": "Reservoir",
+    "acres": 1900,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Hamilton Lake",
+    "type": "Natural lake",
+    "acres": 800,
+    "stateCode": "IN"
+  },
+  {
+    "name": "J. Edward Roush Lake",
+    "type": "Reservoir",
+    "acres": 900,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Lake Freeman",
+    "type": "Reservoir",
+    "acres": 1547,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Lake Lemon",
+    "type": "Reservoir",
+    "acres": 1650,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Lake Maxinkuckee",
+    "type": "Natural lake",
+    "acres": 1864,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Lake Monroe",
+    "type": "Reservoir",
+    "acres": 10750,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Lake Shafer",
+    "type": "Reservoir",
+    "acres": 1290,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Lake Wawasee",
+    "type": "Natural lake",
+    "acres": 3060,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Mississinewa Lake",
+    "type": "Reservoir",
+    "acres": 3180,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Morse",
+    "type": "Reservoir",
+    "acres": 1500,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Patoka Lake",
+    "type": "Reservoir",
+    "acres": 8800,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Prairie Creek",
+    "type": "Reservoir",
+    "acres": 1275,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Salamonie Lake",
+    "type": "Reservoir",
+    "acres": 2855,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Sylvan Lake",
+    "type": "Natural lake",
+    "acres": 669,
+    "stateCode": "IN"
+  },
+  {
+    "name": "Big Hill Lake",
+    "type": "Reservoir",
+    "acres": 1240,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Cedar Bluff Reservoir",
+    "type": "Reservoir",
+    "acres": 6869,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Cheney Reservoir",
+    "type": "Reservoir",
+    "acres": 9550,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Clinton Lake",
+    "type": "Reservoir",
+    "acres": 7000,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Council Grove Lake",
+    "type": "Reservoir",
+    "acres": 3235,
+    "stateCode": "KS"
+  },
+  {
+    "name": "El Dorado Lake",
+    "type": "Reservoir",
+    "acres": 8000,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Elk City Lake",
+    "type": "Reservoir",
+    "acres": 4118,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Fall River Lake",
+    "type": "Reservoir",
+    "acres": 2450,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Hillsdale Lake",
+    "type": "Reservoir",
+    "acres": 4580,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Horsethief Reservoir",
+    "type": "Reservoir",
+    "acres": 450,
+    "stateCode": "KS"
+  },
+  {
+    "name": "John Redmond Reservoir",
+    "type": "Reservoir",
+    "acres": 9400,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Kanopolis Lake",
+    "type": "Reservoir",
+    "acres": 3406,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Keith Sebelius Lake",
+    "type": "Reservoir",
+    "acres": 2181,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Kirwin Reservoir",
+    "type": "Reservoir",
+    "acres": 5079,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Lake Shawnee",
+    "type": "Reservoir",
+    "acres": 416,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Lovewell",
+    "type": "Reservoir",
+    "acres": 2986,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Marion",
+    "type": "Reservoir",
+    "acres": 6160,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Melvern Lake",
+    "type": "Reservoir",
+    "acres": 6930,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Milford Lake",
+    "type": "Reservoir",
+    "acres": 15700,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Perry Lake",
+    "type": "Reservoir",
+    "acres": 11146,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Pomona Lake",
+    "type": "Reservoir",
+    "acres": 4000,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Toronto Lake",
+    "type": "Reservoir",
+    "acres": 2880,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Tuttle Creek Lake",
+    "type": "Reservoir",
+    "acres": 12500,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Waconda Lake",
+    "type": "Reservoir",
+    "acres": 12586,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Webster",
+    "type": "Reservoir",
+    "acres": 3767,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Wilson Lake",
+    "type": "Reservoir",
+    "acres": 9045,
+    "stateCode": "KS"
+  },
+  {
+    "name": "Barren River Lake",
+    "type": "Reservoir",
+    "acres": 10100,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Buckhorn Lake",
+    "type": "Reservoir",
+    "acres": 1230,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Carr Creek Lake",
+    "type": "Reservoir",
+    "acres": 710,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Cave Run Lake",
+    "type": "Reservoir",
+    "acres": 8270,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Dewey Lake",
+    "type": "Reservoir",
+    "acres": 1100,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Fishtrap Lake",
+    "type": "Reservoir",
+    "acres": 1131,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Grayson Lake",
+    "type": "Reservoir",
+    "acres": 1510,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Green River Lake",
+    "type": "Reservoir",
+    "acres": 8210,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Herrington Lake",
+    "type": "Reservoir",
+    "acres": 2335,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Kentucky Lake",
+    "type": "Reservoir",
+    "acres": 160300,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Lake Barkley",
+    "type": "Reservoir",
+    "acres": 57920,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Lake Cumberland",
+    "type": "Reservoir",
+    "acres": 50250,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Laurel River Lake",
+    "type": "Reservoir",
+    "acres": 5600,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Nolin River Lake",
+    "type": "Reservoir",
+    "acres": 5795,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Paintsville Lake",
+    "type": "Reservoir",
+    "acres": 1139,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Rough River Lake",
+    "type": "Reservoir",
+    "acres": 5100,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Taylorsville Lake",
+    "type": "Reservoir",
+    "acres": 3050,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Yatesville Lake",
+    "type": "Reservoir",
+    "acres": 2242,
+    "stateCode": "KY"
+  },
+  {
+    "name": "Bodcau Reservoir",
+    "type": "Reservoir",
+    "acres": 21000,
+    "stateCode": "LA"
+  },
+  {
+    "name": "Bundick Lake",
+    "type": "Reservoir",
+    "acres": 1750,
+    "stateCode": "LA"
+  },
+  {
+    "name": "Catahoula Lake",
+    "type": "Natural lake",
+    "acres": 30000,
+    "stateCode": "LA"
+  },
+  {
+    "name": "Cross Lake",
+    "type": "Reservoir",
+    "acres": 8575,
+    "stateCode": "LA"
+  },
+  {
+    "name": "Cypress-Black Bayou Reservoir",
+    "type": "Reservoir",
+    "acres": 3400,
+    "stateCode": "LA"
+  },
+  {
+    "name": "False River",
+    "type": "Natural lake",
+    "acres": 3212,
+    "stateCode": "LA"
+  },
+  {
+    "name": "Grand Bayou Reservoir",
+    "type": "Reservoir",
+    "acres": 2600,
+    "stateCode": "LA"
+  },
+  {
+    "name": "Lake Bistineau",
+    "type": "Reservoir",
+    "acres": 17000,
+    "stateCode": "LA"
+  },
+  {
+    "name": "Lake Claiborne",
+    "type": "Reservoir",
+    "acres": 6400,
+    "stateCode": "LA"
+  },
+  {
+    "name": "Lake D'Arbonne",
+    "type": "Reservoir",
+    "acres": 15250,
+    "stateCode": "LA"
+  },
+  {
+    "name": "Lake Fausse Pointe",
+    "type": "Natural lake",
+    "acres": 15331,
+    "stateCode": "LA"
+  },
+  {
+    "name": "Lake Palourde",
+    "type": "Natural lake",
+    "acres": 10610,
+    "stateCode": "LA"
+  },
+  {
+    "name": "Lake Pontchartrain",
+    "type": "Natural lake",
+    "acres": 403200,
+    "stateCode": "LA"
+  },
+  {
+    "name": "Nantachie Lake",
+    "type": "Reservoir",
+    "acres": 1580,
+    "stateCode": "LA"
+  },
+  {
+    "name": "Toledo Bend Reservoir",
+    "type": "Reservoir",
+    "acres": 185000,
+    "stateCode": "LA"
+  },
+  {
+    "name": "Wallace Lake",
+    "type": "Reservoir",
+    "acres": 2300,
+    "stateCode": "LA"
+  },
+  {
+    "name": "Ashumet Pond",
+    "type": "Natural lake",
+    "acres": 220,
+    "stateCode": "MA"
+  },
+  {
+    "name": "Assawompset Pond",
+    "type": "Natural lake",
+    "acres": 2404,
+    "stateCode": "MA"
+  },
+  {
+    "name": "Buffumville Lake",
+    "type": "Reservoir",
+    "acres": 200,
+    "stateCode": "MA"
+  },
+  {
+    "name": "East Brimfield Lake",
+    "type": "Reservoir",
+    "acres": 420,
+    "stateCode": "MA"
+  },
+  {
+    "name": "Lake Massapoag",
+    "type": "Natural lake",
+    "acres": 353,
+    "stateCode": "MA"
+  },
+  {
+    "name": "Lake Quannapowitt",
+    "type": "Natural lake",
+    "acres": 250,
+    "stateCode": "MA"
+  },
+  {
+    "name": "Lake Quinsigamond",
+    "type": "Natural lake",
+    "acres": 772,
+    "stateCode": "MA"
+  },
+  {
+    "name": "Littleville Lake",
+    "type": "Reservoir",
+    "acres": 275,
+    "stateCode": "MA"
+  },
+  {
+    "name": "Long Pond",
+    "type": "Natural lake",
+    "acres": 1721,
+    "stateCode": "MA"
+  },
+  {
+    "name": "Onota Lake",
+    "type": "Natural lake",
+    "acres": 617,
+    "stateCode": "MA"
+  },
+  {
+    "name": "Quabbin Reservoir",
+    "type": "Reservoir",
+    "acres": 24529,
+    "stateCode": "MA"
+  },
+  {
+    "name": "Tully Lake",
+    "type": "Reservoir",
+    "acres": 300,
+    "stateCode": "MA"
+  },
+  {
+    "name": "Upper Mystic Lake",
+    "type": "Natural lake",
+    "acres": 178,
+    "stateCode": "MA"
+  },
+  {
+    "name": "Webster Lake",
+    "type": "Natural lake",
+    "acres": 1442,
+    "stateCode": "MA"
+  },
+  {
+    "name": "Wequaquet Lake",
+    "type": "Natural lake",
+    "acres": 654,
+    "stateCode": "MA"
+  },
+  {
+    "name": "Deep Creek Lake",
+    "type": "Reservoir",
+    "acres": 3628,
+    "stateCode": "MD"
+  },
+  {
+    "name": "Jennings Randolph Lake",
+    "type": "Reservoir",
+    "acres": 952,
+    "stateCode": "MD"
+  },
+  {
+    "name": "Savage River Reservoir",
+    "type": "Reservoir",
+    "acres": 360,
+    "stateCode": "MD"
+  },
+  {
+    "name": "St. Mary's Lake",
+    "type": "Reservoir",
+    "acres": 250,
+    "stateCode": "MD"
+  },
+  {
+    "name": "Chesuncook Lake",
+    "type": "Natural lake",
+    "acres": 25183,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Cobbosseecontee Lake",
+    "type": "Natural lake",
+    "acres": 5543,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Cold Stream Pond",
+    "type": "Natural lake",
+    "acres": 3619,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Damariscotta Lake",
+    "type": "Natural lake",
+    "acres": 4381,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Flagstaff Lake",
+    "type": "Natural lake",
+    "acres": 20300,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Grand Lake Matagamon",
+    "type": "Natural lake",
+    "acres": 4165,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Great Pond",
+    "type": "Natural lake",
+    "acres": 8239,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Lewy Lake",
+    "type": "Natural lake",
+    "acres": 469,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Long Lake",
+    "type": "Natural lake",
+    "acres": 4867,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Millinocket Lake",
+    "type": "Natural lake",
+    "acres": 8571,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Moosehead Lake",
+    "type": "Natural lake",
+    "acres": 75451,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Mooselookmeguntic Lake",
+    "type": "Natural lake",
+    "acres": 16300,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Norton Pond",
+    "type": "Natural lake",
+    "acres": 112,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Pushaw Lake",
+    "type": "Natural lake",
+    "acres": 4680,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Rangeley Lake",
+    "type": "Natural lake",
+    "acres": 6302,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Sebago Lake",
+    "type": "Natural lake",
+    "acres": 30513,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Spednic Lake",
+    "type": "Natural lake",
+    "acres": 17219,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Taylor Pond",
+    "type": "Natural lake",
+    "acres": 625,
+    "stateCode": "ME"
+  },
+  {
+    "name": "West Grand Lake",
+    "type": "Natural lake",
+    "acres": 14340,
+    "stateCode": "ME"
+  },
+  {
+    "name": "Austin Lake",
+    "type": "Natural lake",
+    "acres": 1090,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Base Line Lake",
+    "type": "Natural lake",
+    "acres": 254,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Big Manistique Lake",
+    "type": "Natural lake",
+    "acres": 10130,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Black Lake",
+    "type": "Natural lake",
+    "acres": 10130,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Burt Lake",
+    "type": "Natural lake",
+    "acres": 17120,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Cass Lake",
+    "type": "Natural lake",
+    "acres": 1280,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Cisco Lake",
+    "type": "Natural lake",
+    "acres": 506,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Clark Lake",
+    "type": "Natural lake",
+    "acres": 577,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Crystal Lake",
+    "type": "Natural lake",
+    "acres": 9854,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Devils Lake",
+    "type": "Natural lake",
+    "acres": 1330,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Diamond Lake",
+    "type": "Natural lake",
+    "acres": 1078,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Eagle Lake",
+    "type": "Natural lake",
+    "acres": 400,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Elk Lake",
+    "type": "Natural lake",
+    "acres": 7730,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Glen Lake",
+    "type": "Natural lake",
+    "acres": 6286,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Greenwood Reservoir",
+    "type": "Reservoir",
+    "acres": 1073,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Gull Lake",
+    "type": "Natural lake",
+    "acres": 2030,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Gun Lake",
+    "type": "Natural lake",
+    "acres": 2680,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Hamlin Lake",
+    "type": "Natural lake",
+    "acres": 4990,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Higgins Lake",
+    "type": "Natural lake",
+    "acres": 9900,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Houghton Lake",
+    "type": "Natural lake",
+    "acres": 20044,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Hubbard Lake",
+    "type": "Natural lake",
+    "acres": 8850,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Klinger Lake",
+    "type": "Natural lake",
+    "acres": 830,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Lake Charlevoix",
+    "type": "Natural lake",
+    "acres": 17200,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Lake Fenton",
+    "type": "Natural lake",
+    "acres": 845,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Lake Gogebic",
+    "type": "Natural lake",
+    "acres": 13380,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Lake Lansing",
+    "type": "Natural lake",
+    "acres": 1100,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Lake Leelanau",
+    "type": "Natural lake",
+    "acres": 5428,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Lake Macatawa",
+    "type": "Natural lake",
+    "acres": 1780,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Lake Michigamme",
+    "type": "Natural lake",
+    "acres": 4292,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Lake St. Clair",
+    "type": "Natural lake",
+    "acres": 275200,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Lake St. Helen",
+    "type": "Natural lake",
+    "acres": 2400,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Michigamme",
+    "type": "Reservoir",
+    "acres": 7200,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Mullett Lake",
+    "type": "Natural lake",
+    "acres": 16630,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Muskegon Lake",
+    "type": "Natural lake",
+    "acres": 4150,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Otsego Lake",
+    "type": "Natural lake",
+    "acres": 1970,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Paw Paw Lake",
+    "type": "Natural lake",
+    "acres": 890,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Pentwater Lake",
+    "type": "Natural lake",
+    "acres": 431,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Portage Lake",
+    "type": "Natural lake",
+    "acres": 644,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Reeds Lake",
+    "type": "Natural lake",
+    "acres": 283,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Spring Lake",
+    "type": "Natural lake",
+    "acres": 1091,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Torch Lake",
+    "type": "Natural lake",
+    "acres": 18770,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Van Etten Lake",
+    "type": "Natural lake",
+    "acres": 1340,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Walloon Lake",
+    "type": "Natural lake",
+    "acres": 4270,
+    "stateCode": "MI"
+  },
+  {
+    "name": "White Lake",
+    "type": "Natural lake",
+    "acres": 2571,
+    "stateCode": "MI"
+  },
+  {
+    "name": "Bald Eagle Lake",
+    "type": "Natural lake",
+    "acres": 1050,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Bde Maka Ska",
+    "type": "Natural lake",
+    "acres": 401,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Big Sandy Lake",
+    "type": "Natural lake",
+    "acres": 6125,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Big Stone Lake",
+    "type": "Natural lake",
+    "acres": 11984,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Bowstring Lake",
+    "type": "Natural lake",
+    "acres": 9528,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Crane Lake",
+    "type": "Natural lake",
+    "acres": 2921,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Detroit Lake",
+    "type": "Natural lake",
+    "acres": 3067,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Green Lake",
+    "type": "Natural lake",
+    "acres": 5560,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Gull Lake",
+    "type": "Natural lake",
+    "acres": 9418,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Gunflint Lake",
+    "type": "Natural lake",
+    "acres": 4009,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lac La Croix",
+    "type": "Natural lake",
+    "acres": 29597,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lac qui Parle",
+    "type": "Natural lake",
+    "acres": 5589,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lake Bemidji",
+    "type": "Natural lake",
+    "acres": 6596,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lake Harriet",
+    "type": "Natural lake",
+    "acres": 341,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lake Ida",
+    "type": "Natural lake",
+    "acres": 4445,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lake Miltona",
+    "type": "Natural lake",
+    "acres": 5731,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lake Minnetonka",
+    "type": "Natural lake",
+    "acres": 14528,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lake Minnewaska",
+    "type": "Natural lake",
+    "acres": 8050,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lake Nokomis",
+    "type": "Natural lake",
+    "acres": 204,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lake Pepin",
+    "type": "Natural lake",
+    "acres": 29248,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lake Traverse",
+    "type": "Reservoir",
+    "acres": 11200,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lake Vermilion",
+    "type": "Natural lake",
+    "acres": 39271,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lake Waconia",
+    "type": "Natural lake",
+    "acres": 3080,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lake Winnibigoshish",
+    "type": "Natural lake",
+    "acres": 56544,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lake of the Woods",
+    "type": "Natural lake",
+    "acres": 725583,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Leech Lake",
+    "type": "Natural lake",
+    "acres": 102948,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Lower Whitefish Lake",
+    "type": "Natural lake",
+    "acres": 4289,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Medicine Lake",
+    "type": "Natural lake",
+    "acres": 902,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Mille Lacs Lake",
+    "type": "Natural lake",
+    "acres": 132516,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Orwell",
+    "type": "Reservoir",
+    "acres": 832,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Otter Tail Lake",
+    "type": "Natural lake",
+    "acres": 13725,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Pelican Lake",
+    "type": "Natural lake",
+    "acres": 8253,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Pokegama Lake",
+    "type": "Natural lake",
+    "acres": 6612,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Saganaga Lake",
+    "type": "Natural lake",
+    "acres": 13832,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Upper Red Lake",
+    "type": "Natural lake",
+    "acres": 119294,
+    "stateCode": "MN"
+  },
+  {
+    "name": "West Battle Lake",
+    "type": "Natural lake",
+    "acres": 5615,
+    "stateCode": "MN"
+  },
+  {
+    "name": "White Bear Lake",
+    "type": "Natural lake",
+    "acres": 2428,
+    "stateCode": "MN"
+  },
+  {
+    "name": "Blue Springs Lake",
+    "type": "Reservoir",
+    "acres": 720,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Clearwater Lake",
+    "type": "Reservoir",
+    "acres": 1630,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Creve Coeur Lake",
+    "type": "Natural lake",
+    "acres": 320,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Fellows Lake",
+    "type": "Reservoir",
+    "acres": 872,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Harry S. Truman Lake",
+    "type": "Reservoir",
+    "acres": 55600,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Lake Jacomo",
+    "type": "Reservoir",
+    "acres": 970,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Lake Lotawana",
+    "type": "Reservoir",
+    "acres": 600,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Lake Saint Louis",
+    "type": "Natural lake",
+    "acres": 600,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Lake Taneycomo",
+    "type": "Reservoir",
+    "acres": 2200,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Lake Wappapello",
+    "type": "Reservoir",
+    "acres": 8400,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Lake of the Ozarks",
+    "type": "Reservoir",
+    "acres": 54000,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Long Branch Lake",
+    "type": "Reservoir",
+    "acres": 2430,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Longview Lake",
+    "type": "Reservoir",
+    "acres": 930,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Mark Twain Lake",
+    "type": "Reservoir",
+    "acres": 18600,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Pomme de Terre Lake",
+    "type": "Reservoir",
+    "acres": 7820,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Smithville Lake",
+    "type": "Reservoir",
+    "acres": 7190,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Stockton Lake",
+    "type": "Reservoir",
+    "acres": 25000,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Table Rock Lake",
+    "type": "Reservoir",
+    "acres": 43100,
+    "stateCode": "MO"
+  },
+  {
+    "name": "Aberdeen Lake",
+    "type": "Reservoir",
+    "acres": 4121,
+    "stateCode": "MS"
+  },
+  {
+    "name": "Arkabutla Lake",
+    "type": "Reservoir",
+    "acres": 11870,
+    "stateCode": "MS"
+  },
+  {
+    "name": "Bay Springs Lake",
+    "type": "Reservoir",
+    "acres": 6700,
+    "stateCode": "MS"
+  },
+  {
+    "name": "Columbus Lake",
+    "type": "Reservoir",
+    "acres": 8910,
+    "stateCode": "MS"
+  },
+  {
+    "name": "Enid Lake",
+    "type": "Reservoir",
+    "acres": 16130,
+    "stateCode": "MS"
+  },
+  {
+    "name": "Grenada Lake",
+    "type": "Reservoir",
+    "acres": 35820,
+    "stateCode": "MS"
+  },
+  {
+    "name": "Okatibbee Lake",
+    "type": "Reservoir",
+    "acres": 3800,
+    "stateCode": "MS"
+  },
+  {
+    "name": "Pickwick Lake",
+    "type": "Reservoir",
+    "acres": 43100,
+    "stateCode": "MS"
+  },
+  {
+    "name": "Ross Barnett Reservoir",
+    "type": "Reservoir",
+    "acres": 33000,
+    "stateCode": "MS"
+  },
+  {
+    "name": "Sardis Lake",
+    "type": "Reservoir",
+    "acres": 32500,
+    "stateCode": "MS"
+  },
+  {
+    "name": "Wolf Lake",
+    "type": "Natural lake",
+    "acres": 1000,
+    "stateCode": "MS"
+  },
+  {
+    "name": "Bighorn Lake",
+    "type": "Reservoir",
+    "acres": 17200,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Canyon Ferry Lake",
+    "type": "Reservoir",
+    "acres": 35180,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Clark Canyon Reservoir",
+    "type": "Reservoir",
+    "acres": 4935,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Ennis Lake",
+    "type": "Reservoir",
+    "acres": 3715,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Flathead Lake",
+    "type": "Natural lake",
+    "acres": 126080,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Fort Peck Lake",
+    "type": "Reservoir",
+    "acres": 245000,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Fresno Reservoir",
+    "type": "Reservoir",
+    "acres": 5760,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Georgetown Lake",
+    "type": "Reservoir",
+    "acres": 2818,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Gibson Reservoir",
+    "type": "Reservoir",
+    "acres": 1296,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Hebgen Lake",
+    "type": "Natural lake",
+    "acres": 12563,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Helena Valley Reservoir",
+    "type": "Reservoir",
+    "acres": 518,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Hungry Horse Reservoir",
+    "type": "Reservoir",
+    "acres": 23800,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Lake Como",
+    "type": "Reservoir",
+    "acres": 896,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Lake Koocanusa",
+    "type": "Reservoir",
+    "acres": 46700,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Lake McDonald",
+    "type": "Natural lake",
+    "acres": 6823,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Lake Sherburne",
+    "type": "Reservoir",
+    "acres": 1368,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Nelson",
+    "type": "Reservoir",
+    "acres": 4320,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Noxon",
+    "type": "Reservoir",
+    "acres": 7700,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Pishkun",
+    "type": "Reservoir",
+    "acres": 1550,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Seeley Lake",
+    "type": "Natural lake",
+    "acres": 1030,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Tiber",
+    "type": "Reservoir",
+    "acres": 21300,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Whitefish Lake",
+    "type": "Natural lake",
+    "acres": 3328,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Willow Creek",
+    "type": "Reservoir",
+    "acres": 1530,
+    "stateCode": "MT"
+  },
+  {
+    "name": "Apalachia Lake",
+    "type": "Reservoir",
+    "acres": 1070,
+    "stateCode": "NC"
+  },
+  {
+    "name": "B. Everett Jordan Lake",
+    "type": "Reservoir",
+    "acres": 13940,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Bear Creek Lake",
+    "type": "Reservoir",
+    "acres": 473,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Belews Lake",
+    "type": "Reservoir",
+    "acres": 3864,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Blewett Falls Lake",
+    "type": "Reservoir",
+    "acres": 2560,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Falls Lake",
+    "type": "Reservoir",
+    "acres": 12410,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Fontana Lake",
+    "type": "Reservoir",
+    "acres": 10230,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Harris Lake",
+    "type": "Reservoir",
+    "acres": 4100,
+    "stateCode": "NC"
+  },
+  {
+    "name": "High Rock Lake",
+    "type": "Reservoir",
+    "acres": 15180,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Hiwassee Lake",
+    "type": "Reservoir",
+    "acres": 6000,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Hyco Lake",
+    "type": "Reservoir",
+    "acres": 3750,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Lake Crabtree",
+    "type": "Reservoir",
+    "acres": 520,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Lake Gaston",
+    "type": "Reservoir",
+    "acres": 20000,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Lake Glenville",
+    "type": "Reservoir",
+    "acres": 1462,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Lake Hickory",
+    "type": "Reservoir",
+    "acres": 4223,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Lake James",
+    "type": "Reservoir",
+    "acres": 6812,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Lake Mattamuskeet",
+    "type": "Natural lake",
+    "acres": 40000,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Lake Norman",
+    "type": "Reservoir",
+    "acres": 32510,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Lake Rhodhiss",
+    "type": "Reservoir",
+    "acres": 3060,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Lake Sutton",
+    "type": "Reservoir",
+    "acres": 1100,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Lake Tillery",
+    "type": "Reservoir",
+    "acres": 5000,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Lake Townsend",
+    "type": "Reservoir",
+    "acres": 1542,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Lake Waccamaw",
+    "type": "Natural lake",
+    "acres": 8938,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Lookout Shoals Lake",
+    "type": "Reservoir",
+    "acres": 1305,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Mayo Lake",
+    "type": "Reservoir",
+    "acres": 2800,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Mountain Island Lake",
+    "type": "Reservoir",
+    "acres": 3281,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Nantahala Lake",
+    "type": "Reservoir",
+    "acres": 1605,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Oak Hollow Lake",
+    "type": "Reservoir",
+    "acres": 800,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Phelps Lake",
+    "type": "Natural lake",
+    "acres": 15700,
+    "stateCode": "NC"
+  },
+  {
+    "name": "W. Kerr Scott",
+    "type": "Reservoir",
+    "acres": 1475,
+    "stateCode": "NC"
+  },
+  {
+    "name": "Bowman-Haley Reservoir",
+    "type": "Reservoir",
+    "acres": 1740,
+    "stateCode": "ND"
+  },
+  {
+    "name": "Devils Lake",
+    "type": "Natural lake",
+    "acres": 160000,
+    "stateCode": "ND"
+  },
+  {
+    "name": "Dry Lake",
+    "type": "Natural lake",
+    "acres": 9405,
+    "stateCode": "ND"
+  },
+  {
+    "name": "Eastern Stump Lake",
+    "type": "Natural lake",
+    "acres": 17681,
+    "stateCode": "ND"
+  },
+  {
+    "name": "Homme Lake",
+    "type": "Reservoir",
+    "acres": 194,
+    "stateCode": "ND"
+  },
+  {
+    "name": "Jamestown Reservoir",
+    "type": "Reservoir",
+    "acres": 2095,
+    "stateCode": "ND"
+  },
+  {
+    "name": "Lake Ashtabula",
+    "type": "Reservoir",
+    "acres": 5234,
+    "stateCode": "ND"
+  },
+  {
+    "name": "Lake Audubon",
+    "type": "Reservoir",
+    "acres": 16612,
+    "stateCode": "ND"
+  },
+  {
+    "name": "Lake Darling",
+    "type": "Reservoir",
+    "acres": 11270,
+    "stateCode": "ND"
+  },
+  {
+    "name": "Lake Sakakawea",
+    "type": "Reservoir",
+    "acres": 382000,
+    "stateCode": "ND"
+  },
+  {
+    "name": "Lake Tschida",
+    "type": "Reservoir",
+    "acres": 3397,
+    "stateCode": "ND"
+  },
+  {
+    "name": "Morrison Lake",
+    "type": "Natural lake",
+    "acres": 2014,
+    "stateCode": "ND"
+  },
+  {
+    "name": "Patterson Lake",
+    "type": "Reservoir",
+    "acres": 1191,
+    "stateCode": "ND"
+  },
+  {
+    "name": "White Earth Lake",
+    "type": "Natural lake",
+    "acres": 143,
+    "stateCode": "ND"
+  },
+  {
+    "name": "Box Butte Reservoir",
+    "type": "Reservoir",
+    "acres": 1600,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Branched Oak Lake",
+    "type": "Reservoir",
+    "acres": 1800,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Calamus Reservoir",
+    "type": "Reservoir",
+    "acres": 5123,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Cunningham Lake",
+    "type": "Reservoir",
+    "acres": 390,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Davis Creek Reservoir",
+    "type": "Reservoir",
+    "acres": 1140,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Ed Zorinsky Lake",
+    "type": "Reservoir",
+    "acres": 255,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Enders Reservoir",
+    "type": "Reservoir",
+    "acres": 1707,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Harlan County Lake",
+    "type": "Reservoir",
+    "acres": 13250,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Harry Strunk Lake",
+    "type": "Reservoir",
+    "acres": 1850,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Hugh Butler Lake",
+    "type": "Reservoir",
+    "acres": 1629,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Lake McConaughy",
+    "type": "Reservoir",
+    "acres": 30500,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Lake Minatare",
+    "type": "Reservoir",
+    "acres": 2158,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Merritt Reservoir",
+    "type": "Reservoir",
+    "acres": 2906,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Swanson Lake",
+    "type": "Reservoir",
+    "acres": 4974,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Wehrspann Lake",
+    "type": "Reservoir",
+    "acres": 246,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Winters Creek Lake",
+    "type": "Reservoir",
+    "acres": 379,
+    "stateCode": "NE"
+  },
+  {
+    "name": "Bow Lake",
+    "type": "Natural lake",
+    "acres": 1149,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Edward MacDowell Lake",
+    "type": "Reservoir",
+    "acres": 102,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Everett Lake",
+    "type": "Reservoir",
+    "acres": 130,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Great East Lake",
+    "type": "Natural lake",
+    "acres": 1706,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Highland Lake",
+    "type": "Natural lake",
+    "acres": 697,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Hopkinton Lake",
+    "type": "Reservoir",
+    "acres": 220,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Island Pond",
+    "type": "Natural lake",
+    "acres": 179,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Lake Massabesic",
+    "type": "Natural lake",
+    "acres": 2560,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Lake Sunapee",
+    "type": "Natural lake",
+    "acres": 4136,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Lake Winnipesaukee",
+    "type": "Natural lake",
+    "acres": 44586,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Lake Winnisquam",
+    "type": "Natural lake",
+    "acres": 4264,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Mascoma Lake",
+    "type": "Natural lake",
+    "acres": 1165,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Mendums Pond",
+    "type": "Natural lake",
+    "acres": 253,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Newfound Lake",
+    "type": "Natural lake",
+    "acres": 4451,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Northwood Lake",
+    "type": "Natural lake",
+    "acres": 653,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Ossipee Lake",
+    "type": "Natural lake",
+    "acres": 3092,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Otter Brook Lake",
+    "type": "Reservoir",
+    "acres": 90,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Pawtuckaway Lake",
+    "type": "Natural lake",
+    "acres": 784,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Silver Lake",
+    "type": "Natural lake",
+    "acres": 346,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Spofford Lake",
+    "type": "Natural lake",
+    "acres": 732,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Squam Lake",
+    "type": "Natural lake",
+    "acres": 6791,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Surry Mountain Lake",
+    "type": "Reservoir",
+    "acres": 260,
+    "stateCode": "NH"
+  },
+  {
+    "name": "Boonton Reservoir",
+    "type": "Reservoir",
+    "acres": 700,
+    "stateCode": "NJ"
+  },
+  {
+    "name": "Greenwood Lake",
+    "type": "Natural lake",
+    "acres": 1920,
+    "stateCode": "NJ"
+  },
+  {
+    "name": "Highland Lakes",
+    "type": "Natural lake",
+    "acres": 350,
+    "stateCode": "NJ"
+  },
+  {
+    "name": "Lake Hopatcong",
+    "type": "Natural lake",
+    "acres": 2685,
+    "stateCode": "NJ"
+  },
+  {
+    "name": "Lake Mohawk",
+    "type": "Natural lake",
+    "acres": 800,
+    "stateCode": "NJ"
+  },
+  {
+    "name": "Oradell Reservoir",
+    "type": "Reservoir",
+    "acres": 796,
+    "stateCode": "NJ"
+  },
+  {
+    "name": "Round Valley Reservoir",
+    "type": "Reservoir",
+    "acres": 2350,
+    "stateCode": "NJ"
+  },
+  {
+    "name": "Swimming River Reservoir",
+    "type": "Reservoir",
+    "acres": 557,
+    "stateCode": "NJ"
+  },
+  {
+    "name": "Union Lake",
+    "type": "Natural lake",
+    "acres": 898,
+    "stateCode": "NJ"
+  },
+  {
+    "name": "Wanaque Reservoir",
+    "type": "Reservoir",
+    "acres": 1971,
+    "stateCode": "NJ"
+  },
+  {
+    "name": "Woodcliff Lake Reservoir",
+    "type": "Reservoir",
+    "acres": 152,
+    "stateCode": "NJ"
+  },
+  {
+    "name": "Abiquiu Lake",
+    "type": "Reservoir",
+    "acres": 5200,
+    "stateCode": "NM"
+  },
+  {
+    "name": "Avalon Reservoir",
+    "type": "Reservoir",
+    "acres": 941,
+    "stateCode": "NM"
+  },
+  {
+    "name": "Bluewater Lake",
+    "type": "Reservoir",
+    "acres": 1200,
+    "stateCode": "NM"
+  },
+  {
+    "name": "Brantley Lake",
+    "type": "Reservoir",
+    "acres": 3100,
+    "stateCode": "NM"
+  },
+  {
+    "name": "Caballo Lake",
+    "type": "Reservoir",
+    "acres": 11532,
+    "stateCode": "NM"
+  },
+  {
+    "name": "Cochiti Lake",
+    "type": "Reservoir",
+    "acres": 1200,
+    "stateCode": "NM"
+  },
+  {
+    "name": "Conchas Lake",
+    "type": "Reservoir",
+    "acres": 9727,
+    "stateCode": "NM"
+  },
+  {
+    "name": "Eagle Nest Lake",
+    "type": "Reservoir",
+    "acres": 2400,
+    "stateCode": "NM"
+  },
+  {
+    "name": "El Vado Lake",
+    "type": "Reservoir",
+    "acres": 3200,
+    "stateCode": "NM"
+  },
+  {
+    "name": "Elephant Butte Reservoir",
+    "type": "Reservoir",
+    "acres": 35786,
+    "stateCode": "NM"
+  },
+  {
+    "name": "Heron Lake",
+    "type": "Reservoir",
+    "acres": 5900,
+    "stateCode": "NM"
+  },
+  {
+    "name": "Lake Maloya",
+    "type": "Reservoir",
+    "acres": 120,
+    "stateCode": "NM"
+  },
+  {
+    "name": "Lake Sumner",
+    "type": "Reservoir",
+    "acres": 2810,
+    "stateCode": "NM"
+  },
+  {
+    "name": "Navajo Reservoir",
+    "type": "Reservoir",
+    "acres": 15600,
+    "stateCode": "NM"
+  },
+  {
+    "name": "Santa Rosa Lake",
+    "type": "Reservoir",
+    "acres": 3800,
+    "stateCode": "NM"
+  },
+  {
+    "name": "Ute Lake",
+    "type": "Reservoir",
+    "acres": 8200,
+    "stateCode": "NM"
+  },
+  {
+    "name": "Lahontan Reservoir",
+    "type": "Reservoir",
+    "acres": 10000,
+    "stateCode": "NV"
+  },
+  {
+    "name": "Lake Mead",
+    "type": "Reservoir",
+    "acres": 158500,
+    "stateCode": "NV"
+  },
+  {
+    "name": "Lake Mohave",
+    "type": "Reservoir",
+    "acres": 28890,
+    "stateCode": "NV"
+  },
+  {
+    "name": "Little Washoe Lake",
+    "type": "Natural lake",
+    "acres": 250,
+    "stateCode": "NV"
+  },
+  {
+    "name": "Pyramid Lake",
+    "type": "Natural lake",
+    "acres": 112000,
+    "stateCode": "NV"
+  },
+  {
+    "name": "Rye Patch Reservoir",
+    "type": "Reservoir",
+    "acres": 11000,
+    "stateCode": "NV"
+  },
+  {
+    "name": "South Fork Reservoir",
+    "type": "Reservoir",
+    "acres": 1640,
+    "stateCode": "NV"
+  },
+  {
+    "name": "Topaz Lake",
+    "type": "Reservoir",
+    "acres": 2410,
+    "stateCode": "NV"
+  },
+  {
+    "name": "Walker Lake",
+    "type": "Natural lake",
+    "acres": 27000,
+    "stateCode": "NV"
+  },
+  {
+    "name": "Weber Reservoir",
+    "type": "Reservoir",
+    "acres": 500,
+    "stateCode": "NV"
+  },
+  {
+    "name": "Wild Horse Reservoir",
+    "type": "Reservoir",
+    "acres": 2830,
+    "stateCode": "NV"
+  },
+  {
+    "name": "Almond Lake",
+    "type": "Reservoir",
+    "acres": 125,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Ashokan Reservoir",
+    "type": "Reservoir",
+    "acres": 8300,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Canandaigua Lake",
+    "type": "Natural lake",
+    "acres": 10750,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Cannonsville Reservoir",
+    "type": "Reservoir",
+    "acres": 4703,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Cayuga Lake",
+    "type": "Natural lake",
+    "acres": 42240,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Cazenovia Lake",
+    "type": "Natural lake",
+    "acres": 1164,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Chautauqua Lake",
+    "type": "Natural lake",
+    "acres": 13156,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Conesus Lake",
+    "type": "Natural lake",
+    "acres": 3420,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Cuba Lake",
+    "type": "Reservoir",
+    "acres": 454,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Delta Lake",
+    "type": "Reservoir",
+    "acres": 2289,
+    "stateCode": "NY"
+  },
+  {
+    "name": "East Sidney Lake",
+    "type": "Reservoir",
+    "acres": 190,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Great Sacandaga Lake",
+    "type": "Reservoir",
+    "acres": 24707,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Hinckley Reservoir",
+    "type": "Reservoir",
+    "acres": 2800,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Honeoye Lake",
+    "type": "Natural lake",
+    "acres": 1772,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Keuka Lake",
+    "type": "Natural lake",
+    "acres": 11584,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Lake George",
+    "type": "Natural lake",
+    "acres": 28800,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Lake Placid",
+    "type": "Natural lake",
+    "acres": 2173,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Long Lake",
+    "type": "Natural lake",
+    "acres": 4077,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Lower Saranac Lake",
+    "type": "Natural lake",
+    "acres": 2285,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Neversink",
+    "type": "Reservoir",
+    "acres": 1523,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Oneida Lake",
+    "type": "Natural lake",
+    "acres": 50894,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Onondaga Lake",
+    "type": "Natural lake",
+    "acres": 3000,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Otsego Lake",
+    "type": "Natural lake",
+    "acres": 4046,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Owasco Lake",
+    "type": "Natural lake",
+    "acres": 6665,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Pepacton",
+    "type": "Reservoir",
+    "acres": 5763,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Rondout",
+    "type": "Reservoir",
+    "acres": 2052,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Saratoga Lake",
+    "type": "Natural lake",
+    "acres": 3762,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Schoharie",
+    "type": "Reservoir",
+    "acres": 1112,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Schroon Lake",
+    "type": "Natural lake",
+    "acres": 4107,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Seneca Lake",
+    "type": "Natural lake",
+    "acres": 43343,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Skaneateles Lake",
+    "type": "Natural lake",
+    "acres": 8960,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Stillwater",
+    "type": "Reservoir",
+    "acres": 6700,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Whitney Point Lake",
+    "type": "Reservoir",
+    "acres": 1131,
+    "stateCode": "NY"
+  },
+  {
+    "name": "Acton Lake",
+    "type": "Reservoir",
+    "acres": 625,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Alum Creek Lake",
+    "type": "Reservoir",
+    "acres": 3200,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Atwood Lake",
+    "type": "Reservoir",
+    "acres": 1540,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Beach City Lake",
+    "type": "Reservoir",
+    "acres": 420,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Berlin Lake",
+    "type": "Reservoir",
+    "acres": 3590,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Buckeye Lake",
+    "type": "Reservoir",
+    "acres": 3100,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Burr Oak Lake",
+    "type": "Reservoir",
+    "acres": 664,
+    "stateCode": "OH"
+  },
+  {
+    "name": "C.J. Brown Reservoir",
+    "type": "Reservoir",
+    "acres": 2120,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Caesar Creek Lake",
+    "type": "Reservoir",
+    "acres": 2830,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Charles Mill Lake",
+    "type": "Reservoir",
+    "acres": 1350,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Chippewa Lake",
+    "type": "Natural lake",
+    "acres": 330,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Clear Fork Reservoir",
+    "type": "Reservoir",
+    "acres": 971,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Clendening Lake",
+    "type": "Reservoir",
+    "acres": 1800,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Cowan Lake",
+    "type": "Reservoir",
+    "acres": 692,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Deer Creek Lake",
+    "type": "Reservoir",
+    "acres": 1277,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Delaware Lake",
+    "type": "Reservoir",
+    "acres": 1300,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Dillon Lake",
+    "type": "Reservoir",
+    "acres": 1376,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Grand Lake St Marys",
+    "type": "Natural lake",
+    "acres": 13500,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Griggs",
+    "type": "Reservoir",
+    "acres": 387,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Hoover",
+    "type": "Reservoir",
+    "acres": 3272,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Indian Lake",
+    "type": "Natural lake",
+    "acres": 5104,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Kiser Lake",
+    "type": "Natural lake",
+    "acres": 396,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Lake Loramie",
+    "type": "Reservoir",
+    "acres": 1655,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Lake Milton",
+    "type": "Reservoir",
+    "acres": 1685,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Leesville Lake",
+    "type": "Reservoir",
+    "acres": 1000,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Mosquito Creek Lake",
+    "type": "Reservoir",
+    "acres": 7850,
+    "stateCode": "OH"
+  },
+  {
+    "name": "O'Shaughnessy",
+    "type": "Reservoir",
+    "acres": 845,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Paint Creek Lake",
+    "type": "Reservoir",
+    "acres": 1190,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Piedmont Lake",
+    "type": "Reservoir",
+    "acres": 2270,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Pleasant Hill Lake",
+    "type": "Reservoir",
+    "acres": 850,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Rocky Fork Lake",
+    "type": "Reservoir",
+    "acres": 2080,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Senecaville Lake",
+    "type": "Reservoir",
+    "acres": 3550,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Tappan Lake",
+    "type": "Reservoir",
+    "acres": 2350,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Turkeyfoot Lake",
+    "type": "Reservoir",
+    "acres": 318,
+    "stateCode": "OH"
+  },
+  {
+    "name": "West Branch",
+    "type": "Reservoir",
+    "acres": 2650,
+    "stateCode": "OH"
+  },
+  {
+    "name": "West Fork Mill Creek Lake",
+    "type": "Reservoir",
+    "acres": 183,
+    "stateCode": "OH"
+  },
+  {
+    "name": "William H. Harsha Lake",
+    "type": "Reservoir",
+    "acres": 2160,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Wills Creek Lake",
+    "type": "Reservoir",
+    "acres": 375,
+    "stateCode": "OH"
+  },
+  {
+    "name": "Arcadia Lake",
+    "type": "Reservoir",
+    "acres": 1820,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Atoka Reservoir",
+    "type": "Reservoir",
+    "acres": 5477,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Birch Lake",
+    "type": "Reservoir",
+    "acres": 1137,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Broken Bow Lake",
+    "type": "Reservoir",
+    "acres": 14200,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Canton Lake",
+    "type": "Reservoir",
+    "acres": 7910,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Copan Lake",
+    "type": "Reservoir",
+    "acres": 4850,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Fort Cobb Lake",
+    "type": "Reservoir",
+    "acres": 4000,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Fort Gibson Lake",
+    "type": "Reservoir",
+    "acres": 19900,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Fort Supply Lake",
+    "type": "Reservoir",
+    "acres": 1820,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Foss Reservoir",
+    "type": "Reservoir",
+    "acres": 8800,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Grand Lake o' the Cherokees",
+    "type": "Reservoir",
+    "acres": 46500,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Great Salt Plains Lake",
+    "type": "Reservoir",
+    "acres": 8690,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Heyburn Lake",
+    "type": "Reservoir",
+    "acres": 940,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Hugo Lake",
+    "type": "Reservoir",
+    "acres": 13250,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Hulah Lake",
+    "type": "Reservoir",
+    "acres": 3570,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Kaw Lake",
+    "type": "Reservoir",
+    "acres": 17040,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Keystone Lake",
+    "type": "Reservoir",
+    "acres": 23600,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Lake Altus-Lugert",
+    "type": "Reservoir",
+    "acres": 6260,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Lake Carl Blackwell",
+    "type": "Reservoir",
+    "acres": 3370,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Lake Ellsworth",
+    "type": "Reservoir",
+    "acres": 5112,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Lake Eucha",
+    "type": "Reservoir",
+    "acres": 2880,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Lake Eufaula",
+    "type": "Reservoir",
+    "acres": 102000,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Lake Hefner",
+    "type": "Reservoir",
+    "acres": 2500,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Lake Hudson",
+    "type": "Reservoir",
+    "acres": 12000,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Lake Lawtonka",
+    "type": "Reservoir",
+    "acres": 2324,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Lake Murray",
+    "type": "Reservoir",
+    "acres": 5728,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Lake Overholser",
+    "type": "Reservoir",
+    "acres": 1500,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Lake Stanley Draper",
+    "type": "Reservoir",
+    "acres": 2900,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Lake Thunderbird",
+    "type": "Reservoir",
+    "acres": 5377,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Lake Wister",
+    "type": "Reservoir",
+    "acres": 6077,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Lake of the Arbuckles",
+    "type": "Reservoir",
+    "acres": 2350,
+    "stateCode": "OK"
+  },
+  {
+    "name": "McGee Creek",
+    "type": "Reservoir",
+    "acres": 3810,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Oologah Lake",
+    "type": "Reservoir",
+    "acres": 29460,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Pine Creek Lake",
+    "type": "Reservoir",
+    "acres": 3750,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Robert S. Kerr",
+    "type": "Reservoir",
+    "acres": 43000,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Sardis Lake",
+    "type": "Reservoir",
+    "acres": 14360,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Skiatook Lake",
+    "type": "Reservoir",
+    "acres": 10500,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Spavinaw Lake",
+    "type": "Reservoir",
+    "acres": 1637,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Tenkiller Ferry Lake",
+    "type": "Reservoir",
+    "acres": 12900,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Tom Steed",
+    "type": "Reservoir",
+    "acres": 6400,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Waurika Lake",
+    "type": "Reservoir",
+    "acres": 10114,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Webbers Falls",
+    "type": "Reservoir",
+    "acres": 11600,
+    "stateCode": "OK"
+  },
+  {
+    "name": "Agate Lake",
+    "type": "Reservoir",
+    "acres": 216,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Applegate Lake",
+    "type": "Reservoir",
+    "acres": 988,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Beulah Reservoir",
+    "type": "Reservoir",
+    "acres": 1900,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Blue River Lake",
+    "type": "Reservoir",
+    "acres": 980,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Bully Creek Reservoir",
+    "type": "Reservoir",
+    "acres": 911,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Clear Lake",
+    "type": "Reservoir",
+    "acres": 557,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Columbia Gorge",
+    "type": "Reservoir",
+    "acres": 20600,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Cottage Grove Lake",
+    "type": "Reservoir",
+    "acres": 1150,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Cougar Reservoir",
+    "type": "Reservoir",
+    "acres": 1280,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Crane Prairie Reservoir",
+    "type": "Reservoir",
+    "acres": 3420,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Crater Lake",
+    "type": "Natural lake",
+    "acres": 13184,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Crescent Lake",
+    "type": "Reservoir",
+    "acres": 4008,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Detroit Lake",
+    "type": "Reservoir",
+    "acres": 3500,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Dexter Lake",
+    "type": "Reservoir",
+    "acres": 1025,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Diamond Lake",
+    "type": "Natural lake",
+    "acres": 3015,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Dorena Lake",
+    "type": "Reservoir",
+    "acres": 1840,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Emigrant Lake",
+    "type": "Reservoir",
+    "acres": 806,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Fall Creek Lake",
+    "type": "Reservoir",
+    "acres": 1800,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Fern Ridge",
+    "type": "Reservoir",
+    "acres": 9360,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Fish Lake",
+    "type": "Reservoir",
+    "acres": 483,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Foster Lake",
+    "type": "Reservoir",
+    "acres": 1220,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Fourmile Lake",
+    "type": "Reservoir",
+    "acres": 740,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Galesville",
+    "type": "Reservoir",
+    "acres": 640,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Gerber",
+    "type": "Reservoir",
+    "acres": 3815,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Green Peter Lake",
+    "type": "Reservoir",
+    "acres": 3610,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Haystack",
+    "type": "Reservoir",
+    "acres": 233,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Henry Hagg Lake",
+    "type": "Reservoir",
+    "acres": 1113,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Hills Creek Lake",
+    "type": "Reservoir",
+    "acres": 2735,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Howard Prairie Lake",
+    "type": "Reservoir",
+    "acres": 1990,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Hyatt",
+    "type": "Reservoir",
+    "acres": 957,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Lake Billy Chinook",
+    "type": "Reservoir",
+    "acres": 4000,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Lake Celilo",
+    "type": "Reservoir",
+    "acres": 10500,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Lake Owyhee",
+    "type": "Reservoir",
+    "acres": 13900,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Lake Umatilla",
+    "type": "Reservoir",
+    "acres": 48738,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Lemolo Lake",
+    "type": "Reservoir",
+    "acres": 419,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Lookout Point Lake",
+    "type": "Reservoir",
+    "acres": 4300,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Lost Creek Lake",
+    "type": "Reservoir",
+    "acres": 3430,
+    "stateCode": "OR"
+  },
+  {
+    "name": "McKay",
+    "type": "Reservoir",
+    "acres": 1300,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Ochoco",
+    "type": "Reservoir",
+    "acres": 1100,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Odell Lake",
+    "type": "Natural lake",
+    "acres": 3582,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Phillips Lake",
+    "type": "Reservoir",
+    "acres": 2235,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Prineville",
+    "type": "Reservoir",
+    "acres": 3000,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Thief Valley",
+    "type": "Reservoir",
+    "acres": 685,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Unity",
+    "type": "Reservoir",
+    "acres": 943,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Upper Klamath Lake",
+    "type": "Natural lake",
+    "acres": 61543,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Waldo Lake",
+    "type": "Natural lake",
+    "acres": 6272,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Wallowa Lake",
+    "type": "Natural lake",
+    "acres": 1508,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Warm Springs",
+    "type": "Reservoir",
+    "acres": 4194,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Wickiup",
+    "type": "Reservoir",
+    "acres": 10334,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Willow Creek Lake",
+    "type": "Reservoir",
+    "acres": 126,
+    "stateCode": "OR"
+  },
+  {
+    "name": "Allegheny Reservoir",
+    "type": "Reservoir",
+    "acres": 12000,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Aylesworth Creek Lake",
+    "type": "Reservoir",
+    "acres": 4,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Beltzville Lake",
+    "type": "Reservoir",
+    "acres": 949,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Blue Marsh Lake",
+    "type": "Reservoir",
+    "acres": 1147,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Clarke",
+    "type": "Reservoir",
+    "acres": 7360,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Conemaugh River Lake",
+    "type": "Reservoir",
+    "acres": 800,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Conneaut Lake",
+    "type": "Natural lake",
+    "acres": 925,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Cowanesque Lake",
+    "type": "Reservoir",
+    "acres": 1085,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Crooked Creek Lake",
+    "type": "Reservoir",
+    "acres": 350,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Curwensville Lake",
+    "type": "Reservoir",
+    "acres": 790,
+    "stateCode": "PA"
+  },
+  {
+    "name": "East Branch Clarion River Lake",
+    "type": "Reservoir",
+    "acres": 1160,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Foster Joseph Sayers Lake",
+    "type": "Reservoir",
+    "acres": 1730,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Francis E. Walter Reservoir",
+    "type": "Reservoir",
+    "acres": 480,
+    "stateCode": "PA"
+  },
+  {
+    "name": "George B. Stevenson Reservoir",
+    "type": "Reservoir",
+    "acres": 145,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Glendale Lake",
+    "type": "Reservoir",
+    "acres": 1635,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Hammond Lake",
+    "type": "Reservoir",
+    "acres": 680,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Harveys Lake",
+    "type": "Natural lake",
+    "acres": 658,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Kettle Creek Lake",
+    "type": "Reservoir",
+    "acres": 160,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Lake Arthur",
+    "type": "Natural lake",
+    "acres": 3225,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Lake Naomi",
+    "type": "Natural lake",
+    "acres": 277,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Lake Nockamixon",
+    "type": "Reservoir",
+    "acres": 1450,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Lake Wallenpaupack",
+    "type": "Reservoir",
+    "acres": 5700,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Loyalhanna Lake",
+    "type": "Reservoir",
+    "acres": 400,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Mahoning Creek Lake",
+    "type": "Reservoir",
+    "acres": 280,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Marsh Creek",
+    "type": "Reservoir",
+    "acres": 535,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Prompton Lake",
+    "type": "Reservoir",
+    "acres": 290,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Pymatuning",
+    "type": "Reservoir",
+    "acres": 17088,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Raystown Lake",
+    "type": "Reservoir",
+    "acres": 8300,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Shenango River Lake",
+    "type": "Reservoir",
+    "acres": 3560,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Stillwater Lake",
+    "type": "Reservoir",
+    "acres": 83,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Struble",
+    "type": "Reservoir",
+    "acres": 386,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Tioga Lake",
+    "type": "Reservoir",
+    "acres": 498,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Tionesta Lake",
+    "type": "Reservoir",
+    "acres": 480,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Woodcock Creek Lake",
+    "type": "Reservoir",
+    "acres": 333,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Youghiogheny River Lake",
+    "type": "Reservoir",
+    "acres": 2840,
+    "stateCode": "PA"
+  },
+  {
+    "name": "Lago Adjuntas",
+    "type": "Reservoir",
+    "acres": 6,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Blanco",
+    "type": "Reservoir",
+    "acres": 127,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Caonillas",
+    "type": "Reservoir",
+    "acres": 700,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Carite",
+    "type": "Reservoir",
+    "acres": 294,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Cerrillos",
+    "type": "Reservoir",
+    "acres": 525,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Cidra",
+    "type": "Reservoir",
+    "acres": 262,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Coamo",
+    "type": "Reservoir",
+    "acres": 42,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Daguey",
+    "type": "Reservoir",
+    "acres": 3,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Dos Bocas",
+    "type": "Reservoir",
+    "acres": 415,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago El Guineo",
+    "type": "Reservoir",
+    "acres": 47,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Fajardo",
+    "type": "Reservoir",
+    "acres": 75,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Garzas",
+    "type": "Reservoir",
+    "acres": 96,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Guajataca",
+    "type": "Reservoir",
+    "acres": 845,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Guayabal",
+    "type": "Reservoir",
+    "acres": 336,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Guayo",
+    "type": "Reservoir",
+    "acres": 285,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago La Plata",
+    "type": "Reservoir",
+    "acres": 742,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Loco",
+    "type": "Reservoir",
+    "acres": 72,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Loíza (Carraízo)",
+    "type": "Reservoir",
+    "acres": 1042,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Lucchetti",
+    "type": "Reservoir",
+    "acres": 247,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Melania",
+    "type": "Reservoir",
+    "acres": 39,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Patillas",
+    "type": "Reservoir",
+    "acres": 297,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Portugués",
+    "type": "Reservoir",
+    "acres": 71,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Regulador de Isabela",
+    "type": "Reservoir",
+    "acres": 13,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Toa Vaca",
+    "type": "Reservoir",
+    "acres": 796,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago Vivi",
+    "type": "Reservoir",
+    "acres": 2,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Lago de Matrullas",
+    "type": "Reservoir",
+    "acres": 77,
+    "stateCode": "PR"
+  },
+  {
+    "name": "Worden Pond",
+    "type": "Natural lake",
+    "acres": 1043,
+    "stateCode": "RI"
+  },
+  {
+    "name": "Fishing Creek Reservoir",
+    "type": "Reservoir",
+    "acres": 3431,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Lake Blalock",
+    "type": "Reservoir",
+    "acres": 1105,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Lake Greenwood",
+    "type": "Reservoir",
+    "acres": 11400,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Lake Hartwell",
+    "type": "Reservoir",
+    "acres": 56000,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Lake Jocassee",
+    "type": "Reservoir",
+    "acres": 7565,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Lake Keowee",
+    "type": "Reservoir",
+    "acres": 18500,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Lake Marion",
+    "type": "Reservoir",
+    "acres": 110000,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Lake Moultrie",
+    "type": "Reservoir",
+    "acres": 60400,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Lake Murray",
+    "type": "Reservoir",
+    "acres": 50000,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Lake Robinson",
+    "type": "Reservoir",
+    "acres": 2250,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Lake Russell",
+    "type": "Reservoir",
+    "acres": 26650,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Lake Wateree",
+    "type": "Reservoir",
+    "acres": 13025,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Lake William C. Bowen",
+    "type": "Reservoir",
+    "acres": 1534,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Lake Wylie",
+    "type": "Reservoir",
+    "acres": 13443,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Monticello Reservoir",
+    "type": "Reservoir",
+    "acres": 6700,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Parr Shoals",
+    "type": "Reservoir",
+    "acres": 4400,
+    "stateCode": "SC"
+  },
+  {
+    "name": "Angostura Reservoir",
+    "type": "Reservoir",
+    "acres": 4407,
+    "stateCode": "SD"
+  },
+  {
+    "name": "Belle Fourche Reservoir",
+    "type": "Reservoir",
+    "acres": 8063,
+    "stateCode": "SD"
+  },
+  {
+    "name": "Deerfield Reservoir",
+    "type": "Reservoir",
+    "acres": 414,
+    "stateCode": "SD"
+  },
+  {
+    "name": "Lake Francis Case",
+    "type": "Reservoir",
+    "acres": 102000,
+    "stateCode": "SD"
+  },
+  {
+    "name": "Lake Kampeska",
+    "type": "Natural lake",
+    "acres": 5250,
+    "stateCode": "SD"
+  },
+  {
+    "name": "Lake Oahe",
+    "type": "Reservoir",
+    "acres": 370000,
+    "stateCode": "SD"
+  },
+  {
+    "name": "Lake Poinsett",
+    "type": "Natural lake",
+    "acres": 7903,
+    "stateCode": "SD"
+  },
+  {
+    "name": "Lake Sharpe",
+    "type": "Reservoir",
+    "acres": 56884,
+    "stateCode": "SD"
+  },
+  {
+    "name": "Lewis and Clark Lake",
+    "type": "Reservoir",
+    "acres": 31400,
+    "stateCode": "SD"
+  },
+  {
+    "name": "Pactola Reservoir",
+    "type": "Reservoir",
+    "acres": 1232,
+    "stateCode": "SD"
+  },
+  {
+    "name": "Shadehill Reservoir",
+    "type": "Reservoir",
+    "acres": 5000,
+    "stateCode": "SD"
+  },
+  {
+    "name": "Boone Lake",
+    "type": "Reservoir",
+    "acres": 4400,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Center Hill Lake",
+    "type": "Reservoir",
+    "acres": 18220,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Cheatham Lake",
+    "type": "Reservoir",
+    "acres": 7450,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Cherokee Lake",
+    "type": "Reservoir",
+    "acres": 28780,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Chickamauga Lake",
+    "type": "Reservoir",
+    "acres": 36240,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Cordell Hull Lake",
+    "type": "Reservoir",
+    "acres": 11960,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Dale Hollow Lake",
+    "type": "Reservoir",
+    "acres": 27700,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Douglas Lake",
+    "type": "Reservoir",
+    "acres": 28420,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Fort Loudoun Lake",
+    "type": "Reservoir",
+    "acres": 14600,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Fort Patrick Henry Lake",
+    "type": "Reservoir",
+    "acres": 872,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Great Falls Lake",
+    "type": "Reservoir",
+    "acres": 1830,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Melton Hill Lake",
+    "type": "Reservoir",
+    "acres": 5690,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Nickajack Lake",
+    "type": "Reservoir",
+    "acres": 10370,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Normandy Lake",
+    "type": "Reservoir",
+    "acres": 3230,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Norris Lake",
+    "type": "Reservoir",
+    "acres": 33840,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Old Hickory Lake",
+    "type": "Reservoir",
+    "acres": 22500,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Parksville Lake",
+    "type": "Reservoir",
+    "acres": 1930,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Percy Priest Lake",
+    "type": "Reservoir",
+    "acres": 14200,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Reelfoot Lake",
+    "type": "Natural lake",
+    "acres": 15500,
+    "stateCode": "TN"
+  },
+  {
+    "name": "South Holston Lake",
+    "type": "Reservoir",
+    "acres": 7580,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Tellico Lake",
+    "type": "Reservoir",
+    "acres": 15560,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Tims Ford Lake",
+    "type": "Reservoir",
+    "acres": 10700,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Watauga Lake",
+    "type": "Reservoir",
+    "acres": 6430,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Watts Bar Lake",
+    "type": "Reservoir",
+    "acres": 39090,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Woods",
+    "type": "Reservoir",
+    "acres": 3660,
+    "stateCode": "TN"
+  },
+  {
+    "name": "Amistad Reservoir",
+    "type": "Reservoir",
+    "acres": 64900,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Aquilla Lake",
+    "type": "Reservoir",
+    "acres": 3043,
+    "stateCode": "TX"
+  },
+  {
+    "name": "B.A. Steinhagen Lake",
+    "type": "Reservoir",
+    "acres": 10235,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Bardwell Lake",
+    "type": "Reservoir",
+    "acres": 3292,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Belton Lake",
+    "type": "Reservoir",
+    "acres": 12300,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Benbrook Lake",
+    "type": "Reservoir",
+    "acres": 3635,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Bois d'Arc Lake",
+    "type": "Reservoir",
+    "acres": 16526,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Caddo Lake",
+    "type": "Reservoir",
+    "acres": 26800,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Canyon Lake",
+    "type": "Reservoir",
+    "acres": 8200,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Cedar Creek Reservoir",
+    "type": "Reservoir",
+    "acres": 34000,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Champion Creek Reservoir",
+    "type": "Reservoir",
+    "acres": 1577,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Choke Canyon Reservoir",
+    "type": "Reservoir",
+    "acres": 25670,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Clear Lake",
+    "type": "Natural lake",
+    "acres": 2000,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Coleto Creek Reservoir",
+    "type": "Reservoir",
+    "acres": 3100,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Cooper Lake",
+    "type": "Reservoir",
+    "acres": 17009,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Diversion Lake",
+    "type": "Reservoir",
+    "acres": 3397,
+    "stateCode": "TX"
+  },
+  {
+    "name": "E.V. Spence",
+    "type": "Reservoir",
+    "acres": 14640,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Eagle Mountain Lake",
+    "type": "Reservoir",
+    "acres": 9246,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Falcon International",
+    "type": "Reservoir",
+    "acres": 87400,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Fort Phantom Hill",
+    "type": "Reservoir",
+    "acres": 4246,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Granger Lake",
+    "type": "Reservoir",
+    "acres": 4400,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Grapevine Lake",
+    "type": "Reservoir",
+    "acres": 7280,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Greenbelt Lake",
+    "type": "Reservoir",
+    "acres": 1990,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Hords Creek Lake",
+    "type": "Reservoir",
+    "acres": 510,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Houston County Lake",
+    "type": "Reservoir",
+    "acres": 1330,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Hubbard Creek",
+    "type": "Reservoir",
+    "acres": 15687,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Inks Lake",
+    "type": "Reservoir",
+    "acres": 831,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Joe Pool Lake",
+    "type": "Reservoir",
+    "acres": 6680,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Kirby Lake",
+    "type": "Reservoir",
+    "acres": 740,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Abilene",
+    "type": "Reservoir",
+    "acres": 595,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Alan Henry",
+    "type": "Reservoir",
+    "acres": 2880,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Amon G. Carter",
+    "type": "Reservoir",
+    "acres": 1848,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Arlington",
+    "type": "Reservoir",
+    "acres": 1939,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Arrowhead",
+    "type": "Reservoir",
+    "acres": 16200,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Athens",
+    "type": "Reservoir",
+    "acres": 1799,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Austin",
+    "type": "Reservoir",
+    "acres": 1599,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Bob Sandlin",
+    "type": "Reservoir",
+    "acres": 8888,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Bonham",
+    "type": "Reservoir",
+    "acres": 1020,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Bridgeport",
+    "type": "Reservoir",
+    "acres": 11318,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Brownwood",
+    "type": "Reservoir",
+    "acres": 7300,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Bryan",
+    "type": "Reservoir",
+    "acres": 829,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Buchanan",
+    "type": "Reservoir",
+    "acres": 22333,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Cherokee",
+    "type": "Reservoir",
+    "acres": 3464,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Cisco",
+    "type": "Reservoir",
+    "acres": 1050,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Coleman",
+    "type": "Reservoir",
+    "acres": 2000,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Colorado City",
+    "type": "Reservoir",
+    "acres": 1618,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Conroe",
+    "type": "Reservoir",
+    "acres": 21000,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Corpus Christi",
+    "type": "Reservoir",
+    "acres": 18256,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Crook",
+    "type": "Reservoir",
+    "acres": 1060,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Cypress Springs",
+    "type": "Reservoir",
+    "acres": 3252,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Eastland",
+    "type": "Reservoir",
+    "acres": 293,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Fork",
+    "type": "Reservoir",
+    "acres": 26889,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Georgetown",
+    "type": "Reservoir",
+    "acres": 1307,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Graham",
+    "type": "Reservoir",
+    "acres": 2444,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Granbury",
+    "type": "Reservoir",
+    "acres": 8282,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Halbert",
+    "type": "Reservoir",
+    "acres": 603,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Houston",
+    "type": "Reservoir",
+    "acres": 11282,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake J. B. Thomas",
+    "type": "Reservoir",
+    "acres": 7282,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Jacksonville",
+    "type": "Reservoir",
+    "acres": 1320,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Kemp",
+    "type": "Reservoir",
+    "acres": 15357,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Kickapoo",
+    "type": "Reservoir",
+    "acres": 6028,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Leon",
+    "type": "Reservoir",
+    "acres": 1756,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Limestone",
+    "type": "Reservoir",
+    "acres": 12486,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Livingston",
+    "type": "Reservoir",
+    "acres": 83000,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Lyndon B. Johnson",
+    "type": "Reservoir",
+    "acres": 6399,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Mackenzie",
+    "type": "Reservoir",
+    "acres": 896,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Marble Falls",
+    "type": "Reservoir",
+    "acres": 611,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Meredith",
+    "type": "Reservoir",
+    "acres": 16411,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Mexia",
+    "type": "Reservoir",
+    "acres": 1200,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Mineral Wells",
+    "type": "Reservoir",
+    "acres": 474,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Nacogdoches",
+    "type": "Reservoir",
+    "acres": 2212,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Nasworthy",
+    "type": "Reservoir",
+    "acres": 1380,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Nocona",
+    "type": "Reservoir",
+    "acres": 1362,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake O' the Pines",
+    "type": "Reservoir",
+    "acres": 18680,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Palestine",
+    "type": "Reservoir",
+    "acres": 23112,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Palo Pinto",
+    "type": "Reservoir",
+    "acres": 2399,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Pat Cleburne",
+    "type": "Reservoir",
+    "acres": 1558,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Ray Hubbard",
+    "type": "Reservoir",
+    "acres": 20947,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Ray Roberts",
+    "type": "Reservoir",
+    "acres": 29350,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Stamford",
+    "type": "Reservoir",
+    "acres": 5124,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Striker",
+    "type": "Reservoir",
+    "acres": 1954,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Sulphur Springs",
+    "type": "Reservoir",
+    "acres": 1340,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Tawakoni",
+    "type": "Reservoir",
+    "acres": 36700,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Texana",
+    "type": "Reservoir",
+    "acres": 10119,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Texoma",
+    "type": "Reservoir",
+    "acres": 89000,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Travis",
+    "type": "Reservoir",
+    "acres": 18930,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Tyler",
+    "type": "Reservoir",
+    "acres": 4714,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Waco",
+    "type": "Reservoir",
+    "acres": 8190,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Waxahachie",
+    "type": "Reservoir",
+    "acres": 657,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Weatherford",
+    "type": "Reservoir",
+    "acres": 1112,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Whitney",
+    "type": "Reservoir",
+    "acres": 23500,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lake Worth",
+    "type": "Reservoir",
+    "acres": 3458,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lavon Lake",
+    "type": "Reservoir",
+    "acres": 20622,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lewisville Lake",
+    "type": "Reservoir",
+    "acres": 27175,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Lost Creek",
+    "type": "Reservoir",
+    "acres": 413,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Martin Lake",
+    "type": "Reservoir",
+    "acres": 4981,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Medina Lake",
+    "type": "Reservoir",
+    "acres": 6066,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Millers Creek",
+    "type": "Reservoir",
+    "acres": 2212,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Monticello",
+    "type": "Reservoir",
+    "acres": 2001,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Moss Lake",
+    "type": "Reservoir",
+    "acres": 1140,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Mountain Creek Lake",
+    "type": "Reservoir",
+    "acres": 2710,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Murvaul Lake",
+    "type": "Reservoir",
+    "acres": 3438,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Navarro Mills Lake",
+    "type": "Reservoir",
+    "acres": 5070,
+    "stateCode": "TX"
+  },
+  {
+    "name": "New Terrell City Lake",
+    "type": "Reservoir",
+    "acres": 849,
+    "stateCode": "TX"
+  },
+  {
+    "name": "O.C. Fisher Lake",
+    "type": "Reservoir",
+    "acres": 5440,
+    "stateCode": "TX"
+  },
+  {
+    "name": "O.H. Ivie",
+    "type": "Reservoir",
+    "acres": 19149,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Oak Creek",
+    "type": "Reservoir",
+    "acres": 2375,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Palo Duro",
+    "type": "Reservoir",
+    "acres": 2407,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Pat Mayse Lake",
+    "type": "Reservoir",
+    "acres": 5638,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Possum Kingdom Lake",
+    "type": "Reservoir",
+    "acres": 17914,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Proctor Lake",
+    "type": "Reservoir",
+    "acres": 4610,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Red Bluff",
+    "type": "Reservoir",
+    "acres": 7495,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Richland-Chambers",
+    "type": "Reservoir",
+    "acres": 42979,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Sam Rayburn",
+    "type": "Reservoir",
+    "acres": 114500,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Somerville Lake",
+    "type": "Reservoir",
+    "acres": 11460,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Stillhouse Hollow Lake",
+    "type": "Reservoir",
+    "acres": 6430,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Twin Buttes",
+    "type": "Reservoir",
+    "acres": 9082,
+    "stateCode": "TX"
+  },
+  {
+    "name": "White River Lake",
+    "type": "Reservoir",
+    "acres": 1418,
+    "stateCode": "TX"
+  },
+  {
+    "name": "White Rock Lake",
+    "type": "Reservoir",
+    "acres": 995,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Wright Patman Lake",
+    "type": "Reservoir",
+    "acres": 20300,
+    "stateCode": "TX"
+  },
+  {
+    "name": "Bear Lake",
+    "type": "Natural lake",
+    "acres": 70000,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Causey Reservoir",
+    "type": "Reservoir",
+    "acres": 136,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Currant Creek Reservoir",
+    "type": "Reservoir",
+    "acres": 300,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Deer Creek Reservoir",
+    "type": "Reservoir",
+    "acres": 2965,
+    "stateCode": "UT"
+  },
+  {
+    "name": "East Canyon Reservoir",
+    "type": "Reservoir",
+    "acres": 680,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Echo Reservoir",
+    "type": "Reservoir",
+    "acres": 1394,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Fish Lake",
+    "type": "Natural lake",
+    "acres": 2600,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Flaming Gorge Reservoir",
+    "type": "Reservoir",
+    "acres": 42020,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Great Salt Lake",
+    "type": "Natural lake",
+    "acres": 950000,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Huntington North Reservoir",
+    "type": "Reservoir",
+    "acres": 242,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Hyrum Reservoir",
+    "type": "Reservoir",
+    "acres": 480,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Joes Valley Reservoir",
+    "type": "Reservoir",
+    "acres": 1170,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Jordanelle Reservoir",
+    "type": "Reservoir",
+    "acres": 3068,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Lost Creek Reservoir",
+    "type": "Reservoir",
+    "acres": 365,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Moon Lake",
+    "type": "Reservoir",
+    "acres": 770,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Newton",
+    "type": "Reservoir",
+    "acres": 350,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Panguitch Lake",
+    "type": "Natural lake",
+    "acres": 1248,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Pineview",
+    "type": "Reservoir",
+    "acres": 2874,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Red Fleet",
+    "type": "Reservoir",
+    "acres": 750,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Rockport",
+    "type": "Reservoir",
+    "acres": 1080,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Sand Hollow",
+    "type": "Reservoir",
+    "acres": 1322,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Scofield",
+    "type": "Reservoir",
+    "acres": 2815,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Starvation",
+    "type": "Reservoir",
+    "acres": 3300,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Stateline",
+    "type": "Reservoir",
+    "acres": 304,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Steinaker",
+    "type": "Reservoir",
+    "acres": 820,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Strawberry",
+    "type": "Reservoir",
+    "acres": 17164,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Upper Stillwater",
+    "type": "Reservoir",
+    "acres": 329,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Utah Lake",
+    "type": "Natural lake",
+    "acres": 96000,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Willard Bay",
+    "type": "Reservoir",
+    "acres": 9900,
+    "stateCode": "UT"
+  },
+  {
+    "name": "Anna",
+    "type": "Reservoir",
+    "acres": 13000,
+    "stateCode": "VA"
+  },
+  {
+    "name": "Claytor Lake",
+    "type": "Reservoir",
+    "acres": 4472,
+    "stateCode": "VA"
+  },
+  {
+    "name": "John H. Kerr Reservoir",
+    "type": "Reservoir",
+    "acres": 50000,
+    "stateCode": "VA"
+  },
+  {
+    "name": "John W. Flannagan Reservoir",
+    "type": "Reservoir",
+    "acres": 1143,
+    "stateCode": "VA"
+  },
+  {
+    "name": "Lake Moomaw",
+    "type": "Reservoir",
+    "acres": 2530,
+    "stateCode": "VA"
+  },
+  {
+    "name": "Lake of the Woods",
+    "type": "Reservoir",
+    "acres": 500,
+    "stateCode": "VA"
+  },
+  {
+    "name": "Leesville Lake",
+    "type": "Reservoir",
+    "acres": 3270,
+    "stateCode": "VA"
+  },
+  {
+    "name": "Little River Reservoir",
+    "type": "Reservoir",
+    "acres": 435,
+    "stateCode": "VA"
+  },
+  {
+    "name": "Philpott Lake",
+    "type": "Reservoir",
+    "acres": 2880,
+    "stateCode": "VA"
+  },
+  {
+    "name": "Smith Mountain Lake",
+    "type": "Reservoir",
+    "acres": 20600,
+    "stateCode": "VA"
+  },
+  {
+    "name": "Swift Creek",
+    "type": "Reservoir",
+    "acres": 1700,
+    "stateCode": "VA"
+  },
+  {
+    "name": "Harriman Reservoir",
+    "type": "Reservoir",
+    "acres": 2184,
+    "stateCode": "VT"
+  },
+  {
+    "name": "Lake Bomoseen",
+    "type": "Natural lake",
+    "acres": 2400,
+    "stateCode": "VT"
+  },
+  {
+    "name": "Lake Champlain",
+    "type": "Natural lake",
+    "acres": 290000,
+    "stateCode": "VT"
+  },
+  {
+    "name": "Lake Dunmore",
+    "type": "Natural lake",
+    "acres": 985,
+    "stateCode": "VT"
+  },
+  {
+    "name": "Lake Memphremagog",
+    "type": "Natural lake",
+    "acres": 26880,
+    "stateCode": "VT"
+  },
+  {
+    "name": "North Hartland Lake",
+    "type": "Reservoir",
+    "acres": 215,
+    "stateCode": "VT"
+  },
+  {
+    "name": "North Springfield Lake",
+    "type": "Reservoir",
+    "acres": 100,
+    "stateCode": "VT"
+  },
+  {
+    "name": "Townshend Lake",
+    "type": "Reservoir",
+    "acres": 95,
+    "stateCode": "VT"
+  },
+  {
+    "name": "Baker Lake",
+    "type": "Reservoir",
+    "acres": 4800,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Banks Lake",
+    "type": "Reservoir",
+    "acres": 26886,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Bennington Lake",
+    "type": "Reservoir",
+    "acres": 52,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Billy Clapp Lake",
+    "type": "Reservoir",
+    "acres": 974,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Bumping Lake",
+    "type": "Reservoir",
+    "acres": 1354,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Cle Elum Lake",
+    "type": "Reservoir",
+    "acres": 4566,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Conconully Reservoir",
+    "type": "Reservoir",
+    "acres": 383,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Diablo Lake",
+    "type": "Reservoir",
+    "acres": 804,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Kachess Lake",
+    "type": "Reservoir",
+    "acres": 4540,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Keechelus Lake",
+    "type": "Reservoir",
+    "acres": 2560,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Chelan",
+    "type": "Natural lake",
+    "acres": 32500,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Crescent",
+    "type": "Natural lake",
+    "acres": 5127,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Cushman",
+    "type": "Reservoir",
+    "acres": 4010,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Entiat",
+    "type": "Reservoir",
+    "acres": 9810,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Herbert G. West",
+    "type": "Reservoir",
+    "acres": 6590,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Lenore",
+    "type": "Natural lake",
+    "acres": 1406,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Merwin",
+    "type": "Reservoir",
+    "acres": 3835,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Ozette",
+    "type": "Natural lake",
+    "acres": 7787,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Pateros",
+    "type": "Reservoir",
+    "acres": 9740,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Quinault",
+    "type": "Natural lake",
+    "acres": 3730,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Roosevelt",
+    "type": "Reservoir",
+    "acres": 79000,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Sacajawea",
+    "type": "Reservoir",
+    "acres": 8400,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Sammamish",
+    "type": "Natural lake",
+    "acres": 4897,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Shannon",
+    "type": "Reservoir",
+    "acres": 2140,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Tapps",
+    "type": "Reservoir",
+    "acres": 2700,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Wallula",
+    "type": "Reservoir",
+    "acres": 38800,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Washington",
+    "type": "Natural lake",
+    "acres": 21600,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Wenatchee",
+    "type": "Natural lake",
+    "acres": 2480,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lake Whatcom",
+    "type": "Natural lake",
+    "acres": 5000,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Lower Granite Lake",
+    "type": "Reservoir",
+    "acres": 8900,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Moses Lake",
+    "type": "Natural lake",
+    "acres": 6500,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Osoyoos Lake",
+    "type": "Natural lake",
+    "acres": 5729,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Potholes",
+    "type": "Reservoir",
+    "acres": 27800,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Priest Rapids Lake",
+    "type": "Reservoir",
+    "acres": 7580,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Riffe Lake",
+    "type": "Reservoir",
+    "acres": 10737,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Rimrock Lake",
+    "type": "Reservoir",
+    "acres": 2546,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Ross Lake",
+    "type": "Reservoir",
+    "acres": 11700,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Rufus Woods Lake",
+    "type": "Reservoir",
+    "acres": 8000,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Scooteney",
+    "type": "Reservoir",
+    "acres": 711,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Soap Lake",
+    "type": "Natural lake",
+    "acres": 1280,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Spirit Lake",
+    "type": "Natural lake",
+    "acres": 2200,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Swift",
+    "type": "Reservoir",
+    "acres": 4680,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Vancouver Lake",
+    "type": "Natural lake",
+    "acres": 2287,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Wanapum Lake",
+    "type": "Reservoir",
+    "acres": 14680,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Wynoochee Lake",
+    "type": "Reservoir",
+    "acres": 1003,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Yale Lake",
+    "type": "Reservoir",
+    "acres": 3600,
+    "stateCode": "WA"
+  },
+  {
+    "name": "Anvil Lake",
+    "type": "Natural lake",
+    "acres": 377,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Big Cedar Lake",
+    "type": "Natural lake",
+    "acres": 937,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Big Eau Pleine Reservoir",
+    "type": "Reservoir",
+    "acres": 6677,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Browns Lake",
+    "type": "Natural lake",
+    "acres": 397,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Castle Rock Lake",
+    "type": "Reservoir",
+    "acres": 13955,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Delavan Lake",
+    "type": "Natural lake",
+    "acres": 1906,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Devil's Lake",
+    "type": "Natural lake",
+    "acres": 374,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Green Lake",
+    "type": "Natural lake",
+    "acres": 7346,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lac La Belle",
+    "type": "Natural lake",
+    "acres": 1154,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lac Vieux Desert",
+    "type": "Natural lake",
+    "acres": 4017,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lake Beulah",
+    "type": "Natural lake",
+    "acres": 812,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lake Elizabeth",
+    "type": "Natural lake",
+    "acres": 725,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lake Geneva",
+    "type": "Natural lake",
+    "acres": 5401,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lake Kegonsa",
+    "type": "Natural lake",
+    "acres": 3200,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lake Koshkonong",
+    "type": "Natural lake",
+    "acres": 10460,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lake Mendota",
+    "type": "Natural lake",
+    "acres": 9842,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lake Minocqua",
+    "type": "Natural lake",
+    "acres": 1339,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lake Monona",
+    "type": "Natural lake",
+    "acres": 3359,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lake Onalaska",
+    "type": "Natural lake",
+    "acres": 7688,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lake Poygan",
+    "type": "Natural lake",
+    "acres": 14024,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lake Waubesa",
+    "type": "Natural lake",
+    "acres": 2074,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lake Winnebago",
+    "type": "Natural lake",
+    "acres": 131939,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lake Wissota",
+    "type": "Reservoir",
+    "acres": 6148,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Lauderdale Lakes",
+    "type": "Natural lake",
+    "acres": 807,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Nagawicka Lake",
+    "type": "Natural lake",
+    "acres": 981,
+    "stateCode": "WI"
+  },
+  {
+    "name": "North Lake",
+    "type": "Natural lake",
+    "acres": 440,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Oconomowoc Lake",
+    "type": "Natural lake",
+    "acres": 818,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Okauchee Lake",
+    "type": "Natural lake",
+    "acres": 1210,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Petenwell Lake",
+    "type": "Natural lake",
+    "acres": 23173,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Pewaukee Lake",
+    "type": "Natural lake",
+    "acres": 2437,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Pine Lake",
+    "type": "Natural lake",
+    "acres": 711,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Pleasant Lake",
+    "type": "Natural lake",
+    "acres": 120,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Powers Lake",
+    "type": "Natural lake",
+    "acres": 451,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Puckaway Lake",
+    "type": "Natural lake",
+    "acres": 5013,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Shawano Lake",
+    "type": "Natural lake",
+    "acres": 6178,
+    "stateCode": "WI"
+  },
+  {
+    "name": "Beech Fork Lake",
+    "type": "Reservoir",
+    "acres": 720,
+    "stateCode": "WV"
+  },
+  {
+    "name": "Bluestone Lake",
+    "type": "Reservoir",
+    "acres": 2040,
+    "stateCode": "WV"
+  },
+  {
+    "name": "Burnsville Lake",
+    "type": "Reservoir",
+    "acres": 968,
+    "stateCode": "WV"
+  },
+  {
+    "name": "Cheat Lake",
+    "type": "Reservoir",
+    "acres": 1730,
+    "stateCode": "WV"
+  },
+  {
+    "name": "East Lynn Lake",
+    "type": "Reservoir",
+    "acres": 1005,
+    "stateCode": "WV"
+  },
+  {
+    "name": "R.D. Bailey Lake",
+    "type": "Reservoir",
+    "acres": 630,
+    "stateCode": "WV"
+  },
+  {
+    "name": "Stonewall Jackson Lake",
+    "type": "Reservoir",
+    "acres": 2650,
+    "stateCode": "WV"
+  },
+  {
+    "name": "Summersville Lake",
+    "type": "Reservoir",
+    "acres": 2700,
+    "stateCode": "WV"
+  },
+  {
+    "name": "Sutton Lake",
+    "type": "Reservoir",
+    "acres": 1520,
+    "stateCode": "WV"
+  },
+  {
+    "name": "Tygart Lake",
+    "type": "Reservoir",
+    "acres": 1750,
+    "stateCode": "WV"
+  },
+  {
+    "name": "Alcova Reservoir",
+    "type": "Reservoir",
+    "acres": 2470,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Big Sandy Reservoir",
+    "type": "Reservoir",
+    "acres": 2919,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Boysen Reservoir",
+    "type": "Reservoir",
+    "acres": 19560,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Buffalo Bill Reservoir",
+    "type": "Reservoir",
+    "acres": 8150,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Bull Lake Reservoir",
+    "type": "Reservoir",
+    "acres": 2942,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Eden Reservoir",
+    "type": "Reservoir",
+    "acres": 1100,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Fontenelle Reservoir",
+    "type": "Reservoir",
+    "acres": 8058,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Fremont Lake",
+    "type": "Natural lake",
+    "acres": 5050,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Glendo Reservoir",
+    "type": "Reservoir",
+    "acres": 12000,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Gray Reef Reservoir",
+    "type": "Reservoir",
+    "acres": 182,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Guernsey Reservoir",
+    "type": "Reservoir",
+    "acres": 2400,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Jackson Lake",
+    "type": "Natural lake",
+    "acres": 25540,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Keyhole Reservoir",
+    "type": "Reservoir",
+    "acres": 13700,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Meeks Cabin Reservoir",
+    "type": "Reservoir",
+    "acres": 473,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Ocean Lake",
+    "type": "Reservoir",
+    "acres": 6428,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Pathfinder",
+    "type": "Reservoir",
+    "acres": 22014,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Pilot Butte",
+    "type": "Reservoir",
+    "acres": 900,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Seminoe",
+    "type": "Reservoir",
+    "acres": 20291,
+    "stateCode": "WY"
+  },
+  {
+    "name": "Yellowstone Lake",
+    "type": "Natural lake",
+    "acres": 87040,
+    "stateCode": "WY"
+  }
+]

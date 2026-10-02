@@ -8,6 +8,28 @@ import { generateLakeSeo, generateStateSeo, generatePageSeo } from '../src/utils
 import { getCanonicalUrl } from '../src/utils/canonical.ts';
 import { SeoMetadata } from '../src/types/lake.ts';
 
+// Setup minimal browser polyfills for Node.js SSR rendering
+const g = globalThis as any;
+g.window = {
+  location: { pathname: '/' },
+  addEventListener: () => {},
+  removeEventListener: () => {},
+  history: { pushState: () => {} },
+  scrollTo: () => {},
+  requestAnimationFrame: (cb: any) => setTimeout(cb, 0),
+  cancelAnimationFrame: () => {},
+  screen: {},
+  devicePixelRatio: 1,
+};
+g.document = {
+  title: '',
+  querySelector: () => null,
+  querySelectorAll: () => [],
+  documentElement: { style: {} },
+  createElement: () => ({ style: {} }),
+  getElementsByTagName: () => [],
+};
+
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const distDir = path.resolve(__dirname, '../dist');
@@ -27,12 +49,34 @@ interface RouteToRender {
 
 const routesToRender: RouteToRender[] = [];
 
-// 1. Core Pages
+// 1. Core Pages (including Homepage '/')
 CORE_PAGES.forEach(page => {
-  if (page.path === '/') return; // index.html already exists at dist/index.html
-
   let seo: SeoMetadata;
-  if (page.path === '/water-level-calculator/') {
+  if (page.path === '/') {
+    seo = {
+      title: 'Lake Maps – US Lake Database, Interactive Maps & Depths',
+      description: 'Authoritative United States lake database and interactive maps. Explore verified lake depth, acreage, elevations, coordinates, boat ramps, and fishing spots.',
+      canonicalUrl: getCanonicalUrl('/'),
+      h1: 'Lake Maps: Explore Lakes Across the United States',
+      breadcrumbs: [{ name: 'Home', path: '/' }],
+      ogType: 'website',
+      ogImage: 'https://lake-maps.us/og-image.jpg',
+      schema: [
+        {
+          '@context': 'https://schema.org',
+          '@type': 'WebSite',
+          name: 'Lake Maps',
+          url: 'https://lake-maps.us/',
+          description: 'Authoritative United States lake directory and interactive mapping engine.',
+          potentialAction: {
+            '@type': 'SearchAction',
+            target: 'https://lake-maps.us/?q={search_term_string}',
+            'query-input': 'required name=search_term_string',
+          },
+        },
+      ],
+    };
+  } else if (page.path === '/water-level-calculator/') {
     seo = {
       title: 'Lake Water Level & Storage Volume Calculator | Lake Maps',
       description: 'Calculate reservoir water level departure, storage volume fluctuations in acre-feet and gallons, horizontal shoreline displacement, and refill projections.',
@@ -219,7 +263,7 @@ indexableLakes.forEach(lake => {
   routesToRender.push({ path: `/lake/${lake.slug}/`, seo });
 });
 
-console.log(`Pre-rendering ${routesToRender.length} static HTML pages for Hostinger / Apache / CDN deployment...`);
+console.log(`Pre-rendering ${routesToRender.length} static HTML pages with full SSR markup...`);
 
 function injectSeoIntoHtml(html: string, seo: SeoMetadata): string {
   let output = html;
@@ -300,29 +344,66 @@ function injectSeoIntoHtml(html: string, seo: SeoMetadata): string {
   return output;
 }
 
-let count = 0;
-for (const route of routesToRender) {
-  const cleanRoute = route.path.replace(/^\//, '').replace(/\/$/, '');
-  const targetDir = path.join(distDir, cleanRoute);
+async function renderAll() {
+  const React = await import('react');
+  const { renderToString } = await import('react-dom/server');
+  const { default: App } = await import('../src/App.tsx');
 
-  fs.mkdirSync(targetDir, { recursive: true });
+  let count = 0;
+  for (const route of routesToRender) {
+    const cleanRoute = route.path.replace(/^\//, '').replace(/\/$/, '');
+    let targetHtmlPath: string;
 
-  const targetHtmlPath = path.join(targetDir, 'index.html');
-  const renderedHtml = injectSeoIntoHtml(templateHtml, route.seo);
+    if (cleanRoute === '') {
+      targetHtmlPath = path.join(distDir, 'index.html');
+    } else {
+      const targetDir = path.join(distDir, cleanRoute);
+      fs.mkdirSync(targetDir, { recursive: true });
+      targetHtmlPath = path.join(targetDir, 'index.html');
+    }
 
-  fs.writeFileSync(targetHtmlPath, renderedHtml, 'utf-8');
-  count++;
+    // SSR render React DOM to string for full crawlability and internal link detection
+    let bodyHtml = '';
+    try {
+      bodyHtml = renderToString(React.createElement(App as React.ComponentType<{ initialPath?: string }>, { initialPath: route.path }));
+    } catch (err) {
+      console.warn(`SSR render warning for ${route.path}:`, err);
+    }
+
+    let renderedHtml = injectSeoIntoHtml(templateHtml, route.seo);
+    if (bodyHtml) {
+      renderedHtml = renderedHtml.replace('<div id="root"></div>', `<div id="root">${bodyHtml}</div>`);
+    }
+
+    fs.writeFileSync(targetHtmlPath, renderedHtml, 'utf-8');
+    count++;
+  }
+
+  // Also create dist/404.html
+  let notFoundBody = '';
+  try {
+    notFoundBody = renderToString(React.createElement(App as React.ComponentType<{ initialPath?: string }>, { initialPath: '/404.html' }));
+  } catch (err) {
+    console.warn('SSR 404 warning:', err);
+  }
+
+  let notFoundHtml = injectSeoIntoHtml(templateHtml, {
+    title: 'Page Not Found (404) | Lake Maps',
+    description: 'The requested lake, state directory, or guide was not found on Lake Maps.',
+    canonicalUrl: 'https://lake-maps.us/404.html',
+    h1: 'Page Not Found (404)',
+    breadcrumbs: [{ name: 'Home', path: '/' }],
+    noindex: true,
+  });
+  if (notFoundBody) {
+    notFoundHtml = notFoundHtml.replace('<div id="root"></div>', `<div id="root">${notFoundBody}</div>`);
+  }
+  fs.writeFileSync(path.join(distDir, '404.html'), notFoundHtml, 'utf-8');
+
+  console.log(`Pre-rendering complete! Successfully created ${count} static SSR route files and 404.html in dist/`);
 }
 
-// Also create dist/404.html
-const notFoundHtml = injectSeoIntoHtml(templateHtml, {
-  title: 'Page Not Found (404) | Lake Maps',
-  description: 'The requested lake, state directory, or guide was not found on Lake Maps.',
-  canonicalUrl: 'https://lake-maps.us/404.html',
-  h1: 'Page Not Found (404)',
-  breadcrumbs: [{ name: 'Home', path: '/' }],
-  noindex: true,
+renderAll().catch(err => {
+  console.error('Prerender error:', err);
+  process.exit(1);
 });
-fs.writeFileSync(path.join(distDir, '404.html'), notFoundHtml, 'utf-8');
-
-console.log(`Pre-rendering complete! Successfully created ${count} static route files and 404.html in dist/`);

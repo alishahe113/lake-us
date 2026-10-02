@@ -45,12 +45,13 @@ export const LargestLakes: React.FC<LargestLakesProps> = ({ onNavigate }) => {
                   </div>
                   <div className="space-y-1">
                     <div className="flex flex-wrap items-center gap-2">
-                      <button
-                        onClick={() => onNavigate(`/lake/${lake.slug}/`)}
+                      <a
+                        href={`/lake/${lake.slug}/`}
+                        onClick={(e) => { e.preventDefault(); onNavigate(`/lake/${lake.slug}/`); }}
                         className="text-xl font-bold text-white hover:text-cyan-400 transition-colors cursor-pointer text-left"
                       >
                         {lake.name}
-                      </button>
+                      </a>
                       <span className="text-xs px-2 py-0.5 rounded bg-slate-800 text-slate-300 font-medium">
                         {lake.lakeType}
                       </span>
@@ -74,13 +75,14 @@ export const LargestLakes: React.FC<LargestLakesProps> = ({ onNavigate }) => {
                     <div className="text-[11px] text-slate-400">{sqMiles} sq miles</div>
                   </div>
 
-                  <button
-                    onClick={() => onNavigate(`/lake/${lake.slug}/`)}
-                    className="p-3 bg-cyan-600/90 hover:bg-cyan-500 text-white rounded-xl transition-colors cursor-pointer shadow-md"
+                  <a
+                    href={`/lake/${lake.slug}/`}
+                    onClick={(e) => { e.preventDefault(); onNavigate(`/lake/${lake.slug}/`); }}
+                    className="p-3 bg-cyan-600/90 hover:bg-cyan-500 text-white rounded-xl transition-colors cursor-pointer shadow-md inline-flex items-center justify-center"
                     title={`View ${lake.name} map & hydrography`}
                   >
                     <ArrowRight className="w-4 h-4" />
-                  </button>
+                  </a>
                 </div>
               </div>
             );

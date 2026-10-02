@@ -141,10 +141,11 @@ export const LakeMapsExplorer: React.FC<LakeMapsExplorerProps> = ({ onNavigate }
             {filteredLakes.map(lake => {
               const cond = getLakeWaterConditions(lake);
               return (
-                <button
+                <a
                   key={lake.slug}
-                  onClick={() => onNavigate(`/lake/${lake.slug}/`)}
-                  className="p-4 bg-slate-900/80 hover:bg-slate-850 border border-slate-800 hover:border-cyan-500/50 rounded-xl text-left transition-all group cursor-pointer"
+                  href={`/lake/${lake.slug}/`}
+                  onClick={(e) => { e.preventDefault(); onNavigate(`/lake/${lake.slug}/`); }}
+                  className="p-4 bg-slate-900/80 hover:bg-slate-850 border border-slate-800 hover:border-cyan-500/50 rounded-xl text-left transition-all group cursor-pointer block"
                 >
                   <div className="flex items-start justify-between gap-1">
                     <div className="text-sm font-bold text-white group-hover:text-cyan-400 transition-colors">
@@ -174,7 +175,7 @@ export const LakeMapsExplorer: React.FC<LakeMapsExplorerProps> = ({ onNavigate }
                       View <ArrowRight className="w-3 h-3" />
                     </span>
                   </div>
-                </button>
+                </a>
               );
             })}
           </div>

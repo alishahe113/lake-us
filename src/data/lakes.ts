@@ -1,5 +1,6 @@
 import { Lake } from '../types/lake';
 import { ADDITIONAL_LAKES } from './additionalLakes';
+import { enrichLake } from './enrichLake';
 
 const INITIAL_LAKES: Lake[] = [
   {
@@ -1816,7 +1817,7 @@ const INITIAL_LAKES: Lake[] = [
   },
 ];
 
-export const LAKES_DATA: Lake[] = [...INITIAL_LAKES, ...ADDITIONAL_LAKES];
+export const LAKES_DATA: Lake[] = [...INITIAL_LAKES, ...ADDITIONAL_LAKES].map(enrichLake);
 
 export const LAKES_BY_SLUG = new Map<string, Lake>(
   LAKES_DATA.map(l => [l.slug, l])

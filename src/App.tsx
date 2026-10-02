@@ -25,9 +25,17 @@ import { generateLakeSeo, generateStateSeo, generatePageSeo, applySeoToDom } fro
 import { normalizePath, getCanonicalUrl } from './utils/canonical';
 import { SeoMetadata } from './types/lake';
 
-export default function App() {
+interface AppProps {
+  initialPath?: string;
+}
+
+export default function App({ initialPath }: AppProps = {}) {
   const [currentPath, setCurrentPath] = useState<string>(() => {
-    return normalizePath(window.location.pathname);
+    if (initialPath) return normalizePath(initialPath);
+    if (typeof window !== 'undefined' && window.location) {
+      return normalizePath(window.location.pathname);
+    }
+    return '/';
   });
   const [isPending, startTransition] = useTransition();
 

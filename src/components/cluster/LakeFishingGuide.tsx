@@ -69,7 +69,13 @@ export const LakeFishingGuide: React.FC<LakeFishingGuideProps> = ({ onNavigate }
                 <div className="flex items-start justify-between">
                   <div>
                     <h3 className="text-lg font-bold text-white group-hover:text-cyan-400 transition-colors">
-                      {lake.name}
+                      <a
+                        href={`/lake/${lake.slug}/`}
+                        onClick={(e) => { e.preventDefault(); onNavigate(`/lake/${lake.slug}/`); }}
+                        className="hover:underline cursor-pointer"
+                      >
+                        {lake.name}
+                      </a>
                     </h3>
                     <p className="text-xs text-slate-400 flex items-center gap-1 mt-0.5">
                       <MapPin className="w-3.5 h-3.5 text-slate-500" />
@@ -109,13 +115,14 @@ export const LakeFishingGuide: React.FC<LakeFishingGuideProps> = ({ onNavigate }
               </div>
 
               <div className="mt-5">
-                <button
-                  onClick={() => onNavigate(`/lake/${lake.slug}/`)}
+                <a
+                  href={`/lake/${lake.slug}/`}
+                  onClick={(e) => { e.preventDefault(); onNavigate(`/lake/${lake.slug}/`); }}
                   className="w-full py-2 px-3 bg-slate-850 hover:bg-cyan-600 text-slate-200 hover:text-white rounded-xl text-xs font-semibold flex items-center justify-center gap-1.5 transition-colors cursor-pointer"
                 >
                   <span>Fishing Maps & Ramp Locations</span>
                   <ArrowRight className="w-3.5 h-3.5" />
-                </button>
+                </a>
               </div>
             </div>
           ))}

@@ -1068,13 +1068,14 @@ export const WaterLevelCalculator: React.FC<WaterLevelCalculatorProps> = ({ onNa
               Analyze surface area, maximum depth, elevation, and shoreline length across all 50 states.
             </p>
           </div>
-          <button
-            onClick={() => onNavigate('/lake-comparisons/')}
+          <a
+            href="/lake-comparisons/"
+            onClick={(e) => { e.preventDefault(); onNavigate('/lake-comparisons/'); }}
             className="px-4 py-2 bg-slate-800 hover:bg-slate-700 text-cyan-400 font-semibold text-xs rounded-xl transition-colors cursor-pointer shrink-0 flex items-center gap-1.5"
           >
             <span>Open Lake Comparison Tool</span>
             <ArrowRight className="w-4 h-4" />
-          </button>
+          </a>
         </div>
 
       </div>

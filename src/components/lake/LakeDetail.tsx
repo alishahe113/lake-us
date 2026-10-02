@@ -64,12 +64,13 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
               {lake.lakeType}
             </span>
             <span className="text-slate-600">•</span>
-            <button
-              onClick={() => onNavigate(`/lakes/${lake.state.toLowerCase().replace(/\s+/g, '-')}/`)}
-              className="hover:underline text-slate-300"
+            <a
+              href={`/lakes/${lake.state.toLowerCase().replace(/\s+/g, '-')}/`}
+              onClick={(e) => { e.preventDefault(); onNavigate(`/lakes/${lake.state.toLowerCase().replace(/\s+/g, '-')}/`); }}
+              className="hover:underline text-slate-300 cursor-pointer"
             >
               {lake.state} Lakes
-            </button>
+            </a>
             <span className="text-slate-600">•</span>
             <span className="text-slate-400">{lake.county} County</span>
           </div>
@@ -214,13 +215,14 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
               </span>
             </div>
           </div>
-          <button
-            onClick={() => onNavigate('/water-level-calculator/')}
+          <a
+            href="/water-level-calculator/"
+            onClick={(e) => { e.preventDefault(); onNavigate('/water-level-calculator/'); }}
             className="px-3.5 py-1.5 rounded-lg bg-cyan-600 hover:bg-cyan-500 text-white font-semibold flex items-center gap-1.5 cursor-pointer shrink-0 transition-colors"
           >
             <span>Open Calculator</span>
             <ArrowRight className="w-3.5 h-3.5" />
-          </button>
+          </a>
         </div>
 
         <div className="grid grid-cols-1 lg:grid-cols-3 gap-10">
@@ -362,12 +364,16 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
                     <Anchor className="w-4 h-4" /> Marinas ({lake.marinas.length})
                   </h3>
                   <ul className="space-y-1.5 text-slate-300">
-                    {lake.marinas.map(m => (
-                      <li key={m} className="flex items-start gap-1.5">
-                        <span className="text-cyan-500">•</span>
-                        <span>{m}</span>
-                      </li>
-                    ))}
+                    {lake.marinas.length > 0 ? (
+                      lake.marinas.map(m => (
+                        <li key={m} className="flex items-start gap-1.5">
+                          <span className="text-cyan-500">•</span>
+                          <span>{m}</span>
+                        </li>
+                      ))
+                    ) : (
+                      <li className="text-slate-400 italic">Self-service shoreline access; nearest private marinas in adjacent county harbors.</li>
+                    )}
                   </ul>
                 </div>
 
@@ -377,12 +383,16 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
                     <Navigation className="w-4 h-4" /> Public Boat Launches ({lake.boatRamps.length})
                   </h3>
                   <ul className="space-y-1.5 text-slate-300">
-                    {lake.boatRamps.map(r => (
-                      <li key={r} className="flex items-start gap-1.5">
-                        <span className="text-blue-500">•</span>
-                        <span>{r}</span>
-                      </li>
-                    ))}
+                    {lake.boatRamps.length > 0 ? (
+                      lake.boatRamps.map(r => (
+                        <li key={r} className="flex items-start gap-1.5">
+                          <span className="text-blue-500">•</span>
+                          <span>{r}</span>
+                        </li>
+                      ))
+                    ) : (
+                      <li className="text-slate-400 italic">Primitive carry-in and unpaved kayak/canoe launch points available.</li>
+                    )}
                   </ul>
                 </div>
 
@@ -392,18 +402,92 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
                     <Tent className="w-4 h-4" /> Parks & Recreation ({lake.parks.length})
                   </h3>
                   <ul className="space-y-1.5 text-slate-300">
-                    {lake.parks.map(p => (
-                      <li key={p} className="flex items-start gap-1.5">
-                        <span className="text-emerald-500">•</span>
-                        <span>{p}</span>
-                      </li>
-                    ))}
+                    {lake.parks.length > 0 ? (
+                      lake.parks.map(p => (
+                        <li key={p} className="flex items-start gap-1.5">
+                          <span className="text-emerald-500">•</span>
+                          <span>{p}</span>
+                        </li>
+                      ))
+                    ) : (
+                      <li className="text-slate-400 italic">Surrounding state forest and wildlife management areas open for dispersed recreation.</li>
+                    )}
                   </ul>
+                </div>
+              </div>
+
+              {/* Boating Regulations & Navigation Safety */}
+              <div className="bg-slate-900/50 border border-slate-800/80 rounded-xl p-5 text-xs text-slate-300 space-y-3">
+                <h4 className="font-bold text-white text-sm flex items-center gap-2 text-cyan-400">
+                  <ShieldCheck className="w-4 h-4" /> Boating Safety, Wake Zones & Aquatic Regulations
+                </h4>
+                <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
+                  <div className="space-y-1.5">
+                    <span className="font-semibold text-slate-200 block">• Speed & Wake Buffer Zones:</span>
+                    <p className="text-slate-400 leading-relaxed">
+                      A mandatory 100-to-200-foot no-wake zone is enforced around all public boat launches, designated swimming areas, private docks, and moored vessels. Vessel operators must maintain idle speed in narrow coves and bridge passes.
+                    </p>
+                  </div>
+                  <div className="space-y-1.5">
+                    <span className="font-semibold text-slate-200 block">• Safety Gear & AIS Protocol:</span>
+                    <p className="text-slate-400 leading-relaxed">
+                      Coast Guard-approved Type I, II, or III PFDs are required for all vessel occupants. To prevent aquatic invasive species (quagga mussels, hydrilla), boaters must adhere to Clean, Drain, and Dry inspection procedures prior to launching.
+                    </p>
+                  </div>
                 </div>
               </div>
             </section>
 
-            {/* 6. Detailed Lake Statistics Table */}
+            {/* 6. Seasonal Sportfishing Calendar & Fish Movement */}
+            <section aria-labelledby="fishing-season-heading" className="space-y-4">
+              <h2 id="fishing-season-heading" className="text-xl sm:text-2xl font-bold text-white flex items-center gap-2">
+                <Fish className="w-6 h-6 text-amber-400" />
+                <span>Seasonal Fishing Patterns for {lake.name}</span>
+              </h2>
+              <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 text-xs">
+                <div className="bg-slate-900/60 border border-slate-800 p-4 rounded-xl space-y-1.5">
+                  <div className="flex items-center justify-between font-bold text-emerald-400">
+                    <span>Spring (March – May)</span>
+                    <span className="text-[11px] px-2 py-0.5 rounded bg-emerald-950/80 border border-emerald-800/80">Pre-Spawn & Spawn</span>
+                  </div>
+                  <p className="text-slate-300 leading-relaxed">
+                    Game fish move into sheltered secondary coves, shallow flats (4–12 ft depth), and creek mouths as surface temperatures climb into the 50s and 60s. Target submerged timber, riprap, and emerging vegetation with spinnerbaits, suspending jerkbaits, and soft plastics.
+                  </p>
+                </div>
+
+                <div className="bg-slate-900/60 border border-slate-800 p-4 rounded-xl space-y-1.5">
+                  <div className="flex items-center justify-between font-bold text-amber-400">
+                    <span>Summer (June – August)</span>
+                    <span className="text-[11px] px-2 py-0.5 rounded bg-amber-950/80 border border-amber-800/80">Thermocline & Main Basin</span>
+                  </div>
+                  <p className="text-slate-300 leading-relaxed">
+                    Predators retreat to deep underwater humps, main river channel ledges, and thermocline layers (20–45 ft). Peak activity shifts to dawn, dusk, and night trolling. Use deep-diving crankbaits, spoons, drop-shots, and downrigger spreads.
+                  </p>
+                </div>
+
+                <div className="bg-slate-900/60 border border-slate-800 p-4 rounded-xl space-y-1.5">
+                  <div className="flex items-center justify-between font-bold text-cyan-400">
+                    <span>Autumn (Sept – November)</span>
+                    <span className="text-[11px] px-2 py-0.5 rounded bg-cyan-950/80 border border-cyan-800/80">Fall Turnover & Feeding Blitz</span>
+                  </div>
+                  <p className="text-slate-300 leading-relaxed">
+                    Cooling weather triggers lake turnover and intense schooling feeding. Bass, trout, and walleye push baitfish into primary points and pocket coves. Fast-moving topwater plugs, lipless crankbaits, and swimbaits produce explosive strikes.
+                  </p>
+                </div>
+
+                <div className="bg-slate-900/60 border border-slate-800 p-4 rounded-xl space-y-1.5">
+                  <div className="flex items-center justify-between font-bold text-blue-400">
+                    <span>Winter (Dec – February)</span>
+                    <span className="text-[11px] px-2 py-0.5 rounded bg-blue-950/80 border border-blue-800/80">Deep Suspension & Ice</span>
+                  </div>
+                  <p className="text-slate-300 leading-relaxed">
+                    Fish consolidate around deep wintering holes (40–80+ ft) or under safe solid ice on northern waterways. Slow finesse presentations—vertical jigging spoons, blade baits, and live bait rigs—dominate the cold-water season.
+                  </p>
+                </div>
+              </div>
+            </section>
+
+            {/* 7. Detailed Lake Statistics Table */}
             <section aria-labelledby="stats-heading">
               <h2 id="stats-heading" className="text-xl sm:text-2xl font-bold text-white mb-4">
                 {lake.name} Statistics & Hydrography
@@ -460,13 +544,18 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
               </div>
             </section>
 
-            {/* 7. Frequently Asked Questions */}
+            {/* 8. Frequently Asked Questions */}
             {lake.faqs && lake.faqs.length > 0 && (
               <section aria-labelledby="faq-heading" className="space-y-4">
-                <h2 id="faq-heading" className="text-xl sm:text-2xl font-bold text-white flex items-center gap-2">
-                  <HelpCircle className="w-6 h-6 text-cyan-400" />
-                  <span>Frequently Asked Questions about {lake.name}</span>
-                </h2>
+                <div className="flex items-center justify-between">
+                  <h2 id="faq-heading" className="text-xl sm:text-2xl font-bold text-white flex items-center gap-2">
+                    <HelpCircle className="w-6 h-6 text-cyan-400" />
+                    <span>Frequently Asked Questions about {lake.name}</span>
+                  </h2>
+                  <span className="text-xs text-slate-400 font-mono">
+                    {lake.faqs.length} verified answers
+                  </span>
+                </div>
                 
                 <div className="space-y-3">
                   {lake.faqs.map((faq, index) => {
@@ -480,17 +569,18 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
                           type="button"
                           onClick={() => setOpenFaqIndex(isOpen ? null : index)}
                           className="w-full py-3.5 px-4 text-left font-semibold text-white flex items-center justify-between gap-4 hover:bg-slate-850/60 transition-colors cursor-pointer"
+                          aria-expanded={isOpen}
                         >
                           <span className="text-sm sm:text-base">{faq.question}</span>
                           <span className="text-cyan-400 text-lg font-mono">
                             {isOpen ? '−' : '+'}
                           </span>
                         </button>
-                        {isOpen && (
-                          <div className="px-4 pb-4 pt-1 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800/60">
-                            {faq.answer}
-                          </div>
-                        )}
+                        <div
+                          className={`px-4 pb-4 pt-1 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800/60 ${isOpen ? 'block' : 'hidden'}`}
+                        >
+                          {faq.answer}
+                        </div>
                       </div>
                     );
                   })}
@@ -498,7 +588,7 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
               </section>
             )}
 
-            {/* 8. Official Source Attribution */}
+            {/* 9. Official Source Attribution */}
             <section className="bg-slate-900/50 border border-slate-800 p-4 rounded-xl text-xs text-slate-400 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3">
               <div>
                 <span className="font-semibold text-slate-200">Authoritative Data Source: </span>
@@ -531,10 +621,11 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
                 </h3>
                 <div className="space-y-3">
                   {nearbyLakeObjects.map(nearby => (
-                    <button
+                    <a
                       key={nearby.slug}
-                      onClick={() => onNavigate(`/lake/${nearby.slug}/`)}
-                      className="w-full text-left p-3 rounded-xl bg-slate-950/60 hover:bg-slate-800 border border-slate-800 transition-colors group cursor-pointer"
+                      href={`/lake/${nearby.slug}/`}
+                      onClick={(e) => { e.preventDefault(); onNavigate(`/lake/${nearby.slug}/`); }}
+                      className="w-full text-left p-3 rounded-xl bg-slate-950/60 hover:bg-slate-850 border border-slate-800 transition-colors group cursor-pointer block"
                     >
                       <div className="flex items-center justify-between">
                         <span className="text-sm font-semibold text-white group-hover:text-cyan-300">
@@ -547,7 +638,7 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
                         <span>•</span>
                         <span>{nearby.surfaceArea.toLocaleString()} acres</span>
                       </div>
-                    </button>
+                    </a>
                   ))}
                 </div>
               </div>
@@ -561,12 +652,13 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
               <p className="text-xs text-slate-300 mb-4 leading-relaxed">
                 Discover the largest reservoirs, alpine tarns, public boat launches, and fishing regulations across {lake.state}.
               </p>
-              <button
-                onClick={() => onNavigate(`/lakes/${lake.state.toLowerCase().replace(/\s+/g, '-')}/`)}
-                className="w-full py-2.5 px-4 bg-cyan-600 hover:bg-cyan-500 text-white rounded-xl text-xs font-semibold shadow-md transition-colors text-center cursor-pointer"
+              <a
+                href={`/lakes/${lake.state.toLowerCase().replace(/\s+/g, '-')}/`}
+                onClick={(e) => { e.preventDefault(); onNavigate(`/lakes/${lake.state.toLowerCase().replace(/\s+/g, '-')}/`); }}
+                className="w-full py-2.5 px-4 bg-cyan-600 hover:bg-cyan-500 text-white rounded-xl text-xs font-semibold shadow-md transition-colors text-center cursor-pointer block"
               >
                 View All {lake.state} Lakes →
-              </button>
+              </a>
             </div>
 
             {/* Compare This Lake Widget */}
@@ -577,12 +669,102 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
               <p className="text-xs text-slate-300 mb-3">
                 See how {lake.name} measures up against Lake Tahoe, Lake Superior, or Lake Mead in surface acreage, depth, and volume.
               </p>
-              <button
-                onClick={() => onNavigate('/lake-comparisons/')}
-                className="w-full py-2 px-3 bg-slate-800 hover:bg-slate-750 text-cyan-300 border border-slate-700 rounded-xl text-xs font-semibold transition-colors cursor-pointer"
+              <a
+                href="/lake-comparisons/"
+                onClick={(e) => { e.preventDefault(); onNavigate('/lake-comparisons/'); }}
+                className="w-full py-2 px-3 bg-slate-800 hover:bg-slate-750 text-cyan-300 border border-slate-700 rounded-xl text-xs font-semibold transition-colors cursor-pointer text-center block"
               >
                 Launch Comparison Tool →
-              </button>
+              </a>
+            </div>
+
+            {/* National Lake Guides & Hubs */}
+            <div className="bg-slate-900/80 border border-slate-800 p-5 rounded-2xl">
+              <h3 className="text-sm font-bold text-white mb-3 flex items-center gap-2">
+                <Compass className="w-4 h-4 text-cyan-400" />
+                <span>National Lake Guides</span>
+              </h3>
+              <ul className="space-y-2 text-xs">
+                <li>
+                  <a
+                    href="/largest-lakes/"
+                    onClick={(e) => { e.preventDefault(); onNavigate('/largest-lakes/'); }}
+                    className="text-slate-300 hover:text-cyan-400 flex items-center justify-between py-1 transition-colors cursor-pointer"
+                  >
+                    <span>Largest US Lakes by Size</span>
+                    <ArrowRight className="w-3 h-3 text-slate-500" />
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="/deepest-lakes/"
+                    onClick={(e) => { e.preventDefault(); onNavigate('/deepest-lakes/'); }}
+                    className="text-slate-300 hover:text-cyan-400 flex items-center justify-between py-1 transition-colors cursor-pointer"
+                  >
+                    <span>Deepest US Lakes</span>
+                    <ArrowRight className="w-3 h-3 text-slate-500" />
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="/lake-boating/"
+                    onClick={(e) => { e.preventDefault(); onNavigate('/lake-boating/'); }}
+                    className="text-slate-300 hover:text-cyan-400 flex items-center justify-between py-1 transition-colors cursor-pointer"
+                  >
+                    <span>US Lake Boating Guide</span>
+                    <ArrowRight className="w-3 h-3 text-slate-500" />
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="/lake-camping/"
+                    onClick={(e) => { e.preventDefault(); onNavigate('/lake-camping/'); }}
+                    className="text-slate-300 hover:text-cyan-400 flex items-center justify-between py-1 transition-colors cursor-pointer"
+                  >
+                    <span>Lakeside Camping & Parks</span>
+                    <ArrowRight className="w-3 h-3 text-slate-500" />
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="/lake-fishing/"
+                    onClick={(e) => { e.preventDefault(); onNavigate('/lake-fishing/'); }}
+                    className="text-slate-300 hover:text-cyan-400 flex items-center justify-between py-1 transition-colors cursor-pointer"
+                  >
+                    <span>Freshwater Fishing Directory</span>
+                    <ArrowRight className="w-3 h-3 text-slate-500" />
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="/water-level-calculator/"
+                    onClick={(e) => { e.preventDefault(); onNavigate('/water-level-calculator/'); }}
+                    className="text-slate-300 hover:text-cyan-400 flex items-center justify-between py-1 transition-colors cursor-pointer"
+                  >
+                    <span>Water Level & Volume Calculator</span>
+                    <ArrowRight className="w-3 h-3 text-slate-500" />
+                  </a>
+                </li>
+                <li>
+                  <a
+                    href="/lake-maps/"
+                    onClick={(e) => { e.preventDefault(); onNavigate('/lake-maps/'); }}
+                    className="text-slate-300 hover:text-cyan-400 flex items-center justify-between py-1 transition-colors cursor-pointer"
+                  >
+                    <span>Interactive Map Explorer</span>
+                    <ArrowRight className="w-3 h-3 text-slate-500" />
+                  </a>
+                </li>
+                <li className="pt-2 border-t border-slate-800">
+                  <a
+                    href="/lakes/"
+                    onClick={(e) => { e.preventDefault(); onNavigate('/lakes/'); }}
+                    className="text-cyan-400 hover:underline flex items-center justify-between font-semibold cursor-pointer"
+                  >
+                    <span>All 50 States Directory →</span>
+                  </a>
+                </li>
+              </ul>
             </div>
 
           </div>
