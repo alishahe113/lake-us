@@ -1,2 +1,6 @@
+# Legacy URL 301 Permanent Redirects
+/california/french-lake-english-mountain-quad.shtml   /lake/french-lake-english-mountain-quad/  301
+/california/french-lake-english-mountain-quad.shtml/  /lake/french-lake-english-mountain-quad/  301
+
 # Cloudflare Pages SPA routing redirect
 /*    /index.html   200

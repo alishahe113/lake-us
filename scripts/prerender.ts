@@ -3,7 +3,13 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { LAKES_DATA } from '../src/data/lakes.ts';
 import { US_STATES } from '../src/data/states.ts';
-import { CORE_PAGES } from '../src/utils/sitemap.ts';
+import {
+  CORE_PAGES,
+  generateAllUrlsSitemapXml,
+  generatePagesSitemapXml,
+  generateStatesSitemapXml,
+  generateLakesSitemapXml
+} from '../src/utils/sitemap.ts';
 import { generateLakeSeo, generateStateSeo, generatePageSeo } from '../src/utils/seo.ts';
 import { getCanonicalUrl } from '../src/utils/canonical.ts';
 import { SeoMetadata } from '../src/types/lake.ts';
@@ -400,7 +406,53 @@ async function renderAll() {
   }
   fs.writeFileSync(path.join(distDir, '404.html'), notFoundHtml, 'utf-8');
 
-  console.log(`Pre-rendering complete! Successfully created ${count} static SSR route files and 404.html in dist/`);
+  // Generate physical 301 redirect file for legacy French Lake English Mountain Quad SHTML URL
+  const calDir = path.join(distDir, 'california');
+  fs.mkdirSync(calDir, { recursive: true });
+  const shtmlRedirectContent = `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>301 Moved Permanently - French Lake (English Mountain Quad) | Lake Maps</title>
+  <link rel="canonical" href="https://lake-maps.us/lake/french-lake-english-mountain-quad/" />
+  <meta http-equiv="refresh" content="0; url=https://lake-maps.us/lake/french-lake-english-mountain-quad/" />
+  <meta name="robots" content="noindex, follow" />
+  <script>
+    window.location.replace('/lake/french-lake-english-mountain-quad/');
+  </script>
+</head>
+<body style="background:#020617;color:#94a3b8;font-family:system-ui,-apple-system,sans-serif;padding:60px 20px;text-align:center;">
+  <div style="max-width:600px;margin:0 auto;background:#0f172a;border:1px solid #1e293b;border-radius:16px;padding:32px;box-shadow:0 20px 25px -5px rgba(0,0,0,0.5);">
+    <h2 style="color:#f8fafc;margin-top:0;font-size:24px;">French Lake (English Mountain Quad)</h2>
+    <p style="font-size:15px;line-height:1.6;color:#cbd5e1;">This page has permanently moved to our interactive California lake guide:</p>
+    <p style="margin:24px 0;">
+      <a href="/lake/french-lake-english-mountain-quad/" style="display:inline-block;background:#0891b2;color:#ffffff;text-decoration:none;padding:12px 24px;border-radius:10px;font-weight:600;font-size:14px;">
+        Go to French Lake Page &rarr;
+      </a>
+    </p>
+    <p style="font-size:12px;color:#64748b;">If you are not redirected automatically within a few seconds, please click the button above.</p>
+  </div>
+</body>
+</html>`;
+  fs.writeFileSync(path.join(calDir, 'french-lake-english-mountain-quad.shtml'), shtmlRedirectContent, 'utf-8');
+
+  // Generate latest XML Sitemaps in dist and public
+  const publicDir = path.resolve(__dirname, '../public');
+  const allSitemapXml = generateAllUrlsSitemapXml();
+  const pagesSitemapXml = generatePagesSitemapXml();
+  const statesSitemapXml = generateStatesSitemapXml();
+  const lakesSitemapXml = generateLakesSitemapXml();
+
+  fs.writeFileSync(path.join(distDir, 'sitemap.xml'), allSitemapXml, 'utf-8');
+  fs.writeFileSync(path.join(publicDir, 'sitemap.xml'), allSitemapXml, 'utf-8');
+  fs.writeFileSync(path.join(distDir, 'sitemap-pages.xml'), pagesSitemapXml, 'utf-8');
+  fs.writeFileSync(path.join(publicDir, 'sitemap-pages.xml'), pagesSitemapXml, 'utf-8');
+  fs.writeFileSync(path.join(distDir, 'sitemap-states.xml'), statesSitemapXml, 'utf-8');
+  fs.writeFileSync(path.join(publicDir, 'sitemap-states.xml'), statesSitemapXml, 'utf-8');
+  fs.writeFileSync(path.join(distDir, 'sitemap-lakes.xml'), lakesSitemapXml, 'utf-8');
+  fs.writeFileSync(path.join(publicDir, 'sitemap-lakes.xml'), lakesSitemapXml, 'utf-8');
+
+  console.log(`Pre-rendering complete! Successfully created ${count} static SSR route files, 404.html, XML sitemaps, and legacy SHTML redirect in dist/`);
 }
 
 renderAll().catch(err => {

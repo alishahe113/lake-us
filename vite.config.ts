@@ -5,7 +5,30 @@ import {defineConfig} from 'vite';
 
 export default defineConfig(() => {
   return {
-    plugins: [react(), tailwindcss()],
+    plugins: [
+      react(),
+      tailwindcss(),
+      {
+        name: 'legacy-redirect-middleware',
+        configureServer(server) {
+          server.middlewares.use((req, res, next) => {
+            const url = req.url || '';
+            const clean = url.split('?')[0].toLowerCase();
+            if (
+              clean === '/california/french-lake-english-mountain-quad.shtml' ||
+              clean === '/california/french-lake-english-mountain-quad.shtml/'
+            ) {
+              res.writeHead(301, {
+                Location: '/lake/french-lake-english-mountain-quad/',
+              });
+              res.end();
+              return;
+            }
+            next();
+          });
+        },
+      },
+    ],
     resolve: {
       alias: {
         '@': path.resolve(import.meta.dirname || '.', '.'),

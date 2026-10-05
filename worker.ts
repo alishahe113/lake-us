@@ -13,6 +13,12 @@ export default {
   async fetch(request: Request, env: Env): Promise<Response> {
     const url = new URL(request.url);
 
+    // 301 Permanent Redirect for legacy French Lake SHTML URL
+    const cleanPath = url.pathname.toLowerCase();
+    if (cleanPath === '/california/french-lake-english-mountain-quad.shtml' || cleanPath === '/california/french-lake-english-mountain-quad.shtml/') {
+      return Response.redirect(new URL('/lake/french-lake-english-mountain-quad/', request.url).toString(), 301);
+    }
+
     // Serve static assets directly from dist
     const response = await env.ASSETS.fetch(request);
     

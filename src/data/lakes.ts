@@ -1823,6 +1823,13 @@ export const LAKES_BY_SLUG = new Map<string, Lake>(
   LAKES_DATA.map(l => [l.slug, l])
 );
 
+// Register aliases
+const frenchLake = LAKES_BY_SLUG.get('french-lake-english-mountain-quad');
+if (frenchLake) {
+  LAKES_BY_SLUG.set('french-lake-ca', frenchLake);
+  LAKES_BY_SLUG.set('french-lake', frenchLake);
+}
+
 export const LAKES_BY_STATE = new Map<string, Lake[]>();
 LAKES_DATA.forEach(lake => {
   const current = LAKES_BY_STATE.get(lake.state) || [];

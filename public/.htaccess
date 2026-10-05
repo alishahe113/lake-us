@@ -18,6 +18,9 @@ Options -Indexes -MultiViews
   RewriteCond %{HTTP_HOST} ^www\.lake-maps\.us$ [NC]
   RewriteRule ^(.*)$ https://lake-maps.us/$1 [R=301,L]
 
+  # Legacy URL 301 Permanent Redirects
+  RewriteRule ^california/french-lake-english-mountain-quad\.shtml/?$ https://lake-maps.us/lake/french-lake-english-mountain-quad/ [R=301,L]
+
   # 2. Normalize URLs: Add trailing slash to paths without extension (preserves canonical consistency)
   RewriteCond %{REQUEST_FILENAME} !-f
   RewriteCond %{REQUEST_URI} !(.[a-zA-Z0-9]{1,5})$

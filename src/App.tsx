@@ -55,6 +55,13 @@ export default function App({ initialPath }: AppProps = {}) {
     return () => window.removeEventListener('popstate', handlePopState);
   }, []);
 
+  // Handle immediate client redirect for legacy SHTML URL
+  useEffect(() => {
+    if (typeof window !== 'undefined' && window.location.pathname.toLowerCase().includes('french-lake-english-mountain-quad.shtml')) {
+      navigate('/lake/french-lake-english-mountain-quad/');
+    }
+  }, []);
+
   // Centralized Navigation Handler
   const navigate = (toPath: string) => {
     const normalized = normalizePath(toPath);
@@ -73,7 +80,21 @@ export default function App({ initialPath }: AppProps = {}) {
 
   const normalized = normalizePath(currentPath);
 
-  if (normalized === '/') {
+  // Check legacy French Lake SHTML redirect
+  if (
+    normalized.includes('french-lake-english-mountain-quad.shtml') ||
+    currentPath.toLowerCase().includes('french-lake-english-mountain-quad.shtml')
+  ) {
+    const target = '/lake/french-lake-english-mountain-quad/';
+    if (typeof window !== 'undefined' && window.location.pathname !== target) {
+      window.history.replaceState({}, '', target);
+    }
+    const lake = LAKES_BY_SLUG.get('french-lake-english-mountain-quad');
+    if (lake) {
+      activeSeo = generateLakeSeo(lake);
+      currentComponent = <LakeDetail lake={lake} onNavigate={navigate} />;
+    }
+  } else if (normalized === '/') {
     // 1. Homepage
     activeSeo = {
       title: 'Lake Maps – US Lake Database, Interactive Maps & Depths',

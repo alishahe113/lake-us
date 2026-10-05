@@ -1013,5 +1013,86 @@ export const ADDITIONAL_LAKES: Lake[] = [
         answer: 'Lake Travis is one of the premier native habitats for the Guadalupe Bass, the official state fish of Texas, which thrives in the limestone-rich, flowing waters of the Colorado River basin.'
       }
     ]
+  },
+  {
+    id: 'french-lake-english-mountain-quad',
+    name: 'French Lake (English Mountain Quad)',
+    slug: 'french-lake-english-mountain-quad',
+    state: 'California',
+    stateCode: 'CA',
+    county: 'Nevada',
+    latitude: 39.4308,
+    longitude: -120.5736,
+    surfaceArea: 337,
+    maximumDepth: 100,
+    averageDepth: 42,
+    elevation: 6660,
+    shorelineLength: 5.2,
+    lakeType: 'Reservoir',
+    waterBodyType: 'High Alpine Impoundment Reservoir (Canyon Creek Basin)',
+    primaryUses: [
+      'Water Storage & Supply (Nevada Irrigation District)',
+      'Hydroelectric Generation Support',
+      'Cold-Water Alpine Fishery',
+      'Wilderness Backpacking & High Sierra Recreation'
+    ],
+    description: 'French Lake is a historic high-elevation Sierra Nevada reservoir situated at 6,660 feet within the Tahoe National Forest on the USGS English Mountain 7.5-minute topographic quadrangle in Nevada County, California. Originally impounded in 1859 by the Milton Mining and Water Company for historic hydraulic gold mining in the South Yuba watershed, French Lake is impounded by the 100-foot-tall rockfill French Lake Dam across Canyon Creek. Today owned and managed by the Nevada Irrigation District (NID), this remote alpine jewel is framed by granite domes, lodgepole and red fir forests, and the towering 8,373-foot summit of English Mountain, offering an exceptional cold-water trout fishery, dispersed backcountry camping, and rugged 4WD/OHV trail access.',
+    activities: [
+      'Wilderness Trout Fishing',
+      'Backcountry Camping',
+      'High-Clearance 4WD & OHV Exploration',
+      'Alpine Hiking & Summit Scrambling (English Mountain)',
+      'Kayaking & Packrafting',
+      'Wildlife Photography'
+    ],
+    fishSpecies: [
+      'Rainbow Trout',
+      'Brown Trout',
+      'Brook Trout'
+    ],
+    cities: [
+      { name: 'Nevada City', distanceMiles: 38 },
+      { name: 'Grass Valley', distanceMiles: 42 },
+      { name: 'Truckee', distanceMiles: 32 },
+      { name: 'Sacramento', distanceMiles: 98 }
+    ],
+    nearbyLakes: ['lake-tahoe-ca', 'lake-shasta-ca'],
+    marinas: [],
+    boatRamps: ['Primitive Hand-Launch & Packraft Access (French Lake Dam Shoreline)'],
+    parks: [
+      'Tahoe National Forest (Yuba River Ranger District)',
+      'Grouse Ridge Non-Motorized Area (adjacent)',
+      'Bowman Lake Recreation Area',
+      'English Mountain Trail & Lookout'
+    ],
+    officialSource: 'Nevada Irrigation District (NID) & USGS National Hydrography Dataset (English Mountain Quad)',
+    dataSourceUrl: 'https://nidwater.com/recreation/',
+    lastVerified: '2026-10-05',
+    image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80',
+    imageAlt: 'Rugged granite shoreline and pristine alpine waters of French Lake beneath English Mountain in California',
+    indexable: true,
+    featured: true,
+    faqs: [
+      {
+        question: 'Where is French Lake and what is the English Mountain Quadrangle?',
+        answer: 'French Lake is located at 6,660 feet elevation in the high Sierra Nevada of Nevada County, California, within the Tahoe National Forest. The English Mountain Quadrangle refers to the official USGS 7.5-minute topographic survey map (English Mountain, CA) that charts French Lake, French Lake Dam, Canyon Creek, and the prominent 8,373-foot summit of English Mountain directly north of the reservoir.'
+      },
+      {
+        question: 'How do you access French Lake in Nevada County, California?',
+        answer: 'Access to French Lake requires a high-clearance 4WD or OHV vehicle via Bowman Lake Road (Forest Route 18) branching off Highway 20, continuing onto rugged unpaved forest service tracks (Forest Route 18-29) toward Faucherie Lake and French Lake. Roads are typically snowbound from November through June. Hikers and backpackers also access French Lake via the Grouse Ridge non-motorized trail network and Canyon Creek trail.'
+      },
+      {
+        question: 'How deep is French Lake and what is its water storage capacity?',
+        answer: 'French Lake reaches a maximum depth of approximately 100 feet (30.5 meters) near the face of French Lake Dam, with an average depth of 42 feet. The reservoir has a gross water storage capacity of approximately 13,840 acre-feet (4.51 billion gallons) across 337 surface acres at full spillway crest.'
+      },
+      {
+        question: 'What fish species inhabit French Lake?',
+        answer: 'French Lake supports a thriving cold-water fishery populated by wild and stocked Rainbow Trout, Brown Trout, and Brook Trout. Deep underwater granite drop-offs and incoming snowmelt channels along Canyon Creek provide ideal habitat. Anglers find best success casting small spoons, spinners, and dry flies in early summer following ice-out.'
+      },
+      {
+        question: 'Who owns and manages French Lake and French Lake Dam?',
+        answer: 'French Lake and its dam are owned and operated by the Nevada Irrigation District (NID) as part of its Yuba-Bear Hydroelectric and Water Supply System. Surrounding lands are managed by the U.S. Forest Service (Tahoe National Forest, Yuba River Ranger District), allowing dispersed alpine camping and recreational hiking.'
+      }
+    ]
   }
 ];
