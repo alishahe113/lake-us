@@ -195,8 +195,8 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Bureau of Reclamation & National Park Service',
     dataSourceUrl: 'https://www.usbr.gov/lc/region/g4000/hourly/lake-elevation-mead.html',
     lastVerified: '2026-03-20',
-    image: 'https://images.unsplash.com/photo-1571771894821-ce9b6c11b08e?auto=format&fit=crop&w=1600&q=80',
-    imageAlt: 'Hoover Dam and expansive turquoise desert water of Lake Mead Nevada',
+    image: 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1600&q=80',
+    imageAlt: 'Panoramic blue waters and dramatic canyon shoreline of Lake Mead Nevada',
     indexable: true,
     featured: true,
     faqs: [
