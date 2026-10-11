@@ -210,6 +210,17 @@ CORE_PAGES.forEach(page => {
         { name: 'About', path: '/about/' },
       ],
     });
+  } else if (page.path === '/methodology/') {
+    seo = generatePageSeo({
+      title: 'Lake Maps Hydrologic Data & Verification Methodology',
+      description: 'Authoritative data governance, zero-fabrication standard, and QA/QC verification pipelines across 30,000+ public U.S. water bodies.',
+      path: '/methodology/',
+      h1: 'Lake Maps Hydrologic Data & Verification Methodology',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Data Methodology', path: '/methodology/' },
+      ],
+    });
   } else if (page.path === '/contact/') {
     seo = generatePageSeo({
       title: 'Contact the Lake Maps Editorial Team',

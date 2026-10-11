@@ -12,6 +12,7 @@ import {
 } from 'lucide-react';
 import { StateData, Lake } from '../../types/lake';
 import { StateMap } from '../map/StateMap';
+import { LakeImage } from '../common/LakeImage';
 import { getLakeWaterConditions } from '../../utils/waterConditions';
 
 interface StateDetailProps {
@@ -174,11 +175,10 @@ export const StateDetail: React.FC<StateDetailProps> = ({ state, lakes, onNaviga
                   <div>
                     {/* Image Header */}
                     <div className="relative h-44 overflow-hidden bg-slate-950">
-                      <img
+                      <LakeImage
                         src={lake.image}
                         alt={lake.imageAlt}
                         className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                        loading="lazy"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent" />
                       <div className="absolute top-3 left-3 bg-slate-950/80 backdrop-blur-md px-2.5 py-1 rounded-md text-[11px] font-semibold text-cyan-300 border border-slate-700/80">

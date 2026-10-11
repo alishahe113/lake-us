@@ -36,7 +36,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Mobile District) & USGS Water Data',
     dataSourceUrl: 'https://waterdata.usgs.gov/monitoring-location/02334430/',
     lastVerified: '2026-03-15',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-shore-800w.webp',
     imageAlt: 'Scenic blue waters and lush pine shoreline of Lake Lanier Georgia',
     indexable: true,
     featured: true,
@@ -93,7 +93,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'USGS National Water Information System & Tahoe Regional Planning Agency (TRPA)',
     dataSourceUrl: 'https://waterdata.usgs.gov/monitoring-location/10337000/',
     lastVerified: '2026-03-10',
-    image: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-superior-800w.webp',
     imageAlt: 'Emerald Bay and sapphire blue waters of Lake Tahoe in the Sierra Nevada mountains',
     indexable: true,
     featured: true,
@@ -144,7 +144,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'National Park Service & U.S. Geological Survey (USGS)',
     dataSourceUrl: 'https://www.nps.gov/crla/planyourvisit/lake-facts.htm',
     lastVerified: '2026-02-28',
-    image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-alpine-800w.webp',
     imageAlt: 'Sapphire caldera waters of Crater Lake Oregon with Wizard Island',
     indexable: true,
     featured: true,
@@ -195,7 +195,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Bureau of Reclamation & National Park Service',
     dataSourceUrl: 'https://www.usbr.gov/lc/region/g4000/hourly/lake-elevation-mead.html',
     lastVerified: '2026-03-20',
-    image: 'https://images.unsplash.com/photo-1476514525535-07fb3b4ae5f1?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-mead-800w.webp',
     imageAlt: 'Panoramic blue waters and dramatic canyon shoreline of Lake Mead Nevada',
     indexable: true,
     featured: true,
@@ -242,7 +242,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Bureau of Reclamation & National Park Service',
     dataSourceUrl: 'https://www.usbr.gov/uc/water/crsp/cs/gcd.html',
     lastVerified: '2026-03-12',
-    image: 'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-mountain-800w.webp',
     imageAlt: 'Towering red sandstone cliffs and houseboats in Lake Powell Utah',
     indexable: true,
     featured: true,
@@ -290,14 +290,17 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'NOAA Great Lakes Environmental Research Laboratory (GLERL) & US Army Corps of Engineers',
     dataSourceUrl: 'https://www.glerl.noaa.gov/data/wlevels/',
     lastVerified: '2026-03-18',
-    image: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-sunset-800w.webp',
     imageAlt: 'Rugged rocky shores and clear cold expanse of Lake Superior at Pictured Rocks',
     indexable: true,
     featured: true,
+    sharedRegionNote: 'Michigan, Minnesota, Wisconsin (USA) & Ontario (Canada)',
+    usSurfaceArea: 13184000,
+    hydrologicSystemNote: 'Total whole-lake area is 20,288,000 acres (31,700 sq mi). The U.S. portion spans 13,184,000 acres (20,600 sq mi or 65%) bordered by Michigan, Minnesota, and Wisconsin, while the Canadian portion in Ontario encompasses 7,104,000 acres (11,100 sq mi or 35%).',
     faqs: [
       {
-        question: 'How large is Lake Superior?',
-        answer: 'Lake Superior covers 31,700 square miles (82,100 km² or approximately 20,288,000 acres). It could contain all the other Great Lakes plus three additional Lake Eries.'
+        question: 'How large is Lake Superior and how are shared US-Canada waters counted?',
+        answer: 'Lake Superior covers 31,700 square miles (82,100 km² or approximately 20,288,000 acres) in total whole-lake surface area. The United States jurisdiction spans 20,600 square miles (13,184,000 acres) bordered by Michigan, Minnesota, and Wisconsin. The Canadian province of Ontario encompasses the remaining 11,100 square miles (7,104,000 acres).'
       },
       {
         question: 'What is the deepest point in Lake Superior?',
@@ -309,9 +312,9 @@ const INITIAL_LAKES: Lake[] = [
     id: 'lake-michigan-il',
     name: 'Lake Michigan',
     slug: 'lake-michigan-il',
-    state: 'Illinois',
-    stateCode: 'IL',
-    county: 'Cook, Lake',
+    state: 'Michigan, Wisconsin, Illinois, Indiana',
+    stateCode: 'MI',
+    county: 'Cook, Lake (IL); Milwaukee, Door (WI); Berrien, Ottawa, Grand Traverse (MI); Lake, Porter (IN)',
     latitude: 43.8,
     longitude: -87.1,
     surfaceArea: 14336000,
@@ -338,18 +341,21 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'NOAA Great Lakes Environmental Research Laboratory (GLERL)',
     dataSourceUrl: 'https://www.glerl.noaa.gov/data/wlevels/',
     lastVerified: '2026-03-14',
-    image: 'https://images.unsplash.com/photo-1494526585095-c41746248156?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-forest-800w.webp',
     imageAlt: 'Lake Michigan waves crashing on the shoreline with skyline on horizon',
     indexable: true,
     featured: true,
+    sharedRegionNote: 'Michigan, Wisconsin, Illinois, Indiana (100% United States Waters)',
+    usSurfaceArea: 14336000,
+    hydrologicSystemNote: 'Lake Michigan spans 14,336,000 acres (22,400 sq mi) and is the largest lake situated entirely within United States territory. Hydrologically, Lake Michigan and Lake Huron are a single continuous body of water connected at the 5-mile-wide, 120-foot-deep Straits of Mackinac, sharing an identical surface elevation of 577 ft.',
     faqs: [
       {
-        question: 'Is Lake Michigan technically one lake with Lake Huron?',
-        answer: 'Yes, hydrologically. Lake Michigan and Lake Huron are connected by the five-mile-wide, 120-foot-deep Straits of Mackinac and share the same surface elevation of 577 feet.'
+        question: 'Is Lake Michigan technically one continuous lake with Lake Huron?',
+        answer: 'Yes, hydrologically. Lake Michigan and Lake Huron form a single hydrodynamic lake connected through the 5-mile-wide, 120-foot-deep Straits of Mackinac. They share the same equilibrium surface elevation (577 feet MSL) and water moves back and forth in both directions. Geographic and international tradition separates them into two named basins; combined, Lake Michigan-Huron covers 29,056,000 acres (45,400 sq mi), making it the world’s largest lake by surface area.'
       },
       {
-        question: 'What is the maximum depth of Lake Michigan?',
-        answer: 'Lake Michigan reaches a maximum depth of 923 feet (281 meters) in the Chippewa Basin.'
+        question: 'Which US states border Lake Michigan?',
+        answer: 'Lake Michigan is bordered by four US states: Michigan (which has the longest shoreline at ~864 miles), Wisconsin (approximately 407 miles), Illinois (63 miles, including the Chicago waterfront), and Indiana (45 miles, including Indiana Dunes National Park).'
       }
     ]
   },
@@ -387,14 +393,21 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'NOAA GLERL & Ohio Division of Wildlife',
     dataSourceUrl: 'https://ohiodnr.gov/discover-and-learn/land-water/lake-erie',
     lastVerified: '2026-03-10',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-shore-800w.webp',
     imageAlt: 'Lake Erie shoreline and vibrant sailing waters near Sandusky Ohio',
     indexable: true,
     featured: false,
+    sharedRegionNote: 'Ohio, Pennsylvania, New York, Michigan (USA) & Ontario (Canada)',
+    usSurfaceArea: 3193600,
+    hydrologicSystemNote: 'Total whole-lake area is 6,361,600 acres (9,940 sq mi). The U.S. portion accounts for 3,193,600 acres (4,990 sq mi or 50.2%), while the Canadian portion in Ontario accounts for 3,168,000 acres (4,950 sq mi or 49.8%).',
     faqs: [
       {
         question: 'Why is Lake Erie called the Walleye Capital of the World?',
         answer: 'Due to its shallow depth, warm summer waters, and high nutrient load, Lake Erie supports the highest density of walleye in the world, with an estimated adult population exceeding 70 to 100 million fish.'
+      },
+      {
+        question: 'How is Lake Erie shared between the United States and Canada?',
+        answer: 'Lake Erie is split roughly evenly along the international border: 50.2% lies in the United States (shared by Ohio, Pennsylvania, New York, and Michigan), and 49.8% lies in the Canadian province of Ontario.'
       }
     ]
   },
@@ -431,13 +444,20 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'NOAA Great Lakes Environmental Research Laboratory',
     dataSourceUrl: 'https://www.glerl.noaa.gov/',
     lastVerified: '2026-03-05',
-    image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-alpine-800w.webp',
     imageAlt: 'Lake Huron turquoise shallow waters and limestone reef near Mackinac Island',
     indexable: true,
+    sharedRegionNote: 'Michigan (USA) & Ontario (Canada)',
+    usSurfaceArea: 5824000,
+    hydrologicSystemNote: 'Total whole-lake area is 14,720,000 acres (23,000 sq mi). The U.S. portion in Michigan encompasses 5,824,000 acres (9,100 sq mi or 39.5%), while the Canadian portion in Ontario covers 8,896,000 acres (13,900 sq mi or 60.5%). Hydrologically forms a single continuous lake with Lake Michigan via the Straits of Mackinac.',
     faqs: [
       {
         question: 'Why does Lake Huron have the longest shoreline of all Great Lakes?',
         answer: 'Lake Huron includes over 30,000 islands (including Manitoulin Island and the Georgian Bay archipelago in Canada), extending its total shoreline to an astounding 3,827 miles.'
+      },
+      {
+        question: 'How are Lake Huron and Lake Michigan connected hydrologically?',
+        answer: 'Lake Huron and Lake Michigan are connected by the Straits of Mackinac, a 5-mile-wide channel up to 120 feet deep. Because they share the same surface elevation (577 ft), water moves freely between them and hydrologists consider them two lobes of a single giant lake: Lake Michigan-Huron.'
       }
     ]
   },
@@ -474,13 +494,20 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'NOAA GLERL & New York State Department of Environmental Conservation',
     dataSourceUrl: 'https://www.dec.ny.gov/outdoor/7936.html',
     lastVerified: '2026-03-02',
-    image: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-superior-800w.webp',
     imageAlt: 'Lake Ontario blue horizon with Chimney Bluffs State Park formations',
     indexable: true,
+    sharedRegionNote: 'New York (USA) & Ontario (Canada)',
+    usSurfaceArea: 2432000,
+    hydrologicSystemNote: 'Total whole-lake surface area is 4,697,600 acres (7,340 sq mi). The U.S. portion in New York state covers 2,432,000 acres (3,800 sq mi or 51.8%), while the Canadian portion in Ontario covers 2,265,600 acres (3,540 sq mi or 48.2%). Drains into the Atlantic via the St. Lawrence River.',
     faqs: [
       {
         question: 'What is the connection between Niagara Falls and Lake Ontario?',
         answer: 'The Niagara River flows from Lake Erie over Niagara Falls and through the Niagara Gorge before emptying into Lake Ontario, creating a 326-foot elevation drop.'
+      },
+      {
+        question: 'How is Lake Ontario shared between New York and Canada?',
+        answer: 'Lake Ontario is divided across the international border: New York state encompasses 51.8% of the surface area (2,432,000 acres / 3,800 sq mi), and the Canadian province of Ontario encompasses 48.2% (2,265,600 acres / 3,540 sq mi).'
       }
     ]
   },
@@ -516,7 +543,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'USGS Utah Water Science Center & Utah Department of Natural Resources',
     dataSourceUrl: 'https://waterdata.usgs.gov/monitoring-location/10010000/',
     lastVerified: '2026-03-22',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-shore-800w.webp',
     imageAlt: 'Vibrant pink and blue reflective salt flats and waters of Great Salt Lake Utah',
     indexable: true,
     featured: true,
@@ -564,7 +591,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Jacksonville District) & South Florida Water Management District',
     dataSourceUrl: 'https://w3.saj.usace.army.mil/h2o/reports/r-lakeo.html',
     lastVerified: '2026-03-11',
-    image: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-superior-800w.webp',
     imageAlt: 'Sun setting over the vast reed marshes and open water of Lake Okeechobee Florida',
     indexable: true,
     featured: true,
@@ -612,7 +639,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Montana Fish, Wildlife & Parks & USGS Montana Water Science Center',
     dataSourceUrl: 'https://fwp.mt.gov/stateparks/flathead-lake',
     lastVerified: '2026-03-08',
-    image: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-sunset-800w.webp',
     imageAlt: 'Crystal clear water of Flathead Lake Montana with Mission Mountains in background',
     indexable: true,
     featured: true,
@@ -661,7 +688,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Chelan County Public Utility District (PUD) & USGS',
     dataSourceUrl: 'https://www.chelanpud.org/parks-and-recreation/lake-chelan-lake-levels',
     lastVerified: '2026-03-04',
-    image: 'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-mountain-800w.webp',
     imageAlt: 'Looking up the dramatic 50-mile glacier-carved fjord of Lake Chelan Washington',
     indexable: true,
     featured: true,
@@ -709,7 +736,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Idaho Department of Fish and Game & U.S. Army Corps of Engineers (Seattle District)',
     dataSourceUrl: 'https://idfg.idaho.gov/ifwis/fishingplanner/water/1151608481862',
     lastVerified: '2026-03-09',
-    image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-alpine-800w.webp',
     imageAlt: 'Majestic deep blue water of Lake Pend Oreille surrounded by Idaho pine mountains',
     indexable: true,
     faqs: [
@@ -756,7 +783,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Lake Champlain Basin Program & USGS Vermont Water Science Center',
     dataSourceUrl: 'https://waterdata.usgs.gov/monitoring-location/04294500/',
     lastVerified: '2026-03-07',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-shore-800w.webp',
     imageAlt: 'Lake Champlain with Adirondack mountains reflecting at sunset from Burlington',
     indexable: true,
     faqs: [
@@ -800,7 +827,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Ameren Missouri & Missouri Department of Natural Resources',
     dataSourceUrl: 'https://www.ameren.com/missouri/lake-of-the-ozarks',
     lastVerified: '2026-03-06',
-    image: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-superior-800w.webp',
     imageAlt: 'Verdant winding arms and boats on Lake of the Ozarks Missouri',
     indexable: true,
     featured: true,
@@ -847,7 +874,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Vicksburg District)',
     dataSourceUrl: 'https://www.mvk.usace.army.mil/Missions/Recreation/Lake-Ouachita/',
     lastVerified: '2026-03-01',
-    image: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-sunset-800w.webp',
     imageAlt: 'Pine covered islands and pristine waters of Lake Ouachita Arkansas',
     indexable: true,
     faqs: [
@@ -890,7 +917,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Tulsa District)',
     dataSourceUrl: 'https://www.swt.usace.army.mil/Locations/Tulsa-District-Lakes/Texas/Lake-Texoma/',
     lastVerified: '2026-03-12',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-shore-800w.webp',
     imageAlt: 'Sandy coves and wide recreational boating waters of Lake Texoma Texas Oklahoma',
     indexable: true,
     featured: true,
@@ -933,7 +960,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'National Park Service & Yellowstone Center for Resources',
     dataSourceUrl: 'https://www.nps.gov/yell/learn/nature/yellowstone-lake.htm',
     lastVerified: '2026-03-03',
-    image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-alpine-800w.webp',
     imageAlt: 'Steam rising from geothermal vents on the shores of Yellowstone Lake Wyoming',
     indexable: true,
     faqs: [
@@ -976,7 +1003,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Lake George Park Commission & NYS DEC',
     dataSourceUrl: 'https://lgpc.ny.gov/',
     lastVerified: '2026-03-09',
-    image: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-superior-800w.webp',
     imageAlt: 'Pristine islands and calm water of Lake George in the Adirondack Mountains New York',
     indexable: true,
     faqs: [
@@ -1020,7 +1047,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Wisconsin Department of Natural Resources (WDNR)',
     dataSourceUrl: 'https://dnr.wisconsin.gov/topic/Fishing/lakewinnebago',
     lastVerified: '2026-03-16',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-shore-800w.webp',
     imageAlt: 'Expansive open freshwater of Lake Winnebago at High Cliff State Park Wisconsin',
     indexable: true,
     faqs: [
@@ -1064,7 +1091,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Tennessee Valley Authority (TVA) & U.S. Forest Service',
     dataSourceUrl: 'https://www.tva.com/environment/lake-levels/kentucky',
     lastVerified: '2026-03-13',
-    image: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-sunset-800w.webp',
     imageAlt: 'Endless bays and shoreline of Kentucky Lake at Land Between the Lakes',
     indexable: true,
     faqs: [
@@ -1107,7 +1134,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Nashville District)',
     dataSourceUrl: 'https://www.lrn.usace.army.mil/Locations/Lakes/Lake-Cumberland/',
     lastVerified: '2026-03-10',
-    image: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-superior-800w.webp',
     imageAlt: 'Limestone cliffs and houseboats moored on Lake Cumberland Kentucky',
     indexable: true,
     faqs: [
@@ -1151,7 +1178,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Savannah District)',
     dataSourceUrl: 'https://water.sas.usace.army.mil/cf/lakeLevels.cfm',
     lastVerified: '2026-03-08',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-shore-800w.webp',
     imageAlt: 'Sparkling blue waters of Lake Hartwell bordering Clemson South Carolina',
     indexable: true,
     faqs: [
@@ -1195,7 +1222,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Duke Energy Lake Services & NC Wildlife Resources Commission',
     dataSourceUrl: 'https://www.duke-energy.com/community/lakes/levels',
     lastVerified: '2026-03-14',
-    image: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-superior-800w.webp',
     imageAlt: 'Boats gliding across Lake Norman North Carolina near Mooresville and Charlotte',
     indexable: true,
     faqs: [
@@ -1237,7 +1264,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Sabine River Authority of Louisiana & Texas',
     dataSourceUrl: 'https://srala-toledo.com/',
     lastVerified: '2026-03-05',
-    image: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-sunset-800w.webp',
     imageAlt: 'Cypress trees standing in Toledo Bend Reservoir on the Louisiana Texas border',
     indexable: true,
     faqs: [
@@ -1281,7 +1308,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Omaha District)',
     dataSourceUrl: 'https://www.nwo.usace.army.mil/Missions/Dam-and-Lake-Projects/Missouri-River-Dams/Garrison/',
     lastVerified: '2026-03-02',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-shore-800w.webp',
     imageAlt: 'Prairie badland bluffs overlooking the vast waters of Lake Sakakawea North Dakota',
     indexable: true,
     faqs: [
@@ -1323,7 +1350,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Omaha District) & SD Game, Fish and Parks',
     dataSourceUrl: 'https://gfp.sd.gov/parks/detail/oahe-downstream-recreation-area/',
     lastVerified: '2026-03-04',
-    image: 'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-mountain-800w.webp',
     imageAlt: 'Vast blue expanse of Lake Oahe winding through the South Dakota Great Plains',
     indexable: true,
     faqs: [
@@ -1367,7 +1394,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Minnesota Department of Natural Resources (MNDNR)',
     dataSourceUrl: 'https://www.dnr.state.mn.us/lakefind/lake.html?id=48000200',
     lastVerified: '2026-03-12',
-    image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-alpine-800w.webp',
     imageAlt: 'Sunset over the vast flat horizon of Lake Mille Lacs Minnesota',
     indexable: true,
     faqs: [
@@ -1411,7 +1438,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Lake Minnetonka Conservation District (LMCD) & MNDNR',
     dataSourceUrl: 'https://lmcd.org/',
     lastVerified: '2026-03-07',
-    image: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-superior-800w.webp',
     imageAlt: 'Sailboats and classic wooden boats on calm bays of Lake Minnetonka Minnesota',
     indexable: true,
     faqs: [
@@ -1455,7 +1482,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Bureau of Reclamation & Arizona Game and Fish Department',
     dataSourceUrl: 'https://www.usbr.gov/lc/region/g4000/hourly/lake-elevation-havasu.html',
     lastVerified: '2026-03-15',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-shore-800w.webp',
     imageAlt: 'The historic London Bridge over the turquoise waters of Bridgewater Channel Lake Havasu Arizona',
     indexable: true,
     featured: true,
@@ -1504,7 +1531,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'New Hampshire Department of Environmental Services (NHDES)',
     dataSourceUrl: 'https://www.des.nh.gov/water/rivers-and-lakes/lake-levels',
     lastVerified: '2026-03-08',
-    image: 'https://images.unsplash.com/photo-1501785888041-af3ef285b470?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-sunset-800w.webp',
     imageAlt: 'Lake Winnipesaukee calm cove with White Mountains in the background New Hampshire',
     indexable: true,
     faqs: [
@@ -1547,7 +1574,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Bureau of Reclamation & New Mexico State Parks',
     dataSourceUrl: 'https://www.emnrd.nm.gov/spd/find-a-park/elephant-butte-lake-state-park/',
     lastVerified: '2026-03-01',
-    image: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-superior-800w.webp',
     imageAlt: 'The volcanic Elephant Butte formation rising above the waters in New Mexico',
     indexable: true,
     faqs: [
@@ -1589,7 +1616,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'The Central Nebraska Public Power and Irrigation District (CNPPID)',
     dataSourceUrl: 'https://cnppid.com/lake-mcconaughy-water-data/',
     lastVerified: '2026-03-10',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-shore-800w.webp',
     imageAlt: 'White sand beaches and blue waters of Lake McConaughy in western Nebraska',
     indexable: true,
     faqs: [
@@ -1633,7 +1660,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Utah Division of State Parks & Idaho Department of Parks and Recreation',
     dataSourceUrl: 'https://stateparks.utah.gov/parks/bear-lake/',
     lastVerified: '2026-03-12',
-    image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-alpine-800w.webp',
     imageAlt: 'Vibrant turquoise waters of Bear Lake on the Utah Idaho border',
     indexable: true,
     faqs: [
@@ -1678,7 +1705,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'National Park Service & Alaska Department of Fish and Game',
     dataSourceUrl: 'https://www.nps.gov/lacl/index.htm',
     lastVerified: '2026-02-25',
-    image: 'https://images.unsplash.com/photo-1469854523086-cc02fe5d8800?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-mountain-800w.webp',
     imageAlt: 'Milky turquoise water of Lake Clark surrounded by snow capped Alaska mountains',
     indexable: true,
     faqs: [
@@ -1720,7 +1747,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'National Park Service & USGS',
     dataSourceUrl: 'https://www.nps.gov/olym/planyourvisit/lake-crescent-area-brochure.htm',
     lastVerified: '2026-03-02',
-    image: 'https://images.unsplash.com/photo-1506744038136-46273834b3fb?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-alpine-800w.webp',
     imageAlt: 'Crystal clear emerald waters of Lake Crescent in Olympic National Park Washington',
     indexable: true,
     faqs: [
@@ -1763,7 +1790,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Tennessee Valley Authority (TVA) & Alabama Department of Conservation and Natural Resources',
     dataSourceUrl: 'https://www.tva.com/environment/lake-levels/guntersville',
     lastVerified: '2026-03-12',
-    image: 'https://images.unsplash.com/photo-1507525428034-b723cf961d3e?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-shore-800w.webp',
     imageAlt: 'Lake Guntersville shoreline with lush green grass beds and calm morning water in Alabama',
     indexable: true,
     faqs: [
@@ -1805,7 +1832,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Huntington District) & WV Division of Natural Resources',
     dataSourceUrl: 'https://www.lrh.usace.army.mil/Missions/Civil-Works/Recreation/West-Virginia/Summersville-Lake/',
     lastVerified: '2026-03-05',
-    image: 'https://images.unsplash.com/photo-1544644181-1484b3fdfc62?auto=format&fit=crop&w=1600&q=80',
+    image: '/images/lakes/lake-superior-800w.webp',
     imageAlt: 'Sheer vertical sandstone cliffs and turquoise water of Summersville Lake West Virginia',
     indexable: true,
     faqs: [

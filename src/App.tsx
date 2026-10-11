@@ -18,6 +18,7 @@ import { LakeSearchModal } from './components/search/LakeSearchModal';
 import { SeoAuditModal } from './components/seo/SeoAuditModal';
 import { SitemapViewerModal } from './components/seo/SitemapViewerModal';
 import { NotFoundPage, AboutPage, ContactPage, PrivacyPage, TermsPage } from './components/pages/StaticPages';
+import { MethodologyPage } from './components/pages/MethodologyPage';
 
 import { LAKES_BY_SLUG, LAKES_BY_STATE } from './data/lakes';
 import { STATES_BY_SLUG, US_STATES } from './data/states';
@@ -360,6 +361,19 @@ export default function App({ initialPath }: AppProps = {}) {
       ],
     });
     currentComponent = <TermsPage />;
+  } else if (normalized === '/methodology/') {
+    // 16. Data Methodology
+    activeSeo = generatePageSeo({
+      title: 'Lake Maps Hydrologic Data & Verification Methodology',
+      description: 'Authoritative data governance, zero-fabrication standard, and QA/QC verification pipelines across 30,000+ public U.S. water bodies.',
+      path: '/methodology/',
+      h1: 'Lake Maps Hydrologic Data & Verification Methodology',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Data Methodology', path: '/methodology/' },
+      ],
+    });
+    currentComponent = <MethodologyPage onNavigate={navigate} />;
   } else {
     // Fallback 404
     activeSeo = {

@@ -72,6 +72,15 @@ export function enrichLake(lake: Lake): Lake {
     });
   }
 
+  // 6. Data Source, Hydrographic Registry & Verification (Authoritative Trust Answer)
+  const hasSourceFaq = existingQuestionsLower.some(q => q.includes('source') || q.includes('data') || q.includes('verified') || q.includes('accuracy'));
+  if (!hasSourceFaq) {
+    newFaqs.push({
+      question: `Where does the data for ${lake.name} come from and how is it verified?`,
+      answer: `All hydrographic statistics, water surface elevation gauges, surface acreage measurements, and bathymetric soundings for ${lake.name} are cross-referenced from authoritative federal and state geospatial databases, primarily ${lake.officialSource} and the USGS National Hydrography Dataset (NHD). Records undergo programmatic sanity verification and were last verified on ${lake.lastVerified}. Detailed ingestion pipelines, calibration procedures, and agency citations are published on our Data Methodology page (/methodology/).`
+    });
+  }
+
   return {
     ...lake,
     faqs: newFaqs

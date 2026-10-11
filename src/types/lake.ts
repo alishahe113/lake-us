@@ -30,6 +30,9 @@ export interface Lake {
   imageAlt: string;
   indexable: boolean;
   featured?: boolean;
+  sharedRegionNote?: string;
+  usSurfaceArea?: number;
+  hydrologicSystemNote?: string;
   waterConditions?: LakeWaterConditions;
   faqs: { question: string; answer: string }[];
 }

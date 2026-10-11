@@ -21,10 +21,10 @@ export function generateLakeSeo(lake: Lake): SeoMetadata {
     { name: lake.name, path: `/lake/${lake.slug}/` },
   ];
 
-  // Schema: BodyOfWater / Lake & Place
+  // Schema: Lake / BodyOfWater / Place
   const bodyOfWaterSchema: Record<string, unknown> = {
     '@context': 'https://schema.org',
-    '@type': ['BodyOfWater', 'Place'],
+    '@type': ['Lake', 'BodyOfWater', 'Place'],
     name: lake.name,
     description: lake.description,
     url: canonicalUrl,
@@ -58,8 +58,48 @@ export function generateLakeSeo(lake: Lake): SeoMetadata {
     })),
   };
 
+  // Dataset schema representing authoritative hydrographic records
+  const datasetSchema: Record<string, unknown> = {
+    '@context': 'https://schema.org',
+    '@type': 'Dataset',
+    name: `${lake.name} Hydrographic & Bathymetric Dataset`,
+    description: `Official bathymetric depth, conservation pool surface acreage (${lake.surfaceArea ? `${lake.surfaceArea.toLocaleString()} acres` : 'unspecified'}), elevation datum, shoreline survey, and geographic centroid for ${lake.name}, ${lake.state}.`,
+    url: canonicalUrl,
+    creator: {
+      '@type': 'Organization',
+      name: lake.officialSource,
+      url: lake.dataSourceUrl,
+    },
+    publisher: {
+      '@type': 'Organization',
+      name: 'Lake Maps',
+      url: 'https://lake-maps.us/',
+    },
+    temporalCoverage: lake.lastVerified,
+    spatialCoverage: {
+      '@type': 'Place',
+      name: `${lake.name}, ${lake.county ? `${lake.county} County, ` : ''}${lake.state}`,
+      geo: {
+        '@type': 'GeoCoordinates',
+        latitude: lake.latitude,
+        longitude: lake.longitude,
+        elevation: `${lake.elevation} ft`,
+      },
+    },
+    variableMeasured: [
+      'Surface Area (acres)',
+      'Maximum Bathymetric Depth (feet)',
+      'Average Depth (feet)',
+      'Normal Conservation Pool Elevation (feet MSL)',
+      'Shoreline Length (miles)',
+      'Centroid Coordinates (WGS84)',
+      'Lake Classification & Water Body Type',
+    ],
+    isAccessibleForFree: true,
+  };
+
   // FAQPage schema if faqs exist
-  const schemas: Record<string, unknown>[] = [bodyOfWaterSchema, breadcrumbsSchema];
+  const schemas: Record<string, unknown>[] = [bodyOfWaterSchema, breadcrumbsSchema, datasetSchema];
   if (lake.faqs && lake.faqs.length > 0) {
     schemas.push({
       '@context': 'https://schema.org',

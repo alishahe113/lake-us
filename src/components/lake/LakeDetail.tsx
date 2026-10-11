@@ -24,6 +24,7 @@ import { LakeMap } from '../map/LakeMap';
 import { LakeConditionsVisualizer } from './LakeConditionsVisualizer';
 import { LAKES_BY_SLUG } from '../../data/lakes';
 import { getCanonicalUrl } from '../../utils/canonical';
+import { LakeImage } from '../common/LakeImage';
 
 interface LakeDetailProps {
   lake: Lake;
@@ -32,7 +33,6 @@ interface LakeDetailProps {
 
 export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
   const [copiedLink, setCopiedLink] = useState(false);
-  const [openFaqIndex, setOpenFaqIndex] = useState<number | null>(0);
 
   const handleShare = () => {
     const url = getCanonicalUrl(`/lake/${lake.slug}/`);
@@ -292,8 +292,32 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
                 <Info className="w-6 h-6 text-cyan-400" />
                 <span>About {lake.name}</span>
               </h2>
+
+              <div className="relative overflow-hidden rounded-2xl border border-slate-800 bg-slate-950 shadow-xl group">
+                <LakeImage
+                  src={lake.image}
+                  alt={lake.imageAlt || `${lake.name} scenic shoreline view`}
+                  className="w-full h-64 sm:h-80 object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950/90 via-slate-950/20 to-transparent" />
+                <div className="absolute bottom-4 left-4 right-4 flex items-center justify-between text-xs text-slate-300">
+                  <span className="bg-slate-950/80 backdrop-blur-md px-3 py-1 rounded-lg border border-slate-700/80 text-cyan-300 font-medium">
+                    {lake.lakeType} • {lake.waterBodyType}
+                  </span>
+                  <span className="text-[11px] text-slate-400 bg-slate-950/70 px-2 py-0.5 rounded">
+                    Verified {lake.lastVerified}
+                  </span>
+                </div>
+              </div>
+
               <div className="prose prose-invert max-w-none text-slate-300 leading-relaxed text-sm sm:text-base space-y-4">
                 <p>{lake.description}</p>
+                {lake.hydrologicSystemNote && (
+                  <div className="p-4 bg-cyan-950/40 border border-cyan-800/80 rounded-xl text-xs sm:text-sm text-cyan-200">
+                    <p className="font-semibold text-white mb-1">Hydrologic System & Boundary Accounting:</p>
+                    <p className="text-slate-300">{lake.hydrologicSystemNote}</p>
+                  </div>
+                )}
                 <div className="p-4 bg-slate-900 border-l-4 border-cyan-500 rounded-r-xl text-xs sm:text-sm text-slate-300">
                   <p className="font-semibold text-white mb-1">Hydrographic Classification:</p>
                   <p>
@@ -558,32 +582,34 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
                 </div>
                 
                 <div className="space-y-3">
-                  {lake.faqs.map((faq, index) => {
-                    const isOpen = openFaqIndex === index;
-                    return (
-                      <div
-                        key={faq.question}
-                        className="border border-slate-800 rounded-xl bg-slate-900/70 overflow-hidden"
-                      >
-                        <button
-                          type="button"
-                          onClick={() => setOpenFaqIndex(isOpen ? null : index)}
-                          className="w-full py-3.5 px-4 text-left font-semibold text-white flex items-center justify-between gap-4 hover:bg-slate-850/60 transition-colors cursor-pointer"
-                          aria-expanded={isOpen}
-                        >
-                          <span className="text-sm sm:text-base">{faq.question}</span>
-                          <span className="text-cyan-400 text-lg font-mono">
-                            {isOpen ? '−' : '+'}
-                          </span>
-                        </button>
-                        <div
-                          className={`px-4 pb-4 pt-1 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800/60 ${isOpen ? 'block' : 'hidden'}`}
-                        >
-                          {faq.answer}
-                        </div>
+                  {lake.faqs.map((faq) => (
+                    <details
+                      key={faq.question}
+                      open
+                      className="border border-slate-800 rounded-xl bg-slate-900/70 overflow-hidden group"
+                    >
+                      <summary className="list-none w-full py-3.5 px-4 font-semibold text-white flex items-center justify-between gap-4 hover:bg-slate-850/60 transition-colors cursor-pointer select-none text-sm sm:text-base">
+                        <span>{faq.question}</span>
+                        <span className="text-cyan-400 text-lg font-mono group-open:hidden">+</span>
+                        <span className="text-cyan-400 text-lg font-mono hidden group-open:inline">−</span>
+                      </summary>
+                      <div className="px-4 pb-4 pt-1 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800/60">
+                        {faq.answer}
+                        {faq.question.toLowerCase().includes('data') && (
+                          <div className="mt-2 pt-2 border-t border-slate-800/40">
+                            <a
+                              href="/methodology/"
+                              onClick={(e) => { e.preventDefault(); onNavigate('/methodology/'); }}
+                              className="text-xs text-cyan-400 hover:text-cyan-300 font-medium underline inline-flex items-center gap-1"
+                            >
+                              <span>Review Full Data Methodology & Verification Guidelines</span>
+                              <ExternalLink className="w-3 h-3" />
+                            </a>
+                          </div>
+                        )}
                       </div>
-                    );
-                  })}
+                    </details>
+                  ))}
                 </div>
               </section>
             )}

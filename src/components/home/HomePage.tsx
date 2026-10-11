@@ -14,12 +14,15 @@ import {
   HelpCircle,
   TrendingUp,
   Sparkles,
-  Calculator
+  Calculator,
+  Info,
+  BookOpen
 } from 'lucide-react';
 import { LAKES_DATA } from '../../data/lakes';
 import { US_STATES } from '../../data/states';
 import { USOverviewMap } from '../map/USOverviewMap';
 import { getLakeWaterConditions } from '../../utils/waterConditions';
+import { LakeImage } from '../common/LakeImage';
 
 interface HomePageProps {
   onNavigate: (path: string) => void;
@@ -28,9 +31,9 @@ interface HomePageProps {
 
 export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) => {
   const [inlineSearch, setInlineSearch] = useState('');
-  const [openFaq, setOpenFaq] = useState<number | null>(0);
 
-  const popularLakes = LAKES_DATA.filter(l => l.featured).slice(0, 6);
+  // Keep popular lakes unique from largest lakes to prevent duplicate blurbs
+  const popularLakes = LAKES_DATA.filter(l => l.featured && l.slug !== 'lake-superior-mi').slice(0, 6);
   const largestLakes = [...LAKES_DATA].sort((a, b) => b.surfaceArea - a.surfaceArea).slice(0, 4);
 
   const searchResults = inlineSearch.trim()
@@ -48,7 +51,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
     },
     {
       question: 'Where does the data on Lake Maps come from?',
-      answer: 'All factual lake statistics are cross-referenced with official governmental sources, primarily the U.S. Geological Survey (USGS National Hydrography Dataset), the U.S. Army Corps of Engineers (USACE), the National Park Service (NPS), and state fish and wildlife departments.'
+      answer: 'All factual lake statistics are cross-referenced with official governmental sources, primarily the U.S. Geological Survey (USGS National Hydrography Dataset & NWIS gauges), the U.S. Army Corps of Engineers (USACE), NOAA Great Lakes Environmental Research Laboratory, and state fish and wildlife departments. Every record maintains verified source links and an audit timestamp. Review our Data Verification Methodology for full ingestion and QA documentation.'
     },
     {
       question: 'What is the deepest lake in the United States?',
@@ -56,7 +59,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
     },
     {
       question: 'What is the largest lake in the United States?',
-      answer: 'Lake Superior is the largest lake in the United States and the largest freshwater lake in the world by surface area, covering 31,700 square miles (over 20 million acres).'
+      answer: 'Lake Superior is the largest lake in the United States and the largest freshwater lake in the world by surface area, covering 31,700 square miles (over 20 million acres total; 13.18 million acres in U.S. waters). Lake Michigan is the largest lake located entirely within U.S. territory, covering 14.34 million acres (22,400 sq mi).'
     }
   ];
 
@@ -175,6 +178,67 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
       {/* Main Container */}
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 mt-12 space-y-16">
         
+        {/* Editorial Introduction: What the Database Covers */}
+        <section aria-labelledby="database-scope-title" className="bg-slate-900/60 border border-slate-800 p-6 sm:p-8 rounded-2xl">
+          <div className="max-w-4xl space-y-4">
+            <div className="flex items-center gap-2 text-xs font-semibold text-cyan-400 uppercase tracking-wider">
+              <BookOpen className="w-4 h-4" />
+              <span>Database Scope & Scientific Coverage</span>
+            </div>
+            <h2 id="database-scope-title" className="text-xl sm:text-2xl font-bold text-white">
+              The Authoritative United States Lake, Reservoir & Bathymetric Database
+            </h2>
+            <p className="text-sm text-slate-300 leading-relaxed">
+              Lake Maps catalogs over <strong>30,000 public freshwater lakes, alpine glacial tarns, recreational reservoirs, and terminal saline sinks</strong> across all 50 states. Built for anglers, boaters, hydrologists, and outdoor travelers, our directory unifies fragmented federal, state, and regional datasets into a verified, single-source-of-truth platform.
+            </p>
+            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-2 text-xs">
+              <div className="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800 space-y-1.5">
+                <div className="font-semibold text-white flex items-center gap-1.5 text-cyan-400">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-cyan-400" />
+                  <span>Physical Hydrography</span>
+                </div>
+                <p className="text-slate-400 leading-relaxed">
+                  Official maximum depth soundings, mean operating depths, conservation pool surface acreages, water storage in acre-feet, and normal pool elevations above sea level.
+                </p>
+              </div>
+              <div className="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800 space-y-1.5">
+                <div className="font-semibold text-white flex items-center gap-1.5 text-emerald-400">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-emerald-400" />
+                  <span>Public Water Access</span>
+                </div>
+                <p className="text-slate-400 leading-relaxed">
+                  Documented public boat launch ramps, marina slip facilities, fuel availability, lakeside campgrounds, state parks, and navigation ordinances.
+                </p>
+              </div>
+              <div className="p-3.5 rounded-xl bg-slate-950/70 border border-slate-800 space-y-1.5">
+                <div className="font-semibold text-white flex items-center gap-1.5 text-purple-400">
+                  <CheckCircle2 className="w-3.5 h-3.5 text-purple-400" />
+                  <span>Fisheries & Ecology</span>
+                </div>
+                <p className="text-slate-400 leading-relaxed">
+                  Verified game fish assemblages (bass, walleye, trout, salmon, crappie), thermal stratification guidelines, and state wildlife department stocking records.
+                </p>
+              </div>
+            </div>
+            <div className="pt-2 text-xs text-slate-400 flex flex-wrap items-center gap-3">
+              <span className="text-slate-400">Source groundings:</span>
+              <span className="text-slate-300">USGS National Hydrography Dataset (NHD)</span>
+              <span>•</span>
+              <span className="text-slate-300">U.S. Army Corps of Engineers (USACE)</span>
+              <span>•</span>
+              <span className="text-slate-300">NOAA GLERL</span>
+              <span>•</span>
+              <a
+                href="/methodology/"
+                onClick={(e) => { e.preventDefault(); onNavigate('/methodology/'); }}
+                className="text-cyan-400 hover:underline font-semibold"
+              >
+                Read Data Verification Methodology →
+              </a>
+            </div>
+          </div>
+        </section>
+
         {/* Section 1: Interactive US Lake Map */}
         <section aria-labelledby="us-map-title">
           <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-4">
@@ -236,11 +300,10 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
               >
                 <div>
                   <div className="relative h-48 overflow-hidden bg-slate-950">
-                    <img
+                    <LakeImage
                       src={lake.image}
                       alt={lake.imageAlt}
                       className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
-                      loading="lazy"
                     />
                     <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent" />
                     <div className="absolute top-3 left-3 bg-slate-950/80 backdrop-blur-md px-2.5 py-1 rounded-md text-[11px] font-semibold text-cyan-300 border border-slate-700/80">
@@ -346,13 +409,16 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
               <h2 id="largest-title" className="text-2xl sm:text-3xl font-bold text-white">
                 Largest Lakes in the United States
               </h2>
+              <p className="text-xs text-slate-400 mt-1">
+                Whole-lake basin acreages shown. International border lakes include Canadian waters. Lake Michigan is the largest lake located 100% within U.S. territory.
+              </p>
             </div>
             <a
               href="/largest-lakes/"
               onClick={(e) => { e.preventDefault(); onNavigate('/largest-lakes/'); }}
               className="text-xs font-semibold text-cyan-400 hover:underline flex items-center gap-1 cursor-pointer"
             >
-              <span>View Full Rankings</span>
+              <span>View Full Rankings & Shared Notes</span>
               <ArrowRight className="w-3.5 h-3.5" />
             </a>
           </div>
@@ -368,15 +434,26 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
                     <span className="text-xs font-mono font-bold text-cyan-400">
                       #{idx + 1}
                     </span>
-                    <span className="text-[11px] text-slate-400">{lake.state}</span>
+                    <span className="text-[11px] text-slate-400 truncate max-w-[150px]" title={lake.sharedRegionNote || lake.state}>
+                      {lake.sharedRegionNote ? (lake.sharedRegionNote.includes('(') ? lake.sharedRegionNote.split('(')[0].trim() : lake.sharedRegionNote) : lake.state}
+                    </span>
                   </div>
                   <h3 className="text-base font-bold text-white mb-1">
                     {lake.name}
                   </h3>
-                  <div className="text-lg font-extrabold text-cyan-300 mb-2">
+                  <div className="text-lg font-extrabold text-cyan-300 mb-1">
                     {lake.surfaceArea.toLocaleString()}{' '}
                     <span className="text-xs font-normal text-slate-400">acres</span>
                   </div>
+                  {lake.usSurfaceArea && lake.usSurfaceArea !== lake.surfaceArea ? (
+                    <div className="text-[11px] text-cyan-400/90 font-medium mb-2">
+                      U.S. Waters: {lake.usSurfaceArea.toLocaleString()} ac ({((lake.usSurfaceArea / lake.surfaceArea) * 100).toFixed(0)}%)
+                    </div>
+                  ) : (
+                    <div className="text-[11px] text-slate-400 mb-2">
+                      100% United States Waters
+                    </div>
+                  )}
                   <p className="text-xs text-slate-400 line-clamp-2">
                     {lake.description}
                   </p>
@@ -493,25 +570,33 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
           </h2>
 
           <div className="space-y-3">
-            {homeFaqs.map((faq, idx) => {
-              const isOpen = openFaq === idx;
-              return (
-                <div key={faq.question} className="border border-slate-800 rounded-xl bg-slate-900 overflow-hidden">
-                  <button
-                    onClick={() => setOpenFaq(isOpen ? null : idx)}
-                    className="w-full py-4 px-5 text-left font-semibold text-white flex items-center justify-between gap-4 hover:bg-slate-850 transition-colors cursor-pointer text-sm sm:text-base"
-                  >
-                    <span>{faq.question}</span>
-                    <span className="text-cyan-400 text-lg font-mono">{isOpen ? '−' : '+'}</span>
-                  </button>
-                  {isOpen && (
-                    <div className="px-5 pb-4 pt-1 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800/80">
-                      {faq.answer}
+            {homeFaqs.map((faq) => (
+              <details
+                key={faq.question}
+                open
+                className="border border-slate-800 rounded-xl bg-slate-900/90 overflow-hidden group"
+              >
+                <summary className="list-none w-full py-4 px-5 font-semibold text-white flex items-center justify-between gap-4 hover:bg-slate-850 transition-colors cursor-pointer text-sm sm:text-base select-none">
+                  <span>{faq.question}</span>
+                  <span className="text-cyan-400 text-lg font-mono group-open:hidden">+</span>
+                  <span className="text-cyan-400 text-lg font-mono hidden group-open:inline">−</span>
+                </summary>
+                <div className="px-5 pb-4 pt-1 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800/80">
+                  {faq.answer}
+                  {faq.question.includes('Where does the data') && (
+                    <div className="mt-2.5">
+                      <a
+                        href="/methodology/"
+                        onClick={(e) => { e.preventDefault(); onNavigate('/methodology/'); }}
+                        className="inline-flex items-center gap-1.5 text-xs text-cyan-400 hover:text-cyan-300 font-semibold underline"
+                      >
+                        Read full Data Verification Methodology →
+                      </a>
                     </div>
                   )}
                 </div>
-              );
-            })}
+              </details>
+            ))}
           </div>
         </section>
 

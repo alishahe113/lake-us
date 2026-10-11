@@ -14,6 +14,7 @@ export const CORE_PAGES = [
   { path: '/lake-camping/', priority: '0.8', changefreq: 'weekly' },
   { path: '/lake-comparisons/', priority: '0.8', changefreq: 'weekly' },
   { path: '/about/', priority: '0.5', changefreq: 'monthly' },
+  { path: '/methodology/', priority: '0.8', changefreq: 'monthly' },
   { path: '/contact/', priority: '0.5', changefreq: 'monthly' },
   { path: '/privacy-policy/', priority: '0.3', changefreq: 'yearly' },
   { path: '/terms/', priority: '0.3', changefreq: 'yearly' },

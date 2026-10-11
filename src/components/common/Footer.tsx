@@ -1,6 +1,5 @@
 import React from 'react';
 import { Waves, ExternalLink, ShieldCheck, FileCode, CheckCircle2, Linkedin, Facebook } from 'lucide-react';
-import { US_STATES } from '../../data/states';
 
 const PinterestIcon: React.FC<{ className?: string }> = ({ className = 'w-4 h-4' }) => (
   <svg viewBox="0 0 24 24" fill="currentColor" className={className} aria-hidden="true">
@@ -204,29 +203,32 @@ export const Footer: React.FC<FooterProps> = ({
             </ul>
           </div>
 
-          {/* Technical SEO, Sitemaps & Sources */}
+          {/* Data Governance & Verification */}
           <div>
             <h4 className="text-xs font-bold uppercase tracking-wider text-slate-200 mb-4">
-              Technical SEO & Data Architecture
+              Data Governance & Sources
             </h4>
             <ul className="space-y-2.5 text-xs">
               <li>
-                <button
-                  onClick={onOpenSeoAudit}
+                <a
+                  href="/methodology/"
+                  onClick={(e) => { e.preventDefault(); onNavigate('/methodology/'); }}
                   className="flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 transition-colors cursor-pointer"
                 >
                   <ShieldCheck className="w-3.5 h-3.5" />
-                  <span>Live SEO Technical Auditor</span>
-                </button>
+                  <span>Data Verification Methodology</span>
+                </a>
               </li>
               <li>
-                <button
-                  onClick={onOpenSitemap}
-                  className="flex items-center gap-1.5 text-cyan-400 hover:text-cyan-300 transition-colors cursor-pointer"
+                <a
+                  href="/sitemap.xml"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-1.5 text-cyan-400 hover:text-cyan-300 transition-colors"
                 >
                   <FileCode className="w-3.5 h-3.5" />
-                  <span>Programmatic XML Sitemaps Index</span>
-                </button>
+                  <span>XML Sitemaps Index</span>
+                </a>
               </li>
               <li>
                 <a
@@ -252,12 +254,12 @@ export const Footer: React.FC<FooterProps> = ({
               </li>
               <li>
                 <a
-                  href="https://www.nps.gov/"
+                  href="https://www.glerl.noaa.gov/"
                   target="_blank"
                   rel="noopener noreferrer"
                   className="flex items-center gap-1 hover:text-white transition-colors"
                 >
-                  <span>National Park Service</span>
+                  <span>NOAA GLERL Great Lakes</span>
                   <ExternalLink className="w-3 h-3 text-slate-500" />
                 </a>
               </li>
@@ -265,32 +267,61 @@ export const Footer: React.FC<FooterProps> = ({
           </div>
         </div>
 
-        {/* 50 States Internal Linking Grid */}
+        {/* Regional Water Bodies & Directory Navigation */}
         <div className="py-8 border-b border-slate-800/80">
-          <div className="flex items-center justify-between mb-4">
-            <h4 className="text-xs font-bold uppercase tracking-wider text-slate-200">
-              Browse Lakes by All 50 US States
-            </h4>
-            <a
-              href="/lakes/"
-              onClick={(e) => { e.preventDefault(); onNavigate('/lakes/'); }}
-              className="text-xs text-cyan-400 hover:underline cursor-pointer"
-            >
-              View Full State Directory →
-            </a>
-          </div>
-          <div className="grid grid-cols-2 sm:grid-cols-4 md:grid-cols-6 lg:grid-cols-10 gap-x-2 gap-y-1.5 text-[11px]">
-            {US_STATES.map(state => (
+          <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+            <div>
+              <h4 className="text-xs font-bold uppercase tracking-wider text-slate-200">
+                United States Regional Hydrology Directory
+              </h4>
+              <p className="text-xs text-slate-400 mt-1">
+                Explore comprehensive lake directories and interactive bathymetric maps across all 50 states.
+              </p>
+            </div>
+            <div className="flex flex-wrap items-center gap-2 text-xs">
               <a
-                key={state.slug}
-                href={`/lakes/${state.slug}/`}
-                onClick={(e) => { e.preventDefault(); onNavigate(`/lakes/${state.slug}/`); }}
-                className="text-left text-slate-400 hover:text-cyan-300 transition-colors truncate cursor-pointer py-0.5 block"
-                title={`Explore lakes in ${state.name}`}
+                href="/lakes/california/"
+                onClick={(e) => { e.preventDefault(); onNavigate('/lakes/california/'); }}
+                className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors"
               >
-                {state.name}
+                California
               </a>
-            ))}
+              <a
+                href="/lakes/michigan/"
+                onClick={(e) => { e.preventDefault(); onNavigate('/lakes/michigan/'); }}
+                className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors"
+              >
+                Michigan
+              </a>
+              <a
+                href="/lakes/texas/"
+                onClick={(e) => { e.preventDefault(); onNavigate('/lakes/texas/'); }}
+                className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors"
+              >
+                Texas
+              </a>
+              <a
+                href="/lakes/georgia/"
+                onClick={(e) => { e.preventDefault(); onNavigate('/lakes/georgia/'); }}
+                className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors"
+              >
+                Georgia
+              </a>
+              <a
+                href="/lakes/minnesota/"
+                onClick={(e) => { e.preventDefault(); onNavigate('/lakes/minnesota/'); }}
+                className="px-2.5 py-1 rounded-lg bg-slate-900 hover:bg-slate-800 text-slate-300 hover:text-white border border-slate-800 transition-colors"
+              >
+                Minnesota
+              </a>
+              <a
+                href="/lakes/"
+                onClick={(e) => { e.preventDefault(); onNavigate('/lakes/'); }}
+                className="px-3 py-1 rounded-lg bg-cyan-950 hover:bg-cyan-900 text-cyan-300 hover:text-cyan-200 border border-cyan-800 font-semibold transition-colors"
+              >
+                View All 50 States →
+              </a>
+            </div>
           </div>
         </div>
 

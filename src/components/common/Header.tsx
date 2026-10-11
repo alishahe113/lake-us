@@ -12,7 +12,8 @@ import {
   Fish,
   Anchor,
   Tent,
-  Calculator
+  Calculator,
+  ShieldCheck
 } from 'lucide-react';
 
 interface HeaderProps {
@@ -180,6 +181,17 @@ export const Header: React.FC<HeaderProps> = ({
             </a>
 
             <a
+              href="/methodology/"
+              onClick={(e) => handleNav('/methodology/', e)}
+              className={`px-3 py-1.5 rounded-md hover:text-white hover:bg-slate-800/60 transition-colors flex items-center gap-1.5 cursor-pointer ${
+                currentPath === '/methodology/' ? 'text-emerald-400 bg-slate-850' : 'text-slate-300'
+              }`}
+            >
+              <ShieldCheck className="w-4 h-4 text-emerald-400" />
+              <span>Methodology</span>
+            </a>
+
+            <a
               href="/lake-comparisons/"
               onClick={(e) => handleNav('/lake-comparisons/', e)}
               className={`px-3 py-1.5 rounded-md hover:text-white hover:bg-slate-800/60 transition-colors flex items-center gap-1.5 cursor-pointer ${
@@ -266,6 +278,14 @@ export const Header: React.FC<HeaderProps> = ({
           >
             <Calculator className="w-4 h-4 text-cyan-400" />
             <span>Water Level & Volume Calculator</span>
+          </a>
+          <a
+            href="/methodology/"
+            onClick={(e) => handleNav('/methodology/', e)}
+            className="w-full text-left py-2 px-3 rounded-lg text-emerald-400 hover:bg-slate-800 flex items-center gap-2 text-sm font-medium"
+          >
+            <ShieldCheck className="w-4 h-4 text-emerald-400" />
+            <span>Data Verification Methodology</span>
           </a>
           <a
             href="/lake-comparisons/"
