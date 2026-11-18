@@ -1,3 +1,15 @@
+export interface FacilityDetail {
+  name: string;
+  type: 'marina' | 'ramp' | 'park';
+  location?: string;
+  agency?: string;
+  hours?: string;
+  fees?: string;
+  status?: 'Open' | 'Low-Water Advisory' | 'Seasonal' | 'Restricted';
+  mapUrl?: string;
+  officialUrl?: string;
+}
+
 export interface Lake {
   id: string;
   name: string;
@@ -23,19 +35,34 @@ export interface Lake {
   marinas: string[];
   boatRamps: string[];
   parks: string[];
+  facilityDetails?: FacilityDetail[];
   officialSource: string;
   dataSourceUrl: string;
+  gaugeId?: string;
+  gaugeName?: string;
+  readingTimestamp?: string;
   lastVerified: string;
   image: string;
   imageAlt: string;
   indexable: boolean;
+  indexReason?: string;
   featured?: boolean;
+  isBigWater?: boolean;
+  isGreatLakesHarbor?: boolean;
+  parentLakeSlug?: string;
   sharedRegionNote?: string;
   usSurfaceArea?: number;
   hydrologicSystemNote?: string;
   waterConditions?: LakeWaterConditions;
   faqs: { question: string; answer: string }[];
 }
+
+export type BoatingSafetyStatus =
+  | 'Optimal / All Watercraft'
+  | 'Good Boating Conditions'
+  | 'Caution for Small Craft'
+  | 'Small Craft Advisory'
+  | 'Hazardous / Stay Ashore';
 
 export interface LakeWaterConditions {
   fullPoolElevation: number; // feet MSL
@@ -54,10 +81,14 @@ export interface LakeWaterConditions {
   windDirectionDeg: number;
   windDirectionCardinal: string;
   waveCondition: 'Calm (< 0.5 ft)' | 'Light Chop (0.5 - 1.0 ft)' | 'Moderate Chop (1.0 - 2.0 ft)' | 'Rough / Whitecaps (2.0 - 4.0 ft)' | 'Hazardous (> 4.0 ft)';
-  boatingSafety: 'Optimal / All Watercraft' | 'Good Boating Conditions' | 'Caution for Small Craft' | 'Small Craft Advisory';
+  boatingSafety: BoatingSafetyStatus;
+  safetyReason: string;
   barometerInHg: number;
   solunarRating: 'Peak Feeding Window' | 'Active Feeding' | 'Moderate Activity' | 'Slow Bite';
-  usgsStationId?: string;
+  usgsStationId: string;
+  stationSourceName: string;
+  stationUrl: string;
+  readingTimestamp: string;
   historical7Day: Array<{
     day: string;
     level: number;
@@ -73,6 +104,7 @@ export interface LakeWaterConditions {
     waveFt: number;
     waterTemp: number;
     condition: string;
+    boatingSafety: BoatingSafetyStatus;
   }>;
 }
 

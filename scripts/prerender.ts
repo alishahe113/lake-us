@@ -1,8 +1,10 @@
 import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
-import { LAKES_DATA } from '../src/data/lakes.ts';
+import { LAKES_DATA, LAKES_BY_STATE } from '../src/data/lakes.ts';
 import { US_STATES } from '../src/data/states.ts';
+import { GUIDES_BY_SLUG } from '../src/data/guides.ts';
+import { COMPARISON_PAIRS } from '../src/data/guidesMeta.ts';
 import {
   CORE_PAGES,
   generateAllUrlsSitemapXml,
@@ -10,7 +12,7 @@ import {
   generateStatesSitemapXml,
   generateLakesSitemapXml
 } from '../src/utils/sitemap.ts';
-import { generateLakeSeo, generateStateSeo, generatePageSeo } from '../src/utils/seo.ts';
+import { generateLakeSeo, generateStateSeo, generatePageSeo, generateGuideSeo } from '../src/utils/seo.ts';
 import { getCanonicalUrl } from '../src/utils/canonical.ts';
 import { SeoMetadata } from '../src/types/lake.ts';
 
@@ -61,9 +63,9 @@ CORE_PAGES.forEach(page => {
   if (page.path === '/') {
     seo = {
       title: 'Lake Maps – US Lake Database, Interactive Maps & Depths',
-      description: 'Authoritative United States lake database and interactive maps. Explore verified lake depth, acreage, elevations, coordinates, boat ramps, and fishing spots.',
+      description: 'United States lake directory with interactive maps, water levels, wind forecasts, maximum depth, surface acreage, coordinates, and public boat ramps.',
       canonicalUrl: getCanonicalUrl('/'),
-      h1: 'Lake Maps: Explore Lakes Across the United States',
+      h1: 'Lake Maps: United States Lake Levels, Wind & Maps',
       breadcrumbs: [{ name: 'Home', path: '/' }],
       ogType: 'website',
       ogImage: 'https://lake-maps.us/og-image.jpg',
@@ -73,7 +75,7 @@ CORE_PAGES.forEach(page => {
           '@type': 'WebSite',
           name: 'Lake Maps',
           url: 'https://lake-maps.us/',
-          description: 'Authoritative United States lake directory and interactive mapping engine.',
+          description: 'United States lake directory, water levels, wind forecasts, and interactive mapping platform.',
           potentialAction: {
             '@type': 'SearchAction',
             target: 'https://lake-maps.us/?q={search_term_string}',
@@ -138,7 +140,7 @@ CORE_PAGES.forEach(page => {
       title: 'Deepest Lakes in the United States: Official Bathymetry',
       description: 'Discover the deepest lakes in the United States, including Crater Lake (1,949 ft), Lake Tahoe, and Lake Chelan, with bathymetric data.',
       path: '/deepest-lakes/',
-      h1: 'Deepest Lakes in the United States: Verified Bathymetry',
+      h1: 'Deepest Lakes in the United States: Bathymetric Rankings',
       breadcrumbs: [
         { name: 'Home', path: '/' },
         { name: 'Deepest Lakes', path: '/deepest-lakes/' },
@@ -199,12 +201,73 @@ CORE_PAGES.forEach(page => {
         { name: 'Lake Comparisons', path: '/lake-comparisons/' },
       ],
     });
+  } else if (page.path === '/guides/') {
+    seo = generatePageSeo({
+      title: 'US Lake Water Level, Wind & Boating Guides | Lake Maps',
+      description: 'Guides to Lake Mead and Lake Powell water levels, Lake Lanier full pool, Lake Michigan and Lake Erie harbor wind forecasts, and ice safety.',
+      path: '/guides/',
+      h1: 'US Lake Water Level, Wind & Boating Guides',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Lake Guides', path: '/guides/' },
+      ],
+    });
+  } else if (page.path.startsWith('/guides/')) {
+    const guideSlug = page.path.replace(/^\/guides\//, '').replace(/\/$/, '');
+    const guide = GUIDES_BY_SLUG.get(guideSlug);
+    if (guide) {
+      seo = generateGuideSeo(guide, guide.faqs);
+    } else {
+      seo = generatePageSeo({
+        title: 'Lake Guide | Lake Maps',
+        description: 'Hydrographic and marine weather lake guide.',
+        path: page.path,
+        h1: 'Lake Guide',
+        breadcrumbs: [{ name: 'Home', path: '/' }],
+      });
+    }
+  } else if (page.path.startsWith('/compare/')) {
+    const pairSlug = page.path.replace(/^\/compare\//, '').replace(/\/$/, '');
+    const pair = COMPARISON_PAIRS.find(p => p.slug === pairSlug);
+    seo = generatePageSeo({
+      title: pair ? pair.title : 'Lake Comparison | Lake Maps',
+      description: pair ? pair.description : 'Side-by-side US lake elevation, depth, and wind comparison.',
+      path: page.path,
+      h1: pair ? pair.title : 'Lake Comparison',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Lake Comparisons', path: '/lake-comparisons/' },
+        { name: pair ? pair.title.split(' Water')[0] : 'Comparison', path: page.path },
+      ],
+    });
+  } else if (page.path === '/glossary/') {
+    seo = generatePageSeo({
+      title: 'Lake Hydrology & Marine Weather Glossary | Lake Maps',
+      description: 'Understand full pool vs. conservation pool, acre-feet, seiches, wind setup, knots vs. mph, Beaufort marine scale, and reading USGS stream gauges.',
+      path: '/glossary/',
+      h1: 'Lake Hydrology & Marine Weather Glossary',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Glossary', path: '/glossary/' },
+      ],
+    });
+  } else if (page.path === '/lake-conditions-widget/') {
+    seo = generatePageSeo({
+      title: 'Embed Lake Conditions Widget on Your Website | Lake Maps',
+      description: 'Generate a free, lightweight HTML iframe badge showing live water levels, wind gusts, and boating conditions for marinas, clubs, and outfitters.',
+      path: '/lake-conditions-widget/',
+      h1: 'Embed Live Lake Conditions on Your Website',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Conditions Widget', path: '/lake-conditions-widget/' },
+      ],
+    });
   } else if (page.path === '/about/') {
     seo = generatePageSeo({
-      title: 'About Lake Maps: Authoritative US Lake Database',
-      description: 'Learn about Lake Maps (lake-maps.us), our data verification standards with USGS, USACE, and our zero-fabrication hydrologic mission.',
+      title: 'About Lake Maps: US Hydrographic Directory',
+      description: 'Learn about Lake Maps (lake-maps.us), our USGS, USACE, and NOAA data sourcing standards, and our quality-gated lake index.',
       path: '/about/',
-      h1: 'About Lake Maps: Authoritative US Lake Database',
+      h1: 'About Lake Maps: US Hydrographic Directory',
       breadcrumbs: [
         { name: 'Home', path: '/' },
         { name: 'About', path: '/about/' },
@@ -212,10 +275,10 @@ CORE_PAGES.forEach(page => {
     });
   } else if (page.path === '/methodology/') {
     seo = generatePageSeo({
-      title: 'Lake Maps Hydrologic Data & Verification Methodology',
-      description: 'Authoritative data governance, zero-fabrication standard, and QA/QC verification pipelines across 30,000+ public U.S. water bodies.',
+      title: 'Lake Maps Hydrologic Data & Sourcing Methodology',
+      description: 'USGS, USACE, and NOAA GLERL gauge sourcing, gust-based small-craft safety thresholds, and indexation quality gates.',
       path: '/methodology/',
-      h1: 'Lake Maps Hydrologic Data & Verification Methodology',
+      h1: 'Lake Maps Hydrologic Data & Sourcing Methodology',
       breadcrumbs: [
         { name: 'Home', path: '/' },
         { name: 'Data Methodology', path: '/methodology/' },
@@ -257,7 +320,7 @@ CORE_PAGES.forEach(page => {
   } else {
     seo = generatePageSeo({
       title: 'Lake Maps – US Lake Database & Interactive Maps',
-      description: 'Authoritative US lake directory with interactive maps, depth, surface area, elevation, coordinates, fishing, and boating.',
+      description: 'US lake directory with interactive maps, depth, surface area, elevation, coordinates, fishing, and boating.',
       path: page.path,
       h1: 'Lake Maps',
       breadcrumbs: [{ name: 'Home', path: '/' }],
@@ -269,15 +332,28 @@ CORE_PAGES.forEach(page => {
 
 // 2. 50 US States
 US_STATES.forEach(state => {
-  const seo = generateStateSeo(state, 10);
+  const indexableCount = (LAKES_BY_STATE.get(state.name) || []).filter(l => l.indexable).length;
+  const seo = generateStateSeo(state, indexableCount);
   routesToRender.push({ path: `/lakes/${state.slug}/`, seo });
 });
 
-// 3. All Indexable Lakes
-const indexableLakes = LAKES_DATA.filter(l => l.indexable);
-indexableLakes.forEach(lake => {
+// 3. All Lakes (indexable lakes get index, follow + sitemap entry; thin lakes get noindex, follow HTML)
+LAKES_DATA.forEach(lake => {
   const seo = generateLakeSeo(lake);
   routesToRender.push({ path: `/lake/${lake.slug}/`, seo });
+  if (lake.indexable) {
+    routesToRender.push({
+      path: `/widget/${lake.slug}/`,
+      seo: generatePageSeo({
+        title: `${lake.name} Live Conditions Widget`,
+        description: `Embeddable water level and wind conditions badge for ${lake.name}, ${lake.stateCode}.`,
+        path: `/widget/${lake.slug}/`,
+        h1: `${lake.name} Conditions`,
+        breadcrumbs: [],
+        noindex: true,
+      }),
+    });
+  }
 });
 
 console.log(`Pre-rendering ${routesToRender.length} static HTML pages with full SSR markup...`);
@@ -346,6 +422,17 @@ function injectSeoIntoHtml(html: string, seo: SeoMetadata): string {
     /<meta\s+name="twitter:url"\s+content=".*?"\s*\/?>/i,
     `<meta name="twitter:url" content="${seo.canonicalUrl}" />`
   );
+
+  // Replace or inject robots meta directive
+  const robotsValue = seo.noindex ? 'noindex, follow' : 'index, follow';
+  if (/<meta\s+name="robots"\s+content=".*?"\s*\/?>/i.test(output)) {
+    output = output.replace(
+      /<meta\s+name="robots"\s+content=".*?"\s*\/?>/i,
+      `<meta name="robots" content="${robotsValue}" />`
+    );
+  } else {
+    output = output.replace('</head>', `<meta name="robots" content="${robotsValue}" />\n</head>`);
+  }
 
   // Inject Schema.org JSON-LD
   if (seo.schema) {

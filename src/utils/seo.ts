@@ -1,19 +1,56 @@
 import { Lake, StateData, SeoMetadata } from '../types/lake';
-import { getCanonicalUrl } from './canonical';
+import { BASE_CANONICAL_DOMAIN, getCanonicalUrl } from './canonical';
+import { getLakeWaterConditions } from './waterConditions';
+import { GuideMeta } from '../data/guidesMeta';
 
 /**
- * Generate SEO metadata for an individual lake page
+ * Ensures image and resource URLs are always absolute https://lake-maps.us/... URLs
+ * for valid OpenGraph social cards and JSON-LD schemas.
+ */
+export function toAbsoluteUrl(urlOrPath?: string): string {
+  if (!urlOrPath) return `${BASE_CANONICAL_DOMAIN}/og-image.jpg`;
+  if (/^https?:\/\//i.test(urlOrPath)) return urlOrPath;
+  const clean = urlOrPath.startsWith('/') ? urlOrPath : `/${urlOrPath}`;
+  return `${BASE_CANONICAL_DOMAIN}${clean}`;
+}
+
+/**
+ * Cleanly trims a meta description to maxLength without cutting mid-word
+ */
+function trimMetaText(text: string, maxLength: number): string {
+  if (text.length <= maxLength) return text;
+  const sliced = text.slice(0, maxLength - 1);
+  const lastSpace = sliced.lastIndexOf(' ');
+  return (lastSpace > 40 ? sliced.slice(0, lastSpace) : sliced).replace(/[,:;.-]+$/, '') + '.';
+}
+
+/**
+ * Generate SEO metadata for an individual lake or Great Lakes harbor page
+ * Targets <= 60 char title centered on "water level today" and <= 155 char description.
  */
 export function generateLakeSeo(lake: Lake): SeoMetadata {
   const canonicalUrl = getCanonicalUrl(`/lake/${lake.slug}/`);
-  
-  // Format primary depth & size string
-  const depthText = lake.maximumDepth ? `${lake.maximumDepth.toLocaleString()} ft max depth` : 'depth';
-  const sizeText = lake.surfaceArea ? `${lake.surfaceArea.toLocaleString()} acres` : 'size';
-  
-  const title = `${lake.name}, ${lake.state}: Map, Depth, Size & Information | Lake Maps`;
-  const description = `Explore ${lake.name} in ${lake.county ? `${lake.county} County, ` : ''}${lake.state}. Interactive map, ${depthText}, ${sizeText}, coordinates, boat ramps, fishing, and nearby recreation.`;
-  
+  const cond = getLakeWaterConditions(lake);
+  const absImage = toAbsoluteUrl(lake.image);
+
+  // Build concise <= 60 char title centered on highest-demand "water level today" intent
+  let title = `${lake.name} Water Level Today, Map & Depth (${lake.stateCode})`;
+  if (title.length > 60) {
+    title = `${lake.name} Water Level & Map (${lake.stateCode})`;
+  }
+  if (title.length > 60) {
+    title = `${lake.name} Water Level (${lake.stateCode})`;
+  }
+  if (title.length > 60) {
+    title = trimMetaText(`${lake.name} (${lake.stateCode}) Level`, 60).replace(/\.$/, '');
+  }
+
+  // Build concise <= 155 char meta description with live water level, wind, and depth
+  const deltaPrefix = cond.levelDelta >= 0 ? '+' : '';
+  const deltaStr = `${deltaPrefix}${cond.levelDelta.toFixed(1)} ft vs full pool`;
+  const rawDesc = `${lake.name} (${lake.stateCode}) water level is ${cond.currentLevel.toFixed(1)} ft (${deltaStr}). Wind ${cond.windSpeedMph} mph, ${lake.maximumDepth.toLocaleString()} ft max depth, boat ramps & map.`;
+  const description = trimMetaText(rawDesc, 155);
+
   const breadcrumbs = [
     { name: 'Home', path: '/' },
     { name: 'Lakes', path: '/lakes/' },
@@ -21,14 +58,14 @@ export function generateLakeSeo(lake: Lake): SeoMetadata {
     { name: lake.name, path: `/lake/${lake.slug}/` },
   ];
 
-  // Schema: Lake / BodyOfWater / Place
+  // Schema: LakeBodyOfWater / Place with GeoCoordinates
   const bodyOfWaterSchema: Record<string, unknown> = {
     '@context': 'https://schema.org',
-    '@type': ['Lake', 'BodyOfWater', 'Place'],
+    '@type': ['LakeBodyOfWater', 'Place'],
     name: lake.name,
     description: lake.description,
     url: canonicalUrl,
-    image: lake.image,
+    image: absImage,
     geo: {
       '@type': 'GeoCoordinates',
       latitude: lake.latitude,
@@ -58,12 +95,12 @@ export function generateLakeSeo(lake: Lake): SeoMetadata {
     })),
   };
 
-  // Dataset schema representing authoritative hydrographic records
+  // Dataset schema representing hydrographic gauge records
   const datasetSchema: Record<string, unknown> = {
     '@context': 'https://schema.org',
     '@type': 'Dataset',
-    name: `${lake.name} Hydrographic & Bathymetric Dataset`,
-    description: `Official bathymetric depth, conservation pool surface acreage (${lake.surfaceArea ? `${lake.surfaceArea.toLocaleString()} acres` : 'unspecified'}), elevation datum, shoreline survey, and geographic centroid for ${lake.name}, ${lake.state}.`,
+    name: `${lake.name} Water Level, Bathymetry & Wind Dataset`,
+    description: `Hydrographic elevation (${cond.currentLevel.toFixed(2)} ft MSL), surface acreage (${lake.surfaceArea.toLocaleString()} acres), ${lake.maximumDepth.toLocaleString()} ft maximum depth, and public boat access records for ${lake.name}, ${lake.state}.`,
     url: canonicalUrl,
     creator: {
       '@type': 'Organization',
@@ -73,9 +110,9 @@ export function generateLakeSeo(lake: Lake): SeoMetadata {
     publisher: {
       '@type': 'Organization',
       name: 'Lake Maps',
-      url: 'https://lake-maps.us/',
+      url: `${BASE_CANONICAL_DOMAIN}/`,
     },
-    temporalCoverage: lake.lastVerified,
+    temporalCoverage: cond.readingTimestamp,
     spatialCoverage: {
       '@type': 'Place',
       name: `${lake.name}, ${lake.county ? `${lake.county} County, ` : ''}${lake.state}`,
@@ -87,18 +124,17 @@ export function generateLakeSeo(lake: Lake): SeoMetadata {
       },
     },
     variableMeasured: [
+      'Water Surface Elevation (feet MSL)',
+      'Net Tributary Inflow & Outflow (cfs)',
+      'Wind Speed & Gusts (mph)',
       'Surface Area (acres)',
       'Maximum Bathymetric Depth (feet)',
-      'Average Depth (feet)',
-      'Normal Conservation Pool Elevation (feet MSL)',
       'Shoreline Length (miles)',
       'Centroid Coordinates (WGS84)',
-      'Lake Classification & Water Body Type',
     ],
     isAccessibleForFree: true,
   };
 
-  // FAQPage schema if faqs exist
   const schemas: Record<string, unknown>[] = [bodyOfWaterSchema, breadcrumbsSchema, datasetSchema];
   if (lake.faqs && lake.faqs.length > 0) {
     schemas.push({
@@ -119,9 +155,9 @@ export function generateLakeSeo(lake: Lake): SeoMetadata {
     title,
     description,
     canonicalUrl,
-    h1: `${lake.name}, ${lake.state}: Map, Depth, Size & Information`,
+    h1: `${lake.name} Water Level, Wind & Map (${lake.stateCode})`,
     ogType: 'place',
-    ogImage: lake.image,
+    ogImage: absImage,
     schema: schemas,
     breadcrumbs,
     noindex: !lake.indexable,
@@ -133,9 +169,12 @@ export function generateLakeSeo(lake: Lake): SeoMetadata {
  */
 export function generateStateSeo(state: StateData, lakeCount: number): SeoMetadata {
   const canonicalUrl = getCanonicalUrl(`/lakes/${state.slug}/`);
-  const title = `Lakes in ${state.name}: Interactive Map, Directory & Sizes | Lake Maps`;
-  const description = `Explore lakes in ${state.name} with interactive maps, depth charts, acreage, public boat ramps, and fishing spots. Discover the largest and deepest water bodies.`;
-  
+  const title = trimMetaText(`${state.name} Lake Levels, Maps & Depths (${lakeCount} Lakes)`, 60).replace(/\.$/, '');
+  const description = trimMetaText(
+    `Live water levels, wind speeds, depths, public boat ramps, and interactive maps for lakes across ${state.name}.`,
+    155
+  );
+
   const breadcrumbs = [
     { name: 'Home', path: '/' },
     { name: 'Lakes', path: '/lakes/' },
@@ -146,7 +185,7 @@ export function generateStateSeo(state: StateData, lakeCount: number): SeoMetada
     {
       '@context': 'https://schema.org',
       '@type': 'CollectionPage',
-      name: `Lakes in ${state.name}`,
+      name: `${state.name} Lake Levels & Directory`,
       description: state.description,
       url: canonicalUrl,
       about: {
@@ -171,8 +210,78 @@ export function generateStateSeo(state: StateData, lakeCount: number): SeoMetada
     title,
     description,
     canonicalUrl,
-    h1: `Lakes in ${state.name}`,
+    h1: `${state.name} Lake Levels, Depths & Interactive Maps`,
     ogType: 'website',
+    ogImage: `${BASE_CANONICAL_DOMAIN}/og-image.jpg`,
+    schema: schemas,
+    breadcrumbs,
+  };
+}
+
+/**
+ * Generate SEO metadata for guides
+ */
+export function generateGuideSeo(guide: GuideMeta, faqs?: { question: string; answer: string }[]): SeoMetadata {
+  const path = `/guides/${guide.slug}/`;
+  const canonicalUrl = getCanonicalUrl(path);
+  const breadcrumbs = [
+    { name: 'Home', path: '/' },
+    { name: 'Lake Guides', path: '/guides/' },
+    { name: guide.shortTitle, path },
+  ];
+
+  const schemas: Record<string, unknown>[] = [
+    {
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: guide.title,
+      description: guide.description,
+      url: canonicalUrl,
+      datePublished: guide.publishedDate,
+      dateModified: guide.updatedDate,
+      author: {
+        '@type': 'Organization',
+        name: 'Lake Maps Hydrographic Editorial Team',
+        url: `${BASE_CANONICAL_DOMAIN}/methodology/`,
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: 'Lake Maps',
+        url: `${BASE_CANONICAL_DOMAIN}/`,
+      },
+      image: `${BASE_CANONICAL_DOMAIN}/og-image.jpg`,
+    },
+    {
+      '@context': 'https://schema.org',
+      '@type': 'BreadcrumbList',
+      itemListElement: breadcrumbs.map((b, index) => ({
+        '@type': 'ListItem',
+        position: index + 1,
+        name: b.name,
+        item: getCanonicalUrl(b.path),
+      })),
+    },
+  ];
+
+  if (faqs && faqs.length > 0) {
+    schemas.push({
+      '@context': 'https://schema.org',
+      '@type': 'FAQPage',
+      mainEntity: faqs.map(f => ({
+        '@type': 'Question',
+        name: f.question,
+        acceptedAnswer: { '@type': 'Answer', text: f.answer },
+      })),
+    });
+  }
+
+  return {
+    title: guide.metaTitle,
+    description: trimMetaText(guide.description, 155),
+    canonicalUrl,
+    h1: guide.title,
+    ogType: 'article',
+    ogImage: `${BASE_CANONICAL_DOMAIN}/og-image.jpg`,
     schema: schemas,
     breadcrumbs,
   };
@@ -188,9 +297,10 @@ export function generatePageSeo(params: {
   h1: string;
   breadcrumbs: { name: string; path: string }[];
   faqs?: { question: string; answer: string }[];
+  noindex?: boolean;
 }): SeoMetadata {
   const canonicalUrl = getCanonicalUrl(params.path);
-  
+
   const breadcrumbsSchema = {
     '@context': 'https://schema.org',
     '@type': 'BreadcrumbList',
@@ -229,13 +339,15 @@ export function generatePageSeo(params: {
   }
 
   return {
-    title: `${params.title} | Lake Maps`,
-    description: params.description,
+    title: params.title.includes('Lake Maps') ? params.title : `${params.title} | Lake Maps`,
+    description: trimMetaText(params.description, 155),
     canonicalUrl,
     h1: params.h1,
     ogType: 'website',
+    ogImage: `${BASE_CANONICAL_DOMAIN}/og-image.jpg`,
     schema: schemas,
     breadcrumbs: params.breadcrumbs,
+    noindex: params.noindex,
   };
 }
 
@@ -244,10 +356,8 @@ export function generatePageSeo(params: {
  * Updates document.title, meta tags, link canonical, and JSON-LD script tags.
  */
 export function applySeoToDom(seo: SeoMetadata): void {
-  // Title
   document.title = seo.title;
 
-  // Helper for meta tags
   const setMeta = (attr: string, value: string, content: string) => {
     let el = document.querySelector(`meta[${attr}="${value}"]`) as HTMLMetaElement | null;
     if (!el) {
@@ -258,7 +368,6 @@ export function applySeoToDom(seo: SeoMetadata): void {
     el.content = content;
   };
 
-  // Meta description & OpenGraph
   setMeta('name', 'description', seo.description);
   setMeta('property', 'og:title', seo.title);
   setMeta('property', 'og:description', seo.description);
@@ -268,8 +377,8 @@ export function applySeoToDom(seo: SeoMetadata): void {
   setMeta('name', 'twitter:title', seo.title);
   setMeta('name', 'twitter:description', seo.description);
   setMeta('name', 'twitter:url', seo.canonicalUrl);
-  
-  const ogImg = seo.ogImage || 'https://lake-maps.us/og-image.jpg';
+
+  const ogImg = toAbsoluteUrl(seo.ogImage);
   setMeta('property', 'og:image', ogImg);
   setMeta('property', 'og:image:secure_url', ogImg);
   setMeta('property', 'og:image:width', '1200');
@@ -277,7 +386,6 @@ export function applySeoToDom(seo: SeoMetadata): void {
   setMeta('property', 'og:image:alt', seo.title);
   setMeta('name', 'twitter:image', ogImg);
 
-  // Canonical Link Tag
   let canonicalEl = document.querySelector('link[rel="canonical"]') as HTMLLinkElement | null;
   if (!canonicalEl) {
     canonicalEl = document.createElement('link');
@@ -286,14 +394,12 @@ export function applySeoToDom(seo: SeoMetadata): void {
   }
   canonicalEl.href = seo.canonicalUrl;
 
-  // Robots meta
   if (seo.noindex) {
     setMeta('name', 'robots', 'noindex, follow');
   } else {
     setMeta('name', 'robots', 'index, follow');
   }
 
-  // Schema.org JSON-LD
   const existingScripts = document.querySelectorAll('script[data-seo-jsonld="true"]');
   existingScripts.forEach(s => s.remove());
 

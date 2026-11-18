@@ -7,7 +7,9 @@ interface DeepestLakesProps {
 }
 
 export const DeepestLakes: React.FC<DeepestLakesProps> = ({ onNavigate }) => {
-  const sortedByDepth = [...LAKES_DATA].sort((a, b) => b.maximumDepth - a.maximumDepth);
+  const sortedByDepth = [...LAKES_DATA]
+    .filter(l => l.indexable && !l.isGreatLakesHarbor)
+    .sort((a, b) => b.maximumDepth - a.maximumDepth);
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 pb-20">

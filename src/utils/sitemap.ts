@@ -1,5 +1,6 @@
 import { LAKES_DATA } from '../data/lakes';
 import { US_STATES } from '../data/states';
+import { GUIDES_META, COMPARISON_PAIRS } from '../data/guidesMeta';
 import { BASE_CANONICAL_DOMAIN, getCanonicalUrl } from './canonical';
 
 export const CORE_PAGES = [
@@ -13,6 +14,19 @@ export const CORE_PAGES = [
   { path: '/lake-boating/', priority: '0.8', changefreq: 'weekly' },
   { path: '/lake-camping/', priority: '0.8', changefreq: 'weekly' },
   { path: '/lake-comparisons/', priority: '0.8', changefreq: 'weekly' },
+  { path: '/guides/', priority: '0.9', changefreq: 'weekly' },
+  ...GUIDES_META.map(g => ({
+    path: `/guides/${g.slug}/`,
+    priority: '0.85',
+    changefreq: 'weekly',
+  })),
+  ...COMPARISON_PAIRS.map(p => ({
+    path: `/compare/${p.slug}/`,
+    priority: '0.8',
+    changefreq: 'weekly',
+  })),
+  { path: '/glossary/', priority: '0.85', changefreq: 'monthly' },
+  { path: '/lake-conditions-widget/', priority: '0.8', changefreq: 'monthly' },
   { path: '/about/', priority: '0.5', changefreq: 'monthly' },
   { path: '/methodology/', priority: '0.8', changefreq: 'monthly' },
   { path: '/contact/', priority: '0.5', changefreq: 'monthly' },
@@ -20,33 +34,19 @@ export const CORE_PAGES = [
   { path: '/terms/', priority: '0.3', changefreq: 'yearly' },
 ];
 
-/**
- * Generate Unified XML Sitemap with ALL URLs listed in a single standard urlset
- * Matches the Google-supported sitemaps.org format:
- * <?xml version="1.0" encoding="UTF-8"?>
- * <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
- *   <url>
- *     <loc>https://lake-maps.us/...</loc>
- *     <lastmod>YYYY-MM-DD</lastmod>
- *   </url>
- * </urlset>
- */
 export function generateAllUrlsSitemapXml(): string {
   const currentDate = new Date().toISOString().split('T')[0];
 
-  // 1. Core pages
   const coreEntries = CORE_PAGES.map(p => `  <url>
     <loc>${getCanonicalUrl(p.path)}</loc>
     <lastmod>${currentDate}</lastmod>
   </url>`);
 
-  // 2. 50 US State directories
   const stateEntries = US_STATES.map(s => `  <url>
     <loc>${getCanonicalUrl(`/lakes/${s.slug}/`)}</loc>
     <lastmod>${currentDate}</lastmod>
   </url>`);
 
-  // 3. All indexable lake detail records
   const indexableLakes = LAKES_DATA.filter(l => l.indexable);
   const lakeEntries = indexableLakes.map(l => `  <url>
     <loc>${getCanonicalUrl(`/lake/${l.slug}/`)}</loc>
@@ -61,9 +61,6 @@ ${allEntries}
 </urlset>`;
 }
 
-/**
- * Generate XML string for core static and topic cluster pages
- */
 export function generatePagesSitemapXml(): string {
   const currentDate = new Date().toISOString().split('T')[0];
   const urlEntries = CORE_PAGES.map(p => `  <url>
@@ -79,9 +76,6 @@ ${urlEntries}
 </urlset>`;
 }
 
-/**
- * Generate XML string for all 50 US State lake pages
- */
 export function generateStatesSitemapXml(): string {
   const currentDate = new Date().toISOString().split('T')[0];
   const urlEntries = US_STATES.map(s => `  <url>
@@ -97,16 +91,12 @@ ${urlEntries}
 </urlset>`;
 }
 
-/**
- * Generate XML string for all indexable individual Lake pages
- * Strictly excludes any noindex/draft lake records
- */
 export function generateLakesSitemapXml(): string {
   const indexableLakes = LAKES_DATA.filter(l => l.indexable);
   const urlEntries = indexableLakes.map(l => `  <url>
     <loc>${getCanonicalUrl(`/lake/${l.slug}/`)}</loc>
     <lastmod>${l.lastVerified}</lastmod>
-    <changefreq>monthly</changefreq>
+    <changefreq>weekly</changefreq>
     <priority>${l.featured ? '0.9' : '0.8'}</priority>
   </url>`).join('\n');
 
@@ -116,9 +106,6 @@ ${urlEntries}
 </urlset>`;
 }
 
-/**
- * Generate XML Sitemap Index pointing to segmented sub-sitemaps
- */
 export function generateSitemapIndexXml(): string {
   const currentDate = new Date().toISOString().split('T')[0];
   return `<?xml version="1.0" encoding="UTF-8"?>
@@ -138,9 +125,6 @@ export function generateSitemapIndexXml(): string {
 </sitemapindex>`;
 }
 
-/**
- * Generate robots.txt
- */
 export function generateRobotsTxt(): string {
   return `# robots.txt for lake-maps.us
 User-agent: *
@@ -148,6 +132,10 @@ Allow: /
 Allow: /water-level-calculator/
 Allow: /lake/
 Allow: /lakes/
+Allow: /guides/
+Allow: /glossary/
+Allow: /compare/
+Allow: /lake-conditions-widget/
 Allow: /largest-lakes/
 Allow: /deepest-lakes/
 Allow: /lake-maps/
@@ -156,8 +144,9 @@ Allow: /lake-boating/
 Allow: /lake-camping/
 Allow: /lake-comparisons/
 
-# Block crawl parameters and internal search queries to preserve crawl budget
+# Block crawl parameters, widget embeds, and internal search queries
 Disallow: /*?*
+Disallow: /widget/
 Disallow: /api/
 Disallow: /_dev/
 

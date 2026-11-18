@@ -13,7 +13,9 @@ export const LargestLakes: React.FC<LargestLakesProps> = ({ onNavigate }) => {
     setExpandedNotes(prev => ({ ...prev, [slug]: !prev[slug] }));
   };
 
-  const sortedByArea = [...LAKES_DATA].sort((a, b) => b.surfaceArea - a.surfaceArea);
+  const sortedByArea = [...LAKES_DATA]
+    .filter(l => l.indexable && !l.isGreatLakesHarbor)
+    .sort((a, b) => b.surfaceArea - a.surfaceArea);
 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 pb-20">

@@ -1,33 +1,32 @@
 import React from 'react';
 
-// Maps base slugs or full URLs to local responsive WebP assets
+// Maps legacy Unsplash photo IDs (if encountered) to clean biome WebP sets
 const IMAGE_MAP: Record<string, string> = {
-  'photo-1507525428034-b723cf961d3e': 'lake-shore',
-  'photo-1544644181-1484b3fdfc62': 'lake-superior',
-  'photo-1506744038136-46273834b3fb': 'lake-alpine',
-  'photo-1476514525535-07fb3b4ae5f1': 'lake-mead',
-  'photo-1469854523086-cc02fe5d8800': 'lake-mountain',
-  'photo-1501785888041-af3ef285b470': 'lake-sunset',
-  'photo-1494526585095-c41746248156': 'lake-forest',
+  'photo-1507525428034-b723cf961d3e': 'open-water',
+  'photo-1544644181-1484b3fdfc62': 'mountain-fjord',
+  'photo-1506744038136-46273834b3fb': 'alpine-basin',
+  'photo-1476514525535-07fb3b4ae5f1': 'canyon-reservoir',
+  'photo-1469854523086-cc02fe5d8800': 'canyon-mesa',
+  'photo-1501785888041-af3ef285b470': 'cypress-basin',
+  'photo-1494526585095-c41746248156': 'wooded-reservoir',
 };
 
 export function getLocalLakeImageBase(src: string): string {
-  if (!src) return 'lake-alpine';
-  
-  // If already a local image path like /images/lakes/lake-alpine-800w.webp
-  const localMatch = src.match(/lake-([a-z]+)/i);
-  if (localMatch && src.includes('/images/lakes/')) {
-    return `lake-${localMatch[1]}`;
+  if (!src) return 'alpine-basin';
+
+  // Extract full base slug cleanly from /images/lakes/<base>-(400w|800w|1200w).webp
+  const localMatch = src.match(/\/images\/lakes\/([a-z0-9-]+?)(?:-(?:400w|800w|1200w))?\.webp/i);
+  if (localMatch && localMatch[1]) {
+    return localMatch[1].toLowerCase();
   }
 
-  // If unsplash URL
   for (const [id, base] of Object.entries(IMAGE_MAP)) {
     if (src.includes(id)) {
       return base;
     }
   }
 
-  return 'lake-alpine';
+  return 'alpine-basin';
 }
 
 export function getLakeImageSources(src: string) {
@@ -66,6 +65,7 @@ export const LakeImage: React.FC<LakeImageProps> = ({
       alt={alt}
       loading={priority ? 'eager' : 'lazy'}
       decoding="async"
+      referrerPolicy="no-referrer"
       className={className}
       {...rest}
     />

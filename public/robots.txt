@@ -11,9 +11,14 @@ Allow: /lake-fishing/
 Allow: /lake-boating/
 Allow: /lake-camping/
 Allow: /lake-comparisons/
+Allow: /guides/
+Allow: /glossary/
+Allow: /compare/
+Allow: /lake-conditions-widget/
 
-# Block internal search query parameters to protect crawl budget
+# Block internal search query parameters and embed iframe endpoints to protect crawl budget
 Disallow: /*?*
+Disallow: /widget/
 Disallow: /api/
 Disallow: /_dev/
 

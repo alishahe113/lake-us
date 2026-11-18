@@ -36,13 +36,13 @@ export const Footer: React.FC<FooterProps> = ({
               </span>
             </div>
             <p className="text-xs text-slate-400 leading-relaxed">
-              Authoritative, verified US lake database and interactive mapping engine. Providing accurate hydrography, depths, surface areas, coordinates, and recreational facility directories across all 50 states.
+              United States hydrographic lake directory and interactive mapping engine. Publishing documented water levels, wind gust advisories, bathymetric depths, and boat ramp directories across all 50 states.
             </p>
             <div className="flex items-center gap-3 pt-2 text-xs text-slate-400">
               <span className="inline-flex items-center gap-1 text-emerald-400">
-                <CheckCircle2 className="w-3.5 h-3.5" /> USGS & USACE Grounded
+                <CheckCircle2 className="w-3.5 h-3.5" /> USGS, USACE &amp; NOAA Data
               </span>
-              <span>•</span>
+              <span>·</span>
               <span>Updated 2026</span>
             </div>
 
@@ -89,22 +89,28 @@ export const Footer: React.FC<FooterProps> = ({
           {/* Core Lake Clusters */}
           <div>
             <h4 className="text-xs font-bold uppercase tracking-wider text-slate-200 mb-4">
-              Lake Research & Clusters
+              Lake Explorer &amp; Rankings
             </h4>
             <ul className="space-y-2.5 text-xs">
               <li>
                 <a
                   href="/lake-maps/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('/lake-maps/'); }}
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lake-maps/');
+                  }}
                   className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
-                  US Interactive Map Explorer
+                  Lake Levels &amp; Near Me Explorer
                 </a>
               </li>
               <li>
                 <a
                   href="/largest-lakes/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('/largest-lakes/'); }}
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/largest-lakes/');
+                  }}
                   className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
                   Largest US Lakes by Surface Area
@@ -113,34 +119,58 @@ export const Footer: React.FC<FooterProps> = ({
               <li>
                 <a
                   href="/deepest-lakes/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('/deepest-lakes/'); }}
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/deepest-lakes/');
+                  }}
                   className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
-                  Deepest US Lakes & Cryptodepressions
+                  Deepest US Lakes Bathymetry
                 </a>
               </li>
               <li>
                 <a
-                  href="/lake-comparisons/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('/lake-comparisons/'); }}
+                  href="/compare/lake-lanier-vs-lake-hartwell/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/compare/lake-lanier-vs-lake-hartwell/');
+                  }}
                   className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
-                  Side-by-Side Lake Comparison Tool
+                  Lake Lanier vs Lake Hartwell
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/compare/lake-mead-vs-lake-powell/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/compare/lake-mead-vs-lake-powell/');
+                  }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
+                >
+                  Lake Mead vs Lake Powell
                 </a>
               </li>
               <li>
                 <a
                   href="/water-level-calculator/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('/water-level-calculator/'); }}
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/water-level-calculator/');
+                  }}
                   className="hover:text-cyan-400 transition-colors cursor-pointer text-cyan-300 block"
                 >
-                  Lake Water Level & Storage Calculator
+                  Water Level &amp; Storage Calculator
                 </a>
               </li>
               <li>
                 <a
                   href="/lakes/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('/lakes/'); }}
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lakes/');
+                  }}
                   className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
                   Directory of All 50 States
@@ -149,55 +179,94 @@ export const Footer: React.FC<FooterProps> = ({
             </ul>
           </div>
 
-          {/* Recreation Guides */}
+          {/* Guides & Recreation */}
           <div>
             <h4 className="text-xs font-bold uppercase tracking-wider text-slate-200 mb-4">
-              Water Recreation
+              Guides &amp; Recreation
             </h4>
             <ul className="space-y-2.5 text-xs">
               <li>
                 <a
-                  href="/lake-fishing/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('/lake-fishing/'); }}
+                  href="/guides/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/guides/');
+                  }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer text-cyan-300 block"
+                >
+                  Water Level &amp; Wind Guides (10)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/glossary/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/glossary/');
+                  }}
                   className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
-                  Freshwater Fishing & Game Species
+                  Lake Hydrology &amp; Marine Glossary
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/lake-conditions-widget/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lake-conditions-widget/');
+                  }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
+                >
+                  Embed Lake Conditions Widget
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/lake-fishing/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lake-fishing/');
+                  }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
+                >
+                  Freshwater Fishing &amp; Game Species
                 </a>
               </li>
               <li>
                 <a
                   href="/lake-boating/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('/lake-boating/'); }}
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lake-boating/');
+                  }}
                   className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
-                  Boating, Public Ramps & Marinas
+                  Boating, Public Ramps &amp; Marinas
                 </a>
               </li>
               <li>
                 <a
                   href="/lake-camping/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('/lake-camping/'); }}
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lake-camping/');
+                  }}
                   className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
-                  Lakeside Camping & State Parks
+                  Lakeside Camping &amp; State Parks
                 </a>
               </li>
               <li>
                 <a
                   href="/about/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('/about/'); }}
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/about/');
+                  }}
                   className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
-                  About the Lake Maps Database
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/contact/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('/contact/'); }}
-                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
-                >
-                  Submit Lake Verification Data
+                  About Lake Maps
                 </a>
               </li>
             </ul>
@@ -206,17 +275,32 @@ export const Footer: React.FC<FooterProps> = ({
           {/* Data Governance & Verification */}
           <div>
             <h4 className="text-xs font-bold uppercase tracking-wider text-slate-200 mb-4">
-              Data Governance & Sources
+              Data Sources &amp; Methodology
             </h4>
             <ul className="space-y-2.5 text-xs">
               <li>
                 <a
                   href="/methodology/"
-                  onClick={(e) => { e.preventDefault(); onNavigate('/methodology/'); }}
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/methodology/');
+                  }}
                   className="flex items-center gap-1.5 text-emerald-400 hover:text-emerald-300 transition-colors cursor-pointer"
                 >
                   <ShieldCheck className="w-3.5 h-3.5" />
                   <span>Data Verification Methodology</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/contact/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/contact/');
+                  }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
+                >
+                  Submit Lake or Gauge Corrections
                 </a>
               </li>
               <li>

@@ -69,11 +69,11 @@ export const AboutPage: React.FC<PageProps> = ({ onNavigate }) => {
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white">
-            About Lake Maps: Authoritative US Lake Database
+            About Lake Maps: US Lake Database &amp; Mapping Platform
           </h1>
 
           <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
-            Lake Maps (lake-maps.us) is an independent, non-governmental hydrologic discovery platform and interactive mapping engine built for boaters, anglers, campers, researchers, and outdoor travelers throughout the United States.
+            Lake Maps (lake-maps.us) is an independent hydrologic reference platform and interactive mapping engine built for boaters, anglers, campers, researchers, and outdoor travelers throughout the United States.
           </p>
         </div>
       </section>
@@ -82,14 +82,14 @@ export const AboutPage: React.FC<PageProps> = ({ onNavigate }) => {
         <section className="space-y-3">
           <h2 className="text-xl font-bold text-white">Our Data Verification Standards</h2>
           <p>
-            Unlike automated thin scraper sites that mass-produce low-quality generic text, every lake record on Lake Maps is strictly cross-referenced against official scientific repositories before receiving indexable status.
+            Unlike automated thin scraper sites that mass-produce generic copy across unverified water bodies, Lake Maps focuses indexation on lakes, reservoirs, and harbor sectors with verifiable federal or state agency gauges, bathymetric surveys, or documented public boat ramps.
           </p>
-          <p>Our primary authoritative data partners and references include:</p>
+          <p>Primary government data repositories and agency custodians include:</p>
           <ul className="list-disc pl-5 space-y-1.5 text-slate-300">
-            <li><strong>U.S. Geological Survey (USGS):</strong> National Hydrography Dataset (NHD) and Water Information System station gauges.</li>
+            <li><strong>U.S. Geological Survey (USGS):</strong> National Hydrography Dataset (NHD) and NWIS stream/stage gauges.</li>
             <li><strong>U.S. Army Corps of Engineers (USACE):</strong> Civil Works reservoir elevations, full-pool acreages, dam operational records, and public boat ramp catalogs.</li>
-            <li><strong>National Park Service (NPS) & U.S. Forest Service (USFS):</strong> Public park boundaries, boat inspection protocols, wilderness camping facilities, and scenic lake preserves.</li>
-            <li><strong>State Departments of Natural Resources & Wildlife:</strong> Game fish species listings, stocking reports, and local boating ordinances.</li>
+            <li><strong>National Park Service (NPS) &amp; U.S. Forest Service (USFS):</strong> Public park boundaries, aquatic invasive species (AIS) inspection gates, camping facilities, and scenic lake preserves.</li>
+            <li><strong>State Departments of Natural Resources &amp; Wildlife:</strong> Game fish species listings, stocking reports, and local boating ordinances.</li>
           </ul>
         </section>
 

@@ -1,0 +1,163 @@
+export interface GuideMeta {
+  slug: string;
+  title: string;
+  shortTitle: string;
+  metaTitle: string;
+  description: string;
+  keywordTarget: string;
+  category: 'Water Levels' | 'Wind & Sailing' | 'Safety & Ice' | 'Rankings & Regional';
+  publishedDate: string;
+  updatedDate: string;
+  readTime: string;
+  relatedLakeSlugs: string[];
+}
+
+export const GUIDES_META: GuideMeta[] = [
+  {
+    slug: 'lake-mead-water-level-today',
+    title: 'Lake Mead Water Level Today: Elevation Chart, History & What It Means',
+    shortTitle: 'Lake Mead Water Level Today',
+    metaTitle: 'Lake Mead Water Level Today: Chart, History & Ramps',
+    description: 'Check Lake Mead water level today vs. 1,221.4 ft full pool and 895 ft dead pool, plus ramp status at Hemenway and Callville Bay.',
+    keywordTarget: 'Lake Mead water level today',
+    category: 'Water Levels',
+    publishedDate: '2026-03-01',
+    updatedDate: '2026-03-20',
+    readTime: '6 min read',
+    relatedLakeSlugs: ['lake-mead-nv', 'lake-powell-ut', 'lake-havasu-az'],
+  },
+  {
+    slug: 'lake-powell-water-level-today',
+    title: 'Lake Powell Water Level Today & Public Boat Ramp Status',
+    shortTitle: 'Lake Powell Water Level & Ramps',
+    metaTitle: 'Lake Powell Water Level Today & Boat Ramp Status',
+    description: 'Lake Powell water level today at Glen Canyon Dam vs. 3,700 ft full pool, active Stateline & Bullfrog boat ramp elevation thresholds.',
+    keywordTarget: 'Lake Powell water level today',
+    category: 'Water Levels',
+    publishedDate: '2026-03-02',
+    updatedDate: '2026-03-20',
+    readTime: '6 min read',
+    relatedLakeSlugs: ['lake-powell-ut', 'lake-mead-nv', 'great-salt-lake-ut'],
+  },
+  {
+    slug: 'lake-lanier-full-pool-explained',
+    title: 'Lake Lanier Full Pool Explained (1,071 ft) & Current Water Level',
+    shortTitle: 'Lake Lanier Full Pool (1,071 ft)',
+    metaTitle: 'Lake Lanier Full Pool Explained (1,071 ft) & Level',
+    description: 'Understand Lake Lanier 1,071 ft summer full pool, winter drawdown rules, USGS 02334430 Buford Dam releases, and dock clearance.',
+    keywordTarget: 'Lake Lanier full pool level',
+    category: 'Water Levels',
+    publishedDate: '2026-03-04',
+    updatedDate: '2026-03-20',
+    readTime: '5 min read',
+    relatedLakeSlugs: ['lake-lanier-ga', 'lake-hartwell-sc', 'lake-norman-nc'],
+  },
+  {
+    slug: 'texas-lake-levels',
+    title: 'Texas Lake Levels: Major Reservoirs, Conservation Pool & % Full',
+    shortTitle: 'Texas Lake Levels & % Full',
+    metaTitle: 'Texas Lake Levels: Reservoirs, % Full & Ramp Status',
+    description: 'Track Texas reservoir levels, % conservation capacity, full pool datums, and wind conditions for Lake Travis, Lake Texoma & Toledo Bend.',
+    keywordTarget: 'Texas lake levels',
+    category: 'Water Levels',
+    publishedDate: '2026-03-05',
+    updatedDate: '2026-03-20',
+    readTime: '5 min read',
+    relatedLakeSlugs: ['lake-travis-tx', 'lake-texoma-tx', 'toledo-bend-reservoir-la'],
+  },
+  {
+    slug: 'best-sailing-lakes-us',
+    title: 'Best Sailing Lakes in the US (By Wind Consistency & Fetch)',
+    shortTitle: 'Best Sailing Lakes in the US',
+    metaTitle: 'Best Sailing Lakes in the US by Wind & Big Water',
+    description: 'Compare top US sailing lakes by steady wind, unobstructed fetch, and yacht harbor access including Champlain, Pontchartrain, Tahoe & Carlyle.',
+    keywordTarget: 'best sailing lakes in the US',
+    category: 'Wind & Sailing',
+    publishedDate: '2026-03-06',
+    updatedDate: '2026-03-20',
+    readTime: '7 min read',
+    relatedLakeSlugs: ['lake-champlain-vt', 'lake-pontchartrain-la', 'carlyle-lake-il', 'candlewood-lake-ct'],
+  },
+  {
+    slug: 'safe-wind-speeds-boating',
+    title: 'Safe Wind Speeds for Kayaks, Pontoons & Small Sailboats',
+    shortTitle: 'Safe Wind Speeds for Small Craft',
+    metaTitle: 'Safe Wind Speeds for Kayaks, Pontoons & Sailboats',
+    description: 'Practical wind and gust thresholds by vessel class: when kayaks, paddleboards, pontoons, and daysailers face whitecaps or advisories.',
+    keywordTarget: 'safe wind speeds for boating',
+    category: 'Safety & Ice',
+    publishedDate: '2026-03-08',
+    updatedDate: '2026-03-20',
+    readTime: '5 min read',
+    relatedLakeSlugs: ['lake-lanier-ga', 'lake-travis-tx', 'lake-erie-put-in-bay-oh'],
+  },
+  {
+    slug: 'lake-michigan-wind-forecast-by-city',
+    title: 'Lake Michigan Wind Forecast by City: Chicago, Milwaukee, Traverse City & Michigan City',
+    shortTitle: 'Lake Michigan Wind by City',
+    metaTitle: 'Lake Michigan Wind Forecast: Chicago, Milwaukee & More',
+    description: 'Harbor-by-harbor Lake Michigan wind, fetch exposure, and marine guidance for Chicago, Milwaukee, Door County, Traverse City & Michigan City.',
+    keywordTarget: 'Lake Michigan wind forecast by city',
+    category: 'Wind & Sailing',
+    publishedDate: '2026-03-10',
+    updatedDate: '2026-03-20',
+    readTime: '7 min read',
+    relatedLakeSlugs: ['lake-michigan-chicago-il', 'lake-michigan-milwaukee-wi', 'lake-michigan-traverse-city-mi', 'lake-michigan-michigan-city-in'],
+  },
+  {
+    slug: 'lake-erie-boating-conditions',
+    title: 'Lake Erie Boating Conditions: Cleveland, Put-in-Bay, Sandusky & Toledo',
+    shortTitle: 'Lake Erie Boating by Harbor',
+    metaTitle: 'Lake Erie Boating: Cleveland, Put-in-Bay & Sandusky',
+    description: 'Navigate Lake Erie shallow-basin wave chop and seiche surge across Cleveland, Put-in-Bay, Sandusky Bay, and Toledo Maumee Bay harbors.',
+    keywordTarget: 'Lake Erie boating conditions',
+    category: 'Wind & Sailing',
+    publishedDate: '2026-03-12',
+    updatedDate: '2026-03-20',
+    readTime: '6 min read',
+    relatedLakeSlugs: ['lake-erie-cleveland-oh', 'lake-erie-put-in-bay-oh', 'lake-erie-sandusky-bay-oh', 'lake-erie-toledo-oh'],
+  },
+  {
+    slug: 'ice-thickness-safety-chart',
+    title: 'Ice Thickness Safety Chart for Ice Fishing (By State & Load Type)',
+    shortTitle: 'Ice Thickness Safety Chart',
+    metaTitle: 'Ice Thickness Safety Chart for Ice Fishing (By State)',
+    description: 'Check minimum clear-ice inches for walking, snowmobiles, ATVs, and pickup trucks across northern ice-fishing states like MN, WI, MI & ND.',
+    keywordTarget: 'ice thickness safety chart',
+    category: 'Safety & Ice',
+    publishedDate: '2026-03-14',
+    updatedDate: '2026-03-20',
+    readTime: '5 min read',
+    relatedLakeSlugs: ['lake-mille-lacs-mn', 'lake-of-the-woods-mn', 'lake-winnebago-wi', 'lake-sakakawea-nd'],
+  },
+  {
+    slug: 'deepest-lakes-in-each-state',
+    title: 'Deepest Lakes in Each State: Bathymetric Reference Guide',
+    shortTitle: 'Deepest Lakes by US State',
+    metaTitle: 'Deepest Lakes in Each US State (Depth Chart)',
+    description: 'Browse the deepest documented lakes across the United States, from Crater Lake (1,949 ft) and Lake Tahoe (1,645 ft) to state reservoirs.',
+    keywordTarget: 'deepest lakes in each state',
+    category: 'Rankings & Regional',
+    publishedDate: '2026-03-16',
+    updatedDate: '2026-03-20',
+    readTime: '6 min read',
+    relatedLakeSlugs: ['crater-lake-or', 'lake-tahoe-ca', 'lake-chelan-wa', 'lake-superior-mi'],
+  },
+];
+
+export const COMPARISON_PAIRS = [
+  {
+    slug: 'lake-lanier-vs-lake-hartwell',
+    lake1Slug: 'lake-lanier-ga',
+    lake2Slug: 'lake-hartwell-sc',
+    title: 'Lake Lanier vs Lake Hartwell Water Level, Depth & Size',
+    description: 'Side-by-side comparison of Lake Lanier (GA) and Lake Hartwell (SC/GA): full pool elevation, acreage, depth, fishing & USACE gauges.',
+  },
+  {
+    slug: 'lake-mead-vs-lake-powell',
+    lake1Slug: 'lake-mead-nv',
+    lake2Slug: 'lake-powell-ut',
+    title: 'Lake Mead vs Lake Powell Water Level, Capacity & Ramps',
+    description: 'Compare Colorado River reservoirs Lake Mead (NV/AZ) and Lake Powell (UT/AZ): current water level, capacity %, shoreline & ramp status.',
+  },
+];

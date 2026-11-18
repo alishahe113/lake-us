@@ -1,5 +1,6 @@
 import { Lake } from '../types/lake';
 import { ADDITIONAL_LAKES } from './additionalLakes';
+import { HARBORS_AND_BIG_WATER } from './harborsAndBigWater';
 import { enrichLake } from './enrichLake';
 
 const INITIAL_LAKES: Lake[] = [
@@ -29,17 +30,67 @@ const INITIAL_LAKES: Lake[] = [
       { name: 'Cumming', distanceMiles: 8 },
       { name: 'Atlanta', distanceMiles: 42 },
     ],
-    nearbyLakes: ['lake-hartwell-sc', 'lake-seminole-ga'],
+    nearbyLakes: ['lake-hartwell-sc', 'lake-norman-nc'],
     marinas: ['Port Royale Marina', 'Holiday Marina', 'Aqualand Marina', 'Habersham Marina', 'Bald Ridge Marina'],
     boatRamps: ['Buford Dam Park Launch', 'Balus Creek Boat Ramp', 'Little Hall Park Ramp', 'Duckett Mill Launch', 'Vann\'s Tavern Ramp'],
     parks: ['Lake Lanier Islands', 'Don Carter State Park', 'Buford Dam Park', 'Mary Alice Beach Park', 'Sawnee Campground'],
+    facilityDetails: [
+      {
+        name: 'Port Royale Marina',
+        type: 'marina',
+        location: '8800 Port Royale Dr, Gainesville, GA 30506',
+        agency: 'Private Commercial Marina (USACE Lease)',
+        hours: 'Daily 8:00 AM – 6:00 PM (seasonal extended summer hours)',
+        fees: 'Fuel dock, wet slips, dry stack & public restaurant dockage',
+        status: 'Open',
+      },
+      {
+        name: 'Aqualand Marina',
+        type: 'marina',
+        location: '6800 Lights Ferry Rd, Flowery Branch, GA 30542',
+        agency: 'Safe Harbor Marinas',
+        hours: 'Daily 8:00 AM – 5:00 PM',
+        fees: 'Transient slip fees & pump-out available',
+        status: 'Open',
+      },
+      {
+        name: 'Buford Dam Park Launch',
+        type: 'ramp',
+        location: '1075 Buford Dam Rd, Buford, GA 30518',
+        agency: 'U.S. Army Corps of Engineers (Mobile District)',
+        hours: 'Dawn to 10:00 PM daily',
+        fees: '$5 USACE daily launch/day-use pass ($40 annual pass)',
+        status: 'Open',
+      },
+      {
+        name: 'Little Hall Park Ramp',
+        type: 'ramp',
+        location: '3551 Dawsonville Hwy, Gainesville, GA 30506',
+        agency: 'U.S. Army Corps of Engineers',
+        hours: 'Dawn to dusk daily',
+        fees: '$5 USACE day-use vehicle/trailer fee',
+        status: 'Open',
+      },
+      {
+        name: 'Don Carter State Park',
+        type: 'park',
+        location: '5000 N Browning Bridge Rd, Gainesville, GA 30506',
+        agency: 'Georgia State Parks & Historic Sites',
+        hours: '7:00 AM – 10:00 PM daily',
+        fees: '$5 Georgia State Park parking pass',
+        status: 'Open',
+      },
+    ],
     officialSource: 'U.S. Army Corps of Engineers (Mobile District) & USGS Water Data',
     dataSourceUrl: 'https://waterdata.usgs.gov/monitoring-location/02334430/',
+    gaugeId: 'USGS 02334430',
+    gaugeName: 'Lake Sidney Lanier near Buford, GA',
     lastVerified: '2026-03-15',
-    image: '/images/lakes/lake-shore-800w.webp',
+    image: '/images/lakes/lake-lanier-ga-800w.webp',
     imageAlt: 'Scenic blue waters and lush pine shoreline of Lake Lanier Georgia',
     indexable: true,
     featured: true,
+    isBigWater: true,
     faqs: [
       {
         question: 'How deep is Lake Lanier in Georgia?',
@@ -92,11 +143,43 @@ const INITIAL_LAKES: Lake[] = [
     parks: ['Emerald Bay State Park', 'D.L. Bliss State Park', 'Ed Z\'berg Sugar Pine Point State Park', 'Sand Harbor State Park'],
     officialSource: 'USGS National Water Information System & Tahoe Regional Planning Agency (TRPA)',
     dataSourceUrl: 'https://waterdata.usgs.gov/monitoring-location/10337000/',
+    gaugeId: 'USGS 10337000',
+    gaugeName: 'Lake Tahoe at Tahoe City, CA',
     lastVerified: '2026-03-10',
-    image: '/images/lakes/lake-superior-800w.webp',
+    image: '/images/lakes/lake-tahoe-ca-800w.webp',
     imageAlt: 'Emerald Bay and sapphire blue waters of Lake Tahoe in the Sierra Nevada mountains',
     indexable: true,
     featured: true,
+    isBigWater: true,
+    facilityDetails: [
+      {
+        name: 'Tahoe City Marina',
+        type: 'marina',
+        location: '700 N Lake Blvd, Tahoe City, CA 96145',
+        agency: 'Tahoe City Public Marina (TRPA Certified)',
+        hours: 'Daily 8:00 AM – 5:00 PM',
+        fees: 'AIS boat inspection required prior to launch; slip & fuel rates apply',
+        status: 'Open',
+      },
+      {
+        name: 'Sand Harbor Boat Launch',
+        type: 'ramp',
+        location: '2005 Hwy 28, Incline Village, NV 89451',
+        agency: 'Nevada State Parks',
+        hours: '7:00 AM – 1 hour after sunset (fills early in summer)',
+        fees: '$10–$15 day use + mandatory Tahoe AIS inspection seal',
+        status: 'Open',
+      },
+      {
+        name: 'Emerald Bay State Park',
+        type: 'park',
+        location: '138 Emerald Bay Rd, South Lake Tahoe, CA 96150',
+        agency: 'California State Parks',
+        hours: 'Sunrise to sunset',
+        fees: '$10 day-use parking fee',
+        status: 'Open',
+      },
+    ],
     faqs: [
       {
         question: 'Why is Lake Tahoe so clear and blue?',
@@ -144,7 +227,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'National Park Service & U.S. Geological Survey (USGS)',
     dataSourceUrl: 'https://www.nps.gov/crla/planyourvisit/lake-facts.htm',
     lastVerified: '2026-02-28',
-    image: '/images/lakes/lake-alpine-800w.webp',
+    image: '/images/lakes/crater-lake-or-800w.webp',
     imageAlt: 'Sapphire caldera waters of Crater Lake Oregon with Wizard Island',
     indexable: true,
     featured: true,
@@ -194,19 +277,42 @@ const INITIAL_LAKES: Lake[] = [
     parks: ['Lake Mead National Recreation Area', 'Valley of Fire State Park', 'Spring Mountain Ranch State Park'],
     officialSource: 'U.S. Bureau of Reclamation & National Park Service',
     dataSourceUrl: 'https://www.usbr.gov/lc/region/g4000/hourly/lake-elevation-mead.html',
+    gaugeId: 'USBR 09421000',
+    gaugeName: 'Lake Mead at Hoover Dam',
     lastVerified: '2026-03-20',
-    image: '/images/lakes/lake-mead-800w.webp',
+    image: '/images/lakes/lake-mead-nv-800w.webp',
     imageAlt: 'Panoramic blue waters and dramatic canyon shoreline of Lake Mead Nevada',
     indexable: true,
     featured: true,
+    isBigWater: true,
+    facilityDetails: [
+      {
+        name: 'Hemenway Harbor Launch Ramp',
+        type: 'ramp',
+        location: 'Hemenway Harbor Rd, Boulder City, NV 89005',
+        agency: 'National Park Service (Lake Mead NRA)',
+        hours: 'Open 24 hours (concrete extension plates active for low water)',
+        fees: '$25/vehicle 7-day NRA entry pass',
+        status: 'Low-Water Advisory',
+      },
+      {
+        name: 'Callville Bay Resort & Marina',
+        type: 'marina',
+        location: 'Callville Bay Access Rd, Las Vegas, NV 89124',
+        agency: 'NPS Concessionaire',
+        hours: 'Daily 8:00 AM – 5:00 PM',
+        fees: 'Transient slip, fuel & ramp access fees apply',
+        status: 'Low-Water Advisory',
+      },
+    ],
     faqs: [
       {
         question: 'What is the full pool capacity of Lake Mead?',
-        answer: 'At full pool elevation of 1,221.4 feet, Lake Mead holds approximately 26.13 million acre-feet of water and covers roughly 158,000 surface acres.'
+        answer: 'At full pool elevation of 1,221.4 feet, Lake Mead holds approximately 26.13 million acre-feet of water and covers roughly 158,000 surface acres.',
       },
       {
         question: 'What states share Lake Mead?',
-        answer: 'Lake Mead is located on the border between southern Nevada (Clark County) and northwestern Arizona (Mohave County).'
+        answer: 'Lake Mead is located on the border between southern Nevada (Clark County) and northwestern Arizona (Mohave County).',
       }
     ]
   },
@@ -239,13 +345,36 @@ const INITIAL_LAKES: Lake[] = [
     marinas: ['Wahweap Marina', 'Antelope Point Marina', 'Bullfrog Marina', 'Halls Crossing Marina'],
     boatRamps: ['Wahweap Main Launch Ramp', 'Stateline Auxiliary Ramp', 'Bullfrog Main Ramp', 'Halls Crossing Ramp'],
     parks: ['Glen Canyon National Recreation Area', 'Rainbow Bridge National Monument', 'Monument Valley Navajo Tribal Park'],
+    facilityDetails: [
+      {
+        name: 'Stateline Auxiliary Launch Ramp',
+        type: 'ramp',
+        location: 'Lakeshore Dr, Page, AZ / Kane County, UT',
+        agency: 'National Park Service (Glen Canyon NRA)',
+        hours: 'Open daily; mandatory quagga mussel decontamination station',
+        fees: '$30 Glen Canyon 7-day vessel/vehicle pass',
+        status: 'Low-Water Advisory',
+      },
+      {
+        name: 'Bullfrog Main Launch & Marina',
+        type: 'marina',
+        location: 'UT-276 Milepost 42, Lake Powell, UT',
+        agency: 'NPS / Aramark',
+        hours: 'Daily 8:00 AM – 5:00 PM',
+        fees: 'Fuel dock & slip rates vary; verify minimum launch elevation (3,520 ft)',
+        status: 'Low-Water Advisory',
+      },
+    ],
     officialSource: 'U.S. Bureau of Reclamation & National Park Service',
     dataSourceUrl: 'https://www.usbr.gov/uc/water/crsp/cs/gcd.html',
+    gaugeId: 'USBR 09379901',
+    gaugeName: 'Lake Powell at Glen Canyon Dam',
     lastVerified: '2026-03-12',
-    image: '/images/lakes/lake-mountain-800w.webp',
+    image: '/images/lakes/lake-powell-ut-800w.webp',
     imageAlt: 'Towering red sandstone cliffs and houseboats in Lake Powell Utah',
     indexable: true,
     featured: true,
+    isBigWater: true,
     faqs: [
       {
         question: 'Why does Lake Powell have almost 2,000 miles of shoreline?',
@@ -290,7 +419,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'NOAA Great Lakes Environmental Research Laboratory (GLERL) & US Army Corps of Engineers',
     dataSourceUrl: 'https://www.glerl.noaa.gov/data/wlevels/',
     lastVerified: '2026-03-18',
-    image: '/images/lakes/lake-sunset-800w.webp',
+    image: '/images/lakes/lake-superior-mi-800w.webp',
     imageAlt: 'Rugged rocky shores and clear cold expanse of Lake Superior at Pictured Rocks',
     indexable: true,
     featured: true,
@@ -341,7 +470,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'NOAA Great Lakes Environmental Research Laboratory (GLERL)',
     dataSourceUrl: 'https://www.glerl.noaa.gov/data/wlevels/',
     lastVerified: '2026-03-14',
-    image: '/images/lakes/lake-forest-800w.webp',
+    image: '/images/lakes/lake-michigan-il-800w.webp',
     imageAlt: 'Lake Michigan waves crashing on the shoreline with skyline on horizon',
     indexable: true,
     featured: true,
@@ -393,7 +522,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'NOAA GLERL & Ohio Division of Wildlife',
     dataSourceUrl: 'https://ohiodnr.gov/discover-and-learn/land-water/lake-erie',
     lastVerified: '2026-03-10',
-    image: '/images/lakes/lake-shore-800w.webp',
+    image: '/images/lakes/lake-erie-oh-800w.webp',
     imageAlt: 'Lake Erie shoreline and vibrant sailing waters near Sandusky Ohio',
     indexable: true,
     featured: false,
@@ -444,7 +573,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'NOAA Great Lakes Environmental Research Laboratory',
     dataSourceUrl: 'https://www.glerl.noaa.gov/',
     lastVerified: '2026-03-05',
-    image: '/images/lakes/lake-alpine-800w.webp',
+    image: '/images/lakes/lake-huron-mi-800w.webp',
     imageAlt: 'Lake Huron turquoise shallow waters and limestone reef near Mackinac Island',
     indexable: true,
     sharedRegionNote: 'Michigan (USA) & Ontario (Canada)',
@@ -494,7 +623,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'NOAA GLERL & New York State Department of Environmental Conservation',
     dataSourceUrl: 'https://www.dec.ny.gov/outdoor/7936.html',
     lastVerified: '2026-03-02',
-    image: '/images/lakes/lake-superior-800w.webp',
+    image: '/images/lakes/lake-ontario-ny-800w.webp',
     imageAlt: 'Lake Ontario blue horizon with Chimney Bluffs State Park formations',
     indexable: true,
     sharedRegionNote: 'New York (USA) & Ontario (Canada)',
@@ -543,7 +672,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'USGS Utah Water Science Center & Utah Department of Natural Resources',
     dataSourceUrl: 'https://waterdata.usgs.gov/monitoring-location/10010000/',
     lastVerified: '2026-03-22',
-    image: '/images/lakes/lake-shore-800w.webp',
+    image: '/images/lakes/great-salt-lake-ut-800w.webp',
     imageAlt: 'Vibrant pink and blue reflective salt flats and waters of Great Salt Lake Utah',
     indexable: true,
     featured: true,
@@ -591,7 +720,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Jacksonville District) & South Florida Water Management District',
     dataSourceUrl: 'https://w3.saj.usace.army.mil/h2o/reports/r-lakeo.html',
     lastVerified: '2026-03-11',
-    image: '/images/lakes/lake-superior-800w.webp',
+    image: '/images/lakes/lake-okeechobee-fl-800w.webp',
     imageAlt: 'Sun setting over the vast reed marshes and open water of Lake Okeechobee Florida',
     indexable: true,
     featured: true,
@@ -639,7 +768,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Montana Fish, Wildlife & Parks & USGS Montana Water Science Center',
     dataSourceUrl: 'https://fwp.mt.gov/stateparks/flathead-lake',
     lastVerified: '2026-03-08',
-    image: '/images/lakes/lake-sunset-800w.webp',
+    image: '/images/lakes/flathead-lake-mt-800w.webp',
     imageAlt: 'Crystal clear water of Flathead Lake Montana with Mission Mountains in background',
     indexable: true,
     featured: true,
@@ -688,7 +817,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Chelan County Public Utility District (PUD) & USGS',
     dataSourceUrl: 'https://www.chelanpud.org/parks-and-recreation/lake-chelan-lake-levels',
     lastVerified: '2026-03-04',
-    image: '/images/lakes/lake-mountain-800w.webp',
+    image: '/images/lakes/lake-chelan-wa-800w.webp',
     imageAlt: 'Looking up the dramatic 50-mile glacier-carved fjord of Lake Chelan Washington',
     indexable: true,
     featured: true,
@@ -736,7 +865,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Idaho Department of Fish and Game & U.S. Army Corps of Engineers (Seattle District)',
     dataSourceUrl: 'https://idfg.idaho.gov/ifwis/fishingplanner/water/1151608481862',
     lastVerified: '2026-03-09',
-    image: '/images/lakes/lake-alpine-800w.webp',
+    image: '/images/lakes/alpine-basin-800w.webp',
     imageAlt: 'Majestic deep blue water of Lake Pend Oreille surrounded by Idaho pine mountains',
     indexable: true,
     faqs: [
@@ -783,7 +912,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Lake Champlain Basin Program & USGS Vermont Water Science Center',
     dataSourceUrl: 'https://waterdata.usgs.gov/monitoring-location/04294500/',
     lastVerified: '2026-03-07',
-    image: '/images/lakes/lake-shore-800w.webp',
+    image: '/images/lakes/lake-champlain-vt-800w.webp',
     imageAlt: 'Lake Champlain with Adirondack mountains reflecting at sunset from Burlington',
     indexable: true,
     faqs: [
@@ -827,7 +956,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Ameren Missouri & Missouri Department of Natural Resources',
     dataSourceUrl: 'https://www.ameren.com/missouri/lake-of-the-ozarks',
     lastVerified: '2026-03-06',
-    image: '/images/lakes/lake-superior-800w.webp',
+    image: '/images/lakes/mountain-fjord-800w.webp',
     imageAlt: 'Verdant winding arms and boats on Lake of the Ozarks Missouri',
     indexable: true,
     featured: true,
@@ -874,7 +1003,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Vicksburg District)',
     dataSourceUrl: 'https://www.mvk.usace.army.mil/Missions/Recreation/Lake-Ouachita/',
     lastVerified: '2026-03-01',
-    image: '/images/lakes/lake-sunset-800w.webp',
+    image: '/images/lakes/lake-ouachita-ar-800w.webp',
     imageAlt: 'Pine covered islands and pristine waters of Lake Ouachita Arkansas',
     indexable: true,
     faqs: [
@@ -917,7 +1046,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Tulsa District)',
     dataSourceUrl: 'https://www.swt.usace.army.mil/Locations/Tulsa-District-Lakes/Texas/Lake-Texoma/',
     lastVerified: '2026-03-12',
-    image: '/images/lakes/lake-shore-800w.webp',
+    image: '/images/lakes/lake-texoma-tx-800w.webp',
     imageAlt: 'Sandy coves and wide recreational boating waters of Lake Texoma Texas Oklahoma',
     indexable: true,
     featured: true,
@@ -960,7 +1089,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'National Park Service & Yellowstone Center for Resources',
     dataSourceUrl: 'https://www.nps.gov/yell/learn/nature/yellowstone-lake.htm',
     lastVerified: '2026-03-03',
-    image: '/images/lakes/lake-alpine-800w.webp',
+    image: '/images/lakes/alpine-basin-800w.webp',
     imageAlt: 'Steam rising from geothermal vents on the shores of Yellowstone Lake Wyoming',
     indexable: true,
     faqs: [
@@ -1003,7 +1132,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Lake George Park Commission & NYS DEC',
     dataSourceUrl: 'https://lgpc.ny.gov/',
     lastVerified: '2026-03-09',
-    image: '/images/lakes/lake-superior-800w.webp',
+    image: '/images/lakes/lake-george-ny-800w.webp',
     imageAlt: 'Pristine islands and calm water of Lake George in the Adirondack Mountains New York',
     indexable: true,
     faqs: [
@@ -1047,7 +1176,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Wisconsin Department of Natural Resources (WDNR)',
     dataSourceUrl: 'https://dnr.wisconsin.gov/topic/Fishing/lakewinnebago',
     lastVerified: '2026-03-16',
-    image: '/images/lakes/lake-shore-800w.webp',
+    image: '/images/lakes/piedmont-lake-800w.webp',
     imageAlt: 'Expansive open freshwater of Lake Winnebago at High Cliff State Park Wisconsin',
     indexable: true,
     faqs: [
@@ -1091,7 +1220,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Tennessee Valley Authority (TVA) & U.S. Forest Service',
     dataSourceUrl: 'https://www.tva.com/environment/lake-levels/kentucky',
     lastVerified: '2026-03-13',
-    image: '/images/lakes/lake-sunset-800w.webp',
+    image: '/images/lakes/cypress-basin-800w.webp',
     imageAlt: 'Endless bays and shoreline of Kentucky Lake at Land Between the Lakes',
     indexable: true,
     faqs: [
@@ -1134,7 +1263,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Nashville District)',
     dataSourceUrl: 'https://www.lrn.usace.army.mil/Locations/Lakes/Lake-Cumberland/',
     lastVerified: '2026-03-10',
-    image: '/images/lakes/lake-superior-800w.webp',
+    image: '/images/lakes/mountain-fjord-800w.webp',
     imageAlt: 'Limestone cliffs and houseboats moored on Lake Cumberland Kentucky',
     indexable: true,
     faqs: [
@@ -1178,7 +1307,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Savannah District)',
     dataSourceUrl: 'https://water.sas.usace.army.mil/cf/lakeLevels.cfm',
     lastVerified: '2026-03-08',
-    image: '/images/lakes/lake-shore-800w.webp',
+    image: '/images/lakes/lake-hartwell-sc-800w.webp',
     imageAlt: 'Sparkling blue waters of Lake Hartwell bordering Clemson South Carolina',
     indexable: true,
     faqs: [
@@ -1222,7 +1351,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Duke Energy Lake Services & NC Wildlife Resources Commission',
     dataSourceUrl: 'https://www.duke-energy.com/community/lakes/levels',
     lastVerified: '2026-03-14',
-    image: '/images/lakes/lake-superior-800w.webp',
+    image: '/images/lakes/mountain-fjord-800w.webp',
     imageAlt: 'Boats gliding across Lake Norman North Carolina near Mooresville and Charlotte',
     indexable: true,
     faqs: [
@@ -1264,7 +1393,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Sabine River Authority of Louisiana & Texas',
     dataSourceUrl: 'https://srala-toledo.com/',
     lastVerified: '2026-03-05',
-    image: '/images/lakes/lake-sunset-800w.webp',
+    image: '/images/lakes/cypress-basin-800w.webp',
     imageAlt: 'Cypress trees standing in Toledo Bend Reservoir on the Louisiana Texas border',
     indexable: true,
     faqs: [
@@ -1308,7 +1437,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Omaha District)',
     dataSourceUrl: 'https://www.nwo.usace.army.mil/Missions/Dam-and-Lake-Projects/Missouri-River-Dams/Garrison/',
     lastVerified: '2026-03-02',
-    image: '/images/lakes/lake-shore-800w.webp',
+    image: '/images/lakes/lake-sakakawea-nd-800w.webp',
     imageAlt: 'Prairie badland bluffs overlooking the vast waters of Lake Sakakawea North Dakota',
     indexable: true,
     faqs: [
@@ -1350,7 +1479,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Omaha District) & SD Game, Fish and Parks',
     dataSourceUrl: 'https://gfp.sd.gov/parks/detail/oahe-downstream-recreation-area/',
     lastVerified: '2026-03-04',
-    image: '/images/lakes/lake-mountain-800w.webp',
+    image: '/images/lakes/lake-oahe-sd-800w.webp',
     imageAlt: 'Vast blue expanse of Lake Oahe winding through the South Dakota Great Plains',
     indexable: true,
     faqs: [
@@ -1394,7 +1523,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Minnesota Department of Natural Resources (MNDNR)',
     dataSourceUrl: 'https://www.dnr.state.mn.us/lakefind/lake.html?id=48000200',
     lastVerified: '2026-03-12',
-    image: '/images/lakes/lake-alpine-800w.webp',
+    image: '/images/lakes/lake-mille-lacs-mn-800w.webp',
     imageAlt: 'Sunset over the vast flat horizon of Lake Mille Lacs Minnesota',
     indexable: true,
     faqs: [
@@ -1438,7 +1567,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Lake Minnetonka Conservation District (LMCD) & MNDNR',
     dataSourceUrl: 'https://lmcd.org/',
     lastVerified: '2026-03-07',
-    image: '/images/lakes/lake-superior-800w.webp',
+    image: '/images/lakes/mountain-fjord-800w.webp',
     imageAlt: 'Sailboats and classic wooden boats on calm bays of Lake Minnetonka Minnesota',
     indexable: true,
     faqs: [
@@ -1482,7 +1611,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Bureau of Reclamation & Arizona Game and Fish Department',
     dataSourceUrl: 'https://www.usbr.gov/lc/region/g4000/hourly/lake-elevation-havasu.html',
     lastVerified: '2026-03-15',
-    image: '/images/lakes/lake-shore-800w.webp',
+    image: '/images/lakes/lake-havasu-az-800w.webp',
     imageAlt: 'The historic London Bridge over the turquoise waters of Bridgewater Channel Lake Havasu Arizona',
     indexable: true,
     featured: true,
@@ -1531,7 +1660,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'New Hampshire Department of Environmental Services (NHDES)',
     dataSourceUrl: 'https://www.des.nh.gov/water/rivers-and-lakes/lake-levels',
     lastVerified: '2026-03-08',
-    image: '/images/lakes/lake-sunset-800w.webp',
+    image: '/images/lakes/cypress-basin-800w.webp',
     imageAlt: 'Lake Winnipesaukee calm cove with White Mountains in the background New Hampshire',
     indexable: true,
     faqs: [
@@ -1574,7 +1703,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Bureau of Reclamation & New Mexico State Parks',
     dataSourceUrl: 'https://www.emnrd.nm.gov/spd/find-a-park/elephant-butte-lake-state-park/',
     lastVerified: '2026-03-01',
-    image: '/images/lakes/lake-superior-800w.webp',
+    image: '/images/lakes/mountain-fjord-800w.webp',
     imageAlt: 'The volcanic Elephant Butte formation rising above the waters in New Mexico',
     indexable: true,
     faqs: [
@@ -1616,7 +1745,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'The Central Nebraska Public Power and Irrigation District (CNPPID)',
     dataSourceUrl: 'https://cnppid.com/lake-mcconaughy-water-data/',
     lastVerified: '2026-03-10',
-    image: '/images/lakes/lake-shore-800w.webp',
+    image: '/images/lakes/piedmont-lake-800w.webp',
     imageAlt: 'White sand beaches and blue waters of Lake McConaughy in western Nebraska',
     indexable: true,
     faqs: [
@@ -1660,7 +1789,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Utah Division of State Parks & Idaho Department of Parks and Recreation',
     dataSourceUrl: 'https://stateparks.utah.gov/parks/bear-lake/',
     lastVerified: '2026-03-12',
-    image: '/images/lakes/lake-alpine-800w.webp',
+    image: '/images/lakes/alpine-basin-800w.webp',
     imageAlt: 'Vibrant turquoise waters of Bear Lake on the Utah Idaho border',
     indexable: true,
     faqs: [
@@ -1705,7 +1834,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'National Park Service & Alaska Department of Fish and Game',
     dataSourceUrl: 'https://www.nps.gov/lacl/index.htm',
     lastVerified: '2026-02-25',
-    image: '/images/lakes/lake-mountain-800w.webp',
+    image: '/images/lakes/canyon-mesa-800w.webp',
     imageAlt: 'Milky turquoise water of Lake Clark surrounded by snow capped Alaska mountains',
     indexable: true,
     faqs: [
@@ -1747,7 +1876,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'National Park Service & USGS',
     dataSourceUrl: 'https://www.nps.gov/olym/planyourvisit/lake-crescent-area-brochure.htm',
     lastVerified: '2026-03-02',
-    image: '/images/lakes/lake-alpine-800w.webp',
+    image: '/images/lakes/alpine-basin-800w.webp',
     imageAlt: 'Crystal clear emerald waters of Lake Crescent in Olympic National Park Washington',
     indexable: true,
     faqs: [
@@ -1790,7 +1919,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'Tennessee Valley Authority (TVA) & Alabama Department of Conservation and Natural Resources',
     dataSourceUrl: 'https://www.tva.com/environment/lake-levels/guntersville',
     lastVerified: '2026-03-12',
-    image: '/images/lakes/lake-shore-800w.webp',
+    image: '/images/lakes/piedmont-lake-800w.webp',
     imageAlt: 'Lake Guntersville shoreline with lush green grass beds and calm morning water in Alabama',
     indexable: true,
     faqs: [
@@ -1832,7 +1961,7 @@ const INITIAL_LAKES: Lake[] = [
     officialSource: 'U.S. Army Corps of Engineers (Huntington District) & WV Division of Natural Resources',
     dataSourceUrl: 'https://www.lrh.usace.army.mil/Missions/Civil-Works/Recreation/West-Virginia/Summersville-Lake/',
     lastVerified: '2026-03-05',
-    image: '/images/lakes/lake-superior-800w.webp',
+    image: '/images/lakes/mountain-fjord-800w.webp',
     imageAlt: 'Sheer vertical sandstone cliffs and turquoise water of Summersville Lake West Virginia',
     indexable: true,
     faqs: [
@@ -1844,7 +1973,11 @@ const INITIAL_LAKES: Lake[] = [
   },
 ];
 
-export const LAKES_DATA: Lake[] = [...INITIAL_LAKES, ...ADDITIONAL_LAKES].map(enrichLake);
+export const LAKES_DATA: Lake[] = [
+  ...INITIAL_LAKES,
+  ...ADDITIONAL_LAKES,
+  ...HARBORS_AND_BIG_WATER,
+].map(enrichLake);
 
 export const LAKES_BY_SLUG = new Map<string, Lake>(
   LAKES_DATA.map(l => [l.slug, l])

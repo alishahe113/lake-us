@@ -1,8 +1,9 @@
 import { SeoAuditReport } from '../types/lake';
-import { LAKES_DATA } from '../data/lakes';
+import { LAKES_DATA, LAKES_BY_STATE } from '../data/lakes';
 import { US_STATES } from '../data/states';
 import { BASE_CANONICAL_DOMAIN, getCanonicalUrl, normalizePath } from './canonical';
 import { CORE_PAGES } from './sitemap';
+import { generateLakeSeo, generateStateSeo } from './seo';
 
 /**
  * Perform a technical audit of the active live DOM page
@@ -14,26 +15,26 @@ export function auditCurrentPage(): SeoAuditReport {
   // 1. Title Audit
   const title = document.title || '';
   const titleLength = title.length;
-  const titleValid = titleLength >= 25 && titleLength <= 70;
+  const titleValid = titleLength >= 25 && titleLength <= 60;
   if (!title) {
     issues.push('Missing <title> tag.');
   } else if (titleLength < 25) {
-    issues.push(`Title tag too short (${titleLength} chars). Target: 30-65 chars.`);
-  } else if (titleLength > 70) {
-    issues.push(`Title tag may be truncated in Google SERPs (${titleLength} chars).`);
+    issues.push(`Title tag too short (${titleLength} chars). Target: 30-60 chars.`);
+  } else if (titleLength > 60) {
+    issues.push(`Title tag exceeds 60 chars (${titleLength} chars) and may truncate in SERPs.`);
   }
 
   // 2. Meta Description Audit
   const descEl = document.querySelector('meta[name="description"]') as HTMLMetaElement | null;
   const description = descEl?.content || '';
   const descLength = description.length;
-  const descValid = descLength >= 80 && descLength <= 170;
+  const descValid = descLength >= 70 && descLength <= 155;
   if (!description) {
     issues.push('Missing <meta name="description"> tag.');
-  } else if (descLength < 80) {
-    issues.push(`Meta description is too short (${descLength} chars). Target: 120-160 chars.`);
-  } else if (descLength > 175) {
-    issues.push(`Meta description exceeds 175 chars (${descLength} chars) and may truncate.`);
+  } else if (descLength < 70) {
+    issues.push(`Meta description is too short (${descLength} chars). Target: 110-155 chars.`);
+  } else if (descLength > 155) {
+    issues.push(`Meta description exceeds 155 chars (${descLength} chars) and may truncate.`);
   }
 
   // 3. H1 Audit
@@ -51,14 +52,17 @@ export function auditCurrentPage(): SeoAuditReport {
   const canonical = canonicalEl?.href || '';
   const expectedCanonical = getCanonicalUrl(currentPath);
   const isHomepage = normalizePath(currentPath) === '/';
-  
-  const isHomepageCanonicalOnSubpage = !isHomepage && (canonical === `${BASE_CANONICAL_DOMAIN}/` || canonical === BASE_CANONICAL_DOMAIN);
+
+  const isHomepageCanonicalOnSubpage =
+    !isHomepage && (canonical === `${BASE_CANONICAL_DOMAIN}/` || canonical === BASE_CANONICAL_DOMAIN);
   const canonicalSelfReferencing = canonical.toLowerCase() === expectedCanonical.toLowerCase();
 
   if (!canonical) {
     issues.push('Missing <link rel="canonical"> tag.');
   } else if (isHomepageCanonicalOnSubpage) {
-    issues.push(`FATAL CANONICAL LEAK: Subpage points canonical to homepage (${canonical}). Each lake page must self-reference!`);
+    issues.push(
+      `FATAL CANONICAL LEAK: Subpage points canonical to homepage (${canonical}). Each lake page must self-reference!`
+    );
   } else if (!canonicalSelfReferencing) {
     issues.push(`Canonical URL mismatch: Found "${canonical}", expected "${expectedCanonical}".`);
   }
@@ -159,42 +163,38 @@ export function runSiteWideAudit(): SiteWideAuditSummary {
   // 2. Check all 50 State Pages
   US_STATES.forEach(state => {
     const path = `/lakes/${state.slug}/`;
-    const canonical = getCanonicalUrl(path);
-    const title = `Lakes in ${state.name}: Interactive Map, Directory & Sizes | Lake Maps`;
-    const desc = `Explore lakes in ${state.name} with interactive maps, depth charts, acreage, public boat ramps, and fishing spots.`;
+    const stateLakes = (LAKES_BY_STATE.get(state.name) || []).filter(l => l.indexable);
+    const seo = generateStateSeo(state, stateLakes.length);
 
-    if (seenTitles.has(title)) duplicateTitlesFound++;
-    seenTitles.set(title, path);
+    if (seenTitles.has(seo.title)) duplicateTitlesFound++;
+    seenTitles.set(seo.title, path);
 
-    if (seenDescriptions.has(desc)) duplicateDescriptionsFound++;
-    seenDescriptions.set(desc, path);
+    if (seenDescriptions.has(seo.description)) duplicateDescriptionsFound++;
+    seenDescriptions.set(seo.description, path);
 
-    // Verify canonical doesn't equal homepage
-    if (canonical === `${BASE_CANONICAL_DOMAIN}/`) {
+    if (seo.canonicalUrl === `${BASE_CANONICAL_DOMAIN}/`) {
       canonicalLeaksFound++;
     }
 
-    urlMap.push({ path, title, canonical });
+    urlMap.push({ path, title: seo.title, canonical: seo.canonicalUrl });
   });
 
-  // 3. Check Lake Pages
-  LAKES_DATA.forEach(lake => {
+  // 3. Check Indexable Lake Pages
+  LAKES_DATA.filter(l => l.indexable).forEach(lake => {
     const path = `/lake/${lake.slug}/`;
-    const canonical = getCanonicalUrl(path);
-    const title = `${lake.name}, ${lake.state}: Map, Depth, Size & Information | Lake Maps`;
-    const desc = `Explore ${lake.name} in ${lake.county ? `${lake.county} County, ` : ''}${lake.state}.`;
+    const seo = generateLakeSeo(lake);
 
-    if (seenTitles.has(title)) duplicateTitlesFound++;
-    seenTitles.set(title, path);
+    if (seenTitles.has(seo.title)) duplicateTitlesFound++;
+    seenTitles.set(seo.title, path);
 
-    if (seenDescriptions.has(desc)) duplicateDescriptionsFound++;
-    seenDescriptions.set(desc, path);
+    if (seenDescriptions.has(seo.description)) duplicateDescriptionsFound++;
+    seenDescriptions.set(seo.description, path);
 
-    if (canonical === `${BASE_CANONICAL_DOMAIN}/`) {
+    if (seo.canonicalUrl === `${BASE_CANONICAL_DOMAIN}/`) {
       canonicalLeaksFound++;
     }
 
-    urlMap.push({ path, title, canonical });
+    urlMap.push({ path, title: seo.title, canonical: seo.canonicalUrl });
   });
 
   const totalRoutesChecked = urlMap.length;

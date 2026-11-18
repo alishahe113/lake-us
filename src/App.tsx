@@ -19,10 +19,15 @@ import { SeoAuditModal } from './components/seo/SeoAuditModal';
 import { SitemapViewerModal } from './components/seo/SitemapViewerModal';
 import { NotFoundPage, AboutPage, ContactPage, PrivacyPage, TermsPage } from './components/pages/StaticPages';
 import { MethodologyPage } from './components/pages/MethodologyPage';
+import { GuidesHubPage, GuideDetailPage } from './components/pages/GuidesHubPage';
+import { GlossaryPage } from './components/pages/GlossaryPage';
+import { WidgetBuilderPage, EmbeddableWidgetView } from './components/pages/WidgetBuilderPage';
 
 import { LAKES_BY_SLUG, LAKES_BY_STATE } from './data/lakes';
 import { STATES_BY_SLUG, US_STATES } from './data/states';
-import { generateLakeSeo, generateStateSeo, generatePageSeo, applySeoToDom } from './utils/seo';
+import { GUIDES_BY_SLUG } from './data/guides';
+import { COMPARISON_PAIRS } from './data/guidesMeta';
+import { generateLakeSeo, generateStateSeo, generatePageSeo, generateGuideSeo, applySeoToDom } from './utils/seo';
 import { normalizePath, getCanonicalUrl } from './utils/canonical';
 import { SeoMetadata } from './types/lake';
 
@@ -81,6 +86,9 @@ export default function App({ initialPath }: AppProps = {}) {
 
   const normalized = normalizePath(currentPath);
 
+  const isWidgetRoute = normalized.startsWith('/widget/');
+  let widgetLake: ReturnType<typeof LAKES_BY_SLUG.get> = undefined;
+
   // Check legacy French Lake SHTML redirect
   if (
     normalized.includes('french-lake-english-mountain-quad.shtml') ||
@@ -95,13 +103,37 @@ export default function App({ initialPath }: AppProps = {}) {
       activeSeo = generateLakeSeo(lake);
       currentComponent = <LakeDetail lake={lake} onNavigate={navigate} />;
     }
+  } else if (isWidgetRoute) {
+    const lakeSlug = normalized.replace(/^\/widget\//, '').replace(/\/$/, '');
+    widgetLake = LAKES_BY_SLUG.get(lakeSlug);
+    if (widgetLake) {
+      activeSeo = generatePageSeo({
+        title: `${widgetLake.name} Live Conditions Widget`,
+        description: `Embeddable water level and wind conditions badge for ${widgetLake.name}, ${widgetLake.stateCode}.`,
+        path: normalized,
+        h1: `${widgetLake.name} Conditions`,
+        breadcrumbs: [],
+        noindex: true,
+      });
+      currentComponent = <EmbeddableWidgetView lake={widgetLake} />;
+    } else {
+      activeSeo = {
+        title: 'Widget Not Found | Lake Maps',
+        description: 'The requested lake widget was not found.',
+        canonicalUrl: getCanonicalUrl(normalized),
+        h1: 'Widget Not Found',
+        breadcrumbs: [{ name: 'Home', path: '/' }],
+        noindex: true,
+      };
+      currentComponent = <NotFoundPage onNavigate={navigate} onOpenSearch={() => setSearchModalOpen(true)} />;
+    }
   } else if (normalized === '/') {
     // 1. Homepage
     activeSeo = {
       title: 'Lake Maps – US Lake Database, Interactive Maps & Depths',
-      description: 'Authoritative United States lake database and interactive maps. Explore verified lake depth, acreage, elevations, coordinates, boat ramps, and fishing spots.',
+      description: 'United States lake directory with interactive maps, water levels, wind forecasts, maximum depth, surface acreage, coordinates, and public boat ramps.',
       canonicalUrl: getCanonicalUrl('/'),
-      h1: 'Lake Maps: Explore Lakes Across the United States',
+      h1: 'Lake Maps: United States Lake Levels, Wind & Maps',
       breadcrumbs: [{ name: 'Home', path: '/' }],
       schema: [
         {
@@ -109,7 +141,7 @@ export default function App({ initialPath }: AppProps = {}) {
           '@type': 'WebSite',
           name: 'Lake Maps',
           url: 'https://lake-maps.us/',
-          description: 'Authoritative United States lake directory and interactive mapping engine.',
+          description: 'United States lake directory, water levels, wind forecasts, and interactive mapping platform.',
           potentialAction: {
             '@type': 'SearchAction',
             target: 'https://lake-maps.us/?q={search_term_string}',
@@ -144,7 +176,8 @@ export default function App({ initialPath }: AppProps = {}) {
 
     if (stateData) {
       const stateLakes = LAKES_BY_STATE.get(stateData.name) || [];
-      activeSeo = generateStateSeo(stateData, stateLakes.length);
+      const indexableCount = stateLakes.filter(l => l.indexable).length;
+      activeSeo = generateStateSeo(stateData, indexableCount);
       currentComponent = (
         <StateDetail
           state={stateData}
@@ -208,7 +241,7 @@ export default function App({ initialPath }: AppProps = {}) {
       title: 'Deepest Lakes in the United States: Official Bathymetry',
       description: 'Discover the deepest lakes in the United States, including Crater Lake (1,949 ft), Lake Tahoe, and Lake Chelan, with bathymetric data.',
       path: '/deepest-lakes/',
-      h1: 'Deepest Lakes in the United States: Verified Bathymetry',
+      h1: 'Deepest Lakes in the United States: Bathymetric Rankings',
       breadcrumbs: [
         { name: 'Home', path: '/' },
         { name: 'Deepest Lakes', path: '/deepest-lakes/' },
@@ -280,6 +313,89 @@ export default function App({ initialPath }: AppProps = {}) {
       ],
     });
     currentComponent = <LakeComparisonTool onNavigate={navigate} />;
+  } else if (normalized === '/guides/') {
+    activeSeo = generatePageSeo({
+      title: 'US Lake Water Level, Wind & Boating Guides | Lake Maps',
+      description: 'Guides to Lake Mead and Lake Powell water levels, Lake Lanier full pool, Lake Michigan and Lake Erie harbor wind forecasts, and ice safety.',
+      path: '/guides/',
+      h1: 'US Lake Water Level, Wind & Boating Guides',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Lake Guides', path: '/guides/' },
+      ],
+    });
+    currentComponent = <GuidesHubPage onNavigate={navigate} />;
+  } else if (normalized.startsWith('/guides/')) {
+    const guideSlug = normalized.replace(/^\/guides\//, '').replace(/\/$/, '');
+    const guide = GUIDES_BY_SLUG.get(guideSlug);
+    if (guide) {
+      activeSeo = generateGuideSeo(guide, guide.faqs);
+      currentComponent = <GuideDetailPage guide={guide} onNavigate={navigate} />;
+    } else {
+      activeSeo = {
+        title: 'Guide Not Found | Lake Maps',
+        description: 'The requested lake guide was not found.',
+        canonicalUrl: getCanonicalUrl(normalized),
+        h1: 'Guide Not Found (404)',
+        breadcrumbs: [
+          { name: 'Home', path: '/' },
+          { name: 'Lake Guides', path: '/guides/' },
+        ],
+        noindex: true,
+      };
+      currentComponent = <NotFoundPage onNavigate={navigate} onOpenSearch={() => setSearchModalOpen(true)} />;
+    }
+  } else if (normalized.startsWith('/compare/')) {
+    const pairSlug = normalized.replace(/^\/compare\//, '').replace(/\/$/, '');
+    const pair = COMPARISON_PAIRS.find(p => p.slug === pairSlug);
+    if (pair) {
+      activeSeo = generatePageSeo({
+        title: pair.title,
+        description: pair.description,
+        path: normalized,
+        h1: pair.title,
+        breadcrumbs: [
+          { name: 'Home', path: '/' },
+          { name: 'Lake Comparisons', path: '/lake-comparisons/' },
+          { name: pair.title.split(' Water')[0], path: normalized },
+        ],
+      });
+      currentComponent = <LakeComparisonTool onNavigate={navigate} initialPairSlug={pair.slug} />;
+    } else {
+      activeSeo = {
+        title: 'Comparison Not Found | Lake Maps',
+        description: 'The requested lake comparison was not found.',
+        canonicalUrl: getCanonicalUrl(normalized),
+        h1: 'Comparison Not Found',
+        breadcrumbs: [{ name: 'Home', path: '/' }],
+        noindex: true,
+      };
+      currentComponent = <NotFoundPage onNavigate={navigate} onOpenSearch={() => setSearchModalOpen(true)} />;
+    }
+  } else if (normalized === '/glossary/') {
+    activeSeo = generatePageSeo({
+      title: 'Lake Hydrology & Marine Weather Glossary | Lake Maps',
+      description: 'Understand full pool vs. conservation pool, acre-feet, seiches, wind setup, knots vs. mph, Beaufort marine scale, and reading USGS stream gauges.',
+      path: '/glossary/',
+      h1: 'Lake Hydrology & Marine Weather Glossary',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Glossary', path: '/glossary/' },
+      ],
+    });
+    currentComponent = <GlossaryPage onNavigate={navigate} />;
+  } else if (normalized === '/lake-conditions-widget/') {
+    activeSeo = generatePageSeo({
+      title: 'Embed Lake Conditions Widget on Your Website | Lake Maps',
+      description: 'Generate a free, lightweight HTML iframe badge showing live water levels, wind gusts, and boating conditions for marinas, clubs, and outfitters.',
+      path: '/lake-conditions-widget/',
+      h1: 'Embed Live Lake Conditions on Your Website',
+      breadcrumbs: [
+        { name: 'Home', path: '/' },
+        { name: 'Conditions Widget', path: '/lake-conditions-widget/' },
+      ],
+    });
+    currentComponent = <WidgetBuilderPage onNavigate={navigate} />;
   } else if (normalized === '/water-level-calculator/' || normalized === '/lake-water-calculator/') {
     // 12. Water Level & Storage Volume Calculator
     activeSeo = {
@@ -312,10 +428,10 @@ export default function App({ initialPath }: AppProps = {}) {
   } else if (normalized === '/about/') {
     // 12. About
     activeSeo = generatePageSeo({
-      title: 'About Lake Maps: Authoritative US Lake Database',
-      description: 'Learn about Lake Maps (lake-maps.us), our data verification standards with USGS, USACE, and our zero-fabrication hydrologic mission.',
+      title: 'About Lake Maps: US Hydrographic Directory',
+      description: 'Learn about Lake Maps (lake-maps.us), our USGS, USACE, and NOAA data sourcing standards, and our quality-gated lake index.',
       path: '/about/',
-      h1: 'About Lake Maps: Authoritative US Lake Database',
+      h1: 'About Lake Maps: US Hydrographic Directory',
       breadcrumbs: [
         { name: 'Home', path: '/' },
         { name: 'About', path: '/about/' },
@@ -364,10 +480,10 @@ export default function App({ initialPath }: AppProps = {}) {
   } else if (normalized === '/methodology/') {
     // 16. Data Methodology
     activeSeo = generatePageSeo({
-      title: 'Lake Maps Hydrologic Data & Verification Methodology',
-      description: 'Authoritative data governance, zero-fabrication standard, and QA/QC verification pipelines across 30,000+ public U.S. water bodies.',
+      title: 'Lake Maps Hydrologic Data & Sourcing Methodology',
+      description: 'USGS, USACE, and NOAA GLERL gauge sourcing, gust-based small-craft safety thresholds, and indexation quality gates.',
       path: '/methodology/',
-      h1: 'Lake Maps Hydrologic Data & Verification Methodology',
+      h1: 'Lake Maps Hydrologic Data & Sourcing Methodology',
       breadcrumbs: [
         { name: 'Home', path: '/' },
         { name: 'Data Methodology', path: '/methodology/' },
@@ -393,6 +509,11 @@ export default function App({ initialPath }: AppProps = {}) {
       applySeoToDom(activeSeo);
     }
   }, [activeSeo]);
+
+  // Chrome-free render for embeddable /widget/:lakeSlug/ iframe route
+  if (isWidgetRoute && widgetLake) {
+    return <>{currentComponent}</>;
+  }
 
   return (
     <div className="min-h-screen flex flex-col bg-slate-950 font-sans selection:bg-cyan-500 selection:text-white">

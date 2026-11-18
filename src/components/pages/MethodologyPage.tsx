@@ -9,19 +9,19 @@ export const MethodologyPage: React.FC<MethodologyPageProps> = ({ onNavigate }) 
   return (
     <div className="min-h-screen bg-slate-950 text-slate-100 pb-20">
       {/* Header */}
-      <section className="border-b border-slate-800 bg-gradient-to-b from-slate-900 via-slate-950 to-slate-950 pt-10 pb-14">
+      <section className="border-b border-slate-800 bg-slate-900/50 pt-10 pb-14">
         <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="inline-flex items-center gap-2 px-3 py-1.5 rounded-full bg-emerald-950/80 border border-emerald-800/80 text-xs font-semibold text-emerald-300 mb-4 shadow-inner">
+          <div className="flex items-center gap-2 text-xs font-mono uppercase tracking-wider text-emerald-400 mb-3">
             <ShieldCheck className="w-4 h-4 text-emerald-400" />
-            <span>Authoritative Data Governance & Scientific Provenance</span>
+            <span>Data Governance &amp; Scientific Provenance</span>
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">
-            Lake Maps Hydrologic Data & Verification Methodology
+            Lake Maps Hydrologic Data &amp; Verification Methodology
           </h1>
 
           <p className="mt-4 text-base sm:text-lg text-slate-300 leading-relaxed">
-            How Lake Maps sources, cross-references, validates, and audits bathymetric soundings, conservation pool elevations, water storage capacities, and geographic boundaries across 30,000+ public U.S. water bodies.
+            How Lake Maps sources, cross-references, validates, and audits bathymetric soundings, conservation pool elevations, water storage capacities, wind gust safety thresholds, and geographic boundaries across profiled U.S. water bodies.
           </p>
         </div>
       </section>
