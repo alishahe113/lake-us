@@ -27,17 +27,14 @@ Options -Indexes -MultiViews
   RewriteCond %{REQUEST_URI} !(/$)
   RewriteRule ^(.*)$ https://lake-maps.us/$1/ [R=301,L]
 
-  # 3. Serve physical files or directories if they exist directly
+  # 3. Serve physical files or directories if they exist directly (all routes are pre-rendered)
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
-
-  # 4. Fallback all SPA routes to index.html with HTTP 200 OK
-  RewriteRule ^ index.html [L]
 </IfModule>
 
-# Custom 404 error fallback
-ErrorDocument 404 /index.html
+# Genuine HTTP 404 for unknown / non-existent URLs (prevents soft 404s)
+ErrorDocument 404 /404.html
 
 # Browser Caching Headers
 <IfModule mod_headers.c>

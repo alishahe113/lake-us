@@ -1,4 +1,4 @@
-import React, { useState } from 'react';
+import React, { useState, useEffect } from 'react';
 import {
   Waves,
   Wind,
@@ -17,7 +17,7 @@ import {
   ShieldAlert
 } from 'lucide-react';
 import { Lake } from '../../types/lake';
-import { evaluateBoatingSafety, getLakeWaterConditions } from '../../utils/waterConditions';
+import { evaluateBoatingSafety, getLakeWaterConditions, DATA_AS_OF_DATE } from '../../utils/waterConditions';
 
 interface LakeConditionsVisualizerProps {
   lake: Lake;
@@ -30,7 +30,57 @@ export const LakeConditionsVisualizer: React.FC<LakeConditionsVisualizerProps> =
   const [activeTab, setActiveTab] = useState<'gauge' | 'trend'>('gauge');
   const [unitSystem, setUnitSystem] = useState<'imperial' | 'metric'>('imperial');
   const [hoveredDayIndex, setHoveredDayIndex] = useState<number | null>(null);
+  const [liveUsgsOverride, setLiveUsgsOverride] = useState<{
+    levelFt?: number;
+    tempF?: number;
+    timestamp?: string;
+  } | null>(null);
 
+  // Client-side progressive enhancement: fetch real-time USGS NWIS stage & water temp if available
+  useEffect(() => {
+    setLiveUsgsOverride(null);
+    const match = conditions.usgsStationId.match(/^USGS\s+(\d{6,15})$/i);
+    if (!match || lake.hasLiveGauge === false) return;
+    const siteId = match[1];
+    const controller = new AbortController();
+
+    fetch(
+      `https://waterservices.usgs.gov/nwis/iv/?format=json&sites=${siteId}&parameterCd=00062,00065,00010&siteStatus=active`,
+      { signal: controller.signal }
+    )
+      .then(res => (res.ok ? res.json() : null))
+      .then(json => {
+        const series = json?.value?.timeSeries;
+        if (!Array.isArray(series)) return;
+        const patch: { levelFt?: number; tempF?: number; timestamp?: string } = {};
+        for (const ts of series) {
+          const pCode = ts?.variable?.variableCode?.[0]?.value;
+          const pt = ts?.values?.[0]?.value?.[0];
+          const num = pt ? parseFloat(pt.value) : NaN;
+          if (!Number.isFinite(num) || num < -500) continue;
+          if (pCode === '00062' || pCode === '00065') {
+            patch.levelFt = parseFloat(num.toFixed(2));
+            if (pt.dateTime) {
+              patch.timestamp = `${pt.dateTime.slice(0, 10)} ${pt.dateTime.slice(11, 16)} UTC (Live USGS)`;
+            }
+          } else if (pCode === '00010') {
+            patch.tempF = Math.round((num * 9) / 5 + 32);
+          }
+        }
+        if (patch.levelFt !== undefined || patch.tempF !== undefined) {
+          setLiveUsgsOverride(patch);
+        }
+      })
+      .catch(() => {
+        // Silent graceful fallback to static SSR snapshot
+      });
+
+    return () => controller.abort();
+  }, [lake.slug, conditions.usgsStationId, lake.hasLiveGauge]);
+
+  const effectiveCurrentLevel = liveUsgsOverride?.levelFt ?? conditions.currentLevel;
+  const effectiveLevelDelta = parseFloat((effectiveCurrentLevel - conditions.fullPoolElevation).toFixed(2));
+  const effectiveTimestamp = liveUsgsOverride?.timestamp || conditions.readingTimestamp;
   const currentForecast = conditions.hourlyForecast[selectedHourIndex] || conditions.hourlyForecast[0];
 
   const activeWindMph = currentForecast.windMph;
@@ -38,7 +88,7 @@ export const LakeConditionsVisualizer: React.FC<LakeConditionsVisualizerProps> =
   const activeWindDeg = currentForecast.windDeg;
   const activeWindDir = currentForecast.windDir;
   const activeWaveFt = currentForecast.waveFt;
-  const activeWaterTemp = currentForecast.waterTemp;
+  const activeWaterTemp = liveUsgsOverride?.tempF ?? currentForecast.waterTemp;
 
   // Dynamically recompute safety status & reason for the selected forecast hour
   const dynamicSafety = evaluateBoatingSafety(activeWindMph, activeGustMph);
@@ -118,7 +168,7 @@ export const LakeConditionsVisualizer: React.FC<LakeConditionsVisualizerProps> =
               <span>{conditions.usgsStationId}</span>
             </span>
             <span className="text-slate-600">·</span>
-            <span>Reading: {conditions.readingTimestamp}</span>
+            <span>Data as of {effectiveTimestamp}</span>
             <span className="text-slate-600">·</span>
             <a
               href={conditions.stationUrl}
@@ -131,7 +181,9 @@ export const LakeConditionsVisualizer: React.FC<LakeConditionsVisualizerProps> =
             </a>
           </div>
           <h2 className="text-xl sm:text-2xl font-bold text-white mt-1.5">
-            {lake.name} Water Level Today & Wind Forecast
+            {lake.hasLiveGauge === false
+              ? `${lake.name} Baseline Datum & Wind Forecast`
+              : `${lake.name} Water Level Today & Wind Forecast`}
           </h2>
         </div>
 
@@ -208,10 +260,23 @@ export const LakeConditionsVisualizer: React.FC<LakeConditionsVisualizerProps> =
                 <div>
                   <div className="text-xs text-slate-400 mb-1">Gauge Surface Elevation</div>
                   <div className="text-3xl sm:text-4xl font-extrabold text-white tracking-tight font-mono tabular-nums">
-                    {toElev(conditions.currentLevel)}
+                    {toElev(effectiveCurrentLevel)}
                   </div>
                   <div className="text-xs text-slate-400 mt-1 font-mono tabular-nums">
                     Full Pool Datum: <span className="text-slate-200 font-medium">{toElev(conditions.fullPoolElevation)}</span>
+                  </div>
+                  <div className="text-[11px] text-slate-400 mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-0.5">
+                    <span>Data as of {effectiveTimestamp.split(' ')[0] || DATA_AS_OF_DATE}</span>
+                    <span aria-hidden="true">·</span>
+                    <a
+                      href={conditions.stationUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      className="text-cyan-400 hover:underline inline-flex items-center gap-1"
+                    >
+                      <span>{conditions.usgsStationId} Source</span>
+                      <ExternalLink className="w-3 h-3" />
+                    </a>
                   </div>
                 </div>
 
@@ -225,13 +290,13 @@ export const LakeConditionsVisualizer: React.FC<LakeConditionsVisualizerProps> =
                     <div className="text-xs text-slate-400">Departure from Full Pool</div>
                     <div
                       className={`text-lg font-bold font-mono tabular-nums flex items-center gap-1 sm:justify-end ${
-                        conditions.levelDelta >= 0 ? 'text-amber-400' : 'text-cyan-400'
+                        effectiveLevelDelta >= 0 ? 'text-amber-400' : 'text-cyan-400'
                       }`}
                     >
-                      {conditions.levelDelta >= 0 ? <TrendingUp className="w-4 h-4" /> : <TrendingDown className="w-4 h-4" />}
-                      <span>{toDelta(conditions.levelDelta)}</span>
+                      {effectiveLevelDelta >= 0 ? <TrendingUp className="w-4 h-4" /> : <TrendingDown className="w-4 h-4" />}
+                      <span>{toDelta(effectiveLevelDelta)}</span>
                       <span className="text-xs font-sans font-normal text-slate-400">
-                        ({conditions.levelDelta >= 0 ? 'above' : 'below'})
+                        ({effectiveLevelDelta >= 0 ? 'above' : 'below'})
                       </span>
                     </div>
                   </div>

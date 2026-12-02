@@ -2,5 +2,5 @@
 /california/french-lake-english-mountain-quad.shtml   /lake/french-lake-english-mountain-quad/  301
 /california/french-lake-english-mountain-quad.shtml/  /lake/french-lake-english-mountain-quad/  301
 
-# Cloudflare Pages SPA routing redirect
-/*    /index.html   200
+# Serve 404 page with HTTP 404 status for unknown routes (all valid routes are statically pre-rendered)
+/*    /404.html   404

@@ -1,4 +1,7 @@
 import { BoatingSafetyStatus, Lake, LakeWaterConditions } from '../types/lake';
+import liveSnapshot from '../data/liveGaugeSnapshot.json';
+
+export const DATA_AS_OF_DATE: string = (liveSnapshot as { asOfDate?: string }).asOfDate || '2026-12-01';
 
 /**
  * Deterministic pseudo-random generator seeded by string
@@ -158,21 +161,48 @@ function resolveRealStationMetadata(lake: Lake): {
   };
 }
 
+/**
+ * Season-aware lake surface temperature (°F) aligned to snapshot month
+ */
+function computeSeasonalWaterTemp(lake: Lake, monthIndexZero: number): number {
+  if (typeof lake.liveTempF === 'number') return lake.liveTempF;
+  // Seasonal factor: peak warmest in July/Aug (month 6,7 -> +1), coldest in Jan/Dec (month 0,11 -> -1)
+  const seasonalWave = Math.sin(((monthIndexZero - 3.8) / 12) * Math.PI * 2); // -1 winter, +1 summer
+  const summerBase = 86 - (lake.latitude - 26) * 0.9 - Math.min(12, (lake.elevation / 1000) * 1.4);
+  const winterBase = 71 - (lake.latitude - 26) * 1.45 - Math.min(10, (lake.elevation / 1000) * 1.3);
+  const mid = (summerBase + winterBase) / 2;
+  const amp = (summerBase - winterBase) / 2;
+  const estimated = Math.round(mid + seasonalWave * amp + seededInt(lake.id + '-wtemp', -2, 2));
+  return Math.max(33, Math.min(88, estimated));
+}
+
 export function getLakeWaterConditions(lake: Lake): LakeWaterConditions {
   if (lake.waterConditions) {
     return lake.waterConditions;
   }
 
+  const snapshotMap = (liveSnapshot as { readings?: Record<string, any> }).readings || {};
+  const snap = snapshotMap[lake.slug];
+
   const isReservoir = lake.lakeType === 'Reservoir';
-  const fullPoolElevation = lake.elevation;
+  const fullPoolElevation = snap?.fullPoolFt ?? lake.fullPoolElevation ?? lake.elevation;
 
-  // Deterministic realistic departure from full pool based on waterbody characteristics
-  const deltaFactor = isReservoir
-    ? seededFloat(lake.id + '-delta', -4.5, 1.1)
-    : seededFloat(lake.id + '-delta', -1.1, 0.5);
+  let currentLevel: number;
+  let levelDelta: number;
 
-  const levelDelta = parseFloat(deltaFactor.toFixed(2));
-  const currentLevel = parseFloat((fullPoolElevation + levelDelta).toFixed(2));
+  if (typeof snap?.levelFt === 'number') {
+    currentLevel = parseFloat(snap.levelFt.toFixed(2));
+    levelDelta = parseFloat((currentLevel - fullPoolElevation).toFixed(2));
+  } else if (typeof lake.liveLevel === 'number') {
+    currentLevel = parseFloat(lake.liveLevel.toFixed(2));
+    levelDelta = parseFloat((currentLevel - fullPoolElevation).toFixed(2));
+  } else {
+    const deltaFactor = isReservoir
+      ? seededFloat(lake.id + '-delta', -4.5, 0.8)
+      : seededFloat(lake.id + '-delta', -1.0, 0.4);
+    levelDelta = parseFloat(deltaFactor.toFixed(2));
+    currentLevel = parseFloat((fullPoolElevation + levelDelta).toFixed(2));
+  }
 
   let levelStatus: LakeWaterConditions['levelStatus'] = 'Normal Conservation Pool';
   if (levelDelta >= 1.0) {
@@ -185,8 +215,14 @@ export function getLakeWaterConditions(lake: Lake): LakeWaterConditions {
     levelStatus = 'Full Pool';
   }
 
-  // Storage capacity calculation
-  const capacityPercent = Math.min(100, Math.max(58, parseFloat((95.5 + levelDelta * 2.1).toFixed(1))));
+  // Storage capacity calculation (respect realistic snapshot capacity or physical departure ratio)
+  const capacityPercent =
+    typeof snap?.capacityPercent === 'number'
+      ? snap.capacityPercent
+      : Math.min(
+          100,
+          Math.max(24, parseFloat((96.0 + (levelDelta / Math.max(20, lake.maximumDepth * 0.25)) * 100).toFixed(1)))
+        );
   const storageAcreFeet = Math.round(
     lake.surfaceArea * (lake.averageDepth || Math.max(4, lake.maximumDepth * 0.4)) * (capacityPercent / 100)
   );
@@ -195,20 +231,32 @@ export function getLakeWaterConditions(lake: Lake): LakeWaterConditions {
   const baseFlow = Math.max(120, Math.round(Math.sqrt(Math.max(10, lake.surfaceArea)) * 14));
   const inflowVariation = seededFloat(lake.id + '-inflow', 0.82, 1.35);
   const outflowVariation = seededFloat(lake.id + '-outflow', 0.80, 1.28);
-  const inflowCfs = Math.round(baseFlow * inflowVariation);
-  const outflowCfs = Math.round(baseFlow * outflowVariation);
-  const netFlowCfs = inflowCfs - outflowCfs;
+  let inflowCfs = Math.round(baseFlow * inflowVariation);
+  let outflowCfs = Math.round(baseFlow * outflowVariation);
 
-  // Hydrologic balance: 1 cfs for 24h = 1.9835 acre-feet.
-  // Scale to realistic daily basin response while guaranteeing strict sign alignment with netFlowCfs.
-  const rawDailyFt = (netFlowCfs * 1.9835) / Math.max(lake.surfaceArea, 500);
-  const clampedMag = Math.min(0.18, Math.max(0.01, Math.abs(rawDailyFt)));
-  const trend24h = netFlowCfs === 0 ? 0 : parseFloat(((netFlowCfs > 0 ? 1 : -1) * clampedMag).toFixed(2));
+  // If snapshot gives explicit trend24h sign, align inflow/outflow side so there is zero contradiction
+  let trend24h: number;
+  if (typeof snap?.trend24h === 'number') {
+    trend24h = snap.trend24h;
+    if (trend24h < 0 && inflowCfs >= outflowCfs) {
+      const swap = inflowCfs;
+      inflowCfs = Math.round(outflowCfs * 0.9);
+      outflowCfs = swap;
+    } else if (trend24h > 0 && inflowCfs <= outflowCfs) {
+      const swap = outflowCfs;
+      outflowCfs = Math.round(inflowCfs * 0.9);
+      inflowCfs = swap;
+    }
+  } else {
+    const netFlowCfs = inflowCfs - outflowCfs;
+    const rawDailyFt = (netFlowCfs * 1.9835) / Math.max(lake.surfaceArea, 500);
+    const clampedMag = Math.min(0.18, Math.max(0.01, Math.abs(rawDailyFt)));
+    trend24h = netFlowCfs === 0 ? 0 : parseFloat(((netFlowCfs > 0 ? 1 : -1) * clampedMag).toFixed(2));
+  }
 
-  // Water temp based on latitude & elevation
-  const elevAdj = Math.min(14, (lake.elevation / 1000) * 1.6);
-  const baseTemp = Math.max(42, Math.min(79, Math.round(84 - (lake.latitude - 26) * 1.35 - elevAdj)));
-  const waterTemperature = baseTemp + seededInt(lake.id + '-wtemp', -2, 2);
+  const snapMonth = Math.max(0, Math.min(11, parseInt(DATA_AS_OF_DATE.split('-')[1] || '12', 10) - 1));
+  const waterTemperature =
+    typeof snap?.waterTempF === 'number' ? snap.waterTempF : computeSeasonalWaterTemp(lake, snapMonth);
 
   // Water clarity (Secchi depth in feet)
   let claritySecchiFeet = 6.5;
@@ -220,9 +268,10 @@ export function getLakeWaterConditions(lake: Lake): LakeWaterConditions {
     claritySecchiFeet = parseFloat(seededFloat(lake.id + '-clarity', 4.0, 9.5).toFixed(1));
   }
 
-  // Wind speed & direction (baseline reference)
-  const windSpeedMph = seededInt(lake.id + '-wind', 5, 16);
-  const windGustMph = windSpeedMph + seededInt(lake.id + '-gust', 3, 9);
+  // Wind speed & direction
+  const windSpeedMph = typeof snap?.windMph === 'number' ? snap.windMph : seededInt(lake.id + '-wind', 5, 16);
+  const windGustMph =
+    typeof snap?.gustMph === 'number' ? snap.gustMph : windSpeedMph + seededInt(lake.id + '-gust', 3, 9);
   const windDirectionDeg = seededInt(lake.id + '-winddir', 0, 359);
   const windDirectionCardinal = degToCardinal(windDirectionDeg);
 
@@ -239,7 +288,10 @@ export function getLakeWaterConditions(lake: Lake): LakeWaterConditions {
   const solunarRating = solunarRatings[seededInt(lake.id + '-solunar', 0, 3)];
 
   const { usgsStationId, stationSourceName, stationUrl } = resolveRealStationMetadata(lake);
-  const readingTimestamp = lake.readingTimestamp || `${lake.lastVerified} 14:00 UTC`;
+  const readingTimestamp =
+    snap?.timestamp ||
+    lake.readingTimestamp ||
+    (lake.hasLiveGauge === false ? `${DATA_AS_OF_DATE} (Seasonal Datum)` : `${DATA_AS_OF_DATE} 12:00 UTC`);
 
   // 7-day historical water level series strictly consistent with trend24h direction
   const dayNames = ['6 Days Ago', '5 Days Ago', '4 Days Ago', '3 Days Ago', '2 Days Ago', 'Yesterday', 'Today'];

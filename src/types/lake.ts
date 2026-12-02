@@ -22,7 +22,12 @@ export interface Lake {
   surfaceArea: number; // in acres
   maximumDepth: number; // in feet
   averageDepth?: number; // in feet
-  elevation: number; // in feet
+  elevation: number; // feet MSL (current operating or reference pool datum)
+  fullPoolElevation?: number; // explicit spillway/conservation full pool datum in feet MSL (if different from baseline)
+  liveLevel?: number; // explicit baseline water surface level in feet MSL
+  liveTempF?: number; // explicit baseline surface water temperature in °F
+  hasLiveGauge?: boolean; // false when waterbody uses periodic/seasonal survey rather than daily gauge telemetry
+  bathymetrySource?: string; // explicit agency survey source for the bathymetric depth chart
   shorelineLength: number; // in miles
   lakeType: 'Natural Glacial' | 'Reservoir' | 'Volcanic Crater' | 'Tectonic Rift' | 'Endorheic Salt' | 'Natural Freshwater';
   waterBodyType: string;
@@ -50,6 +55,13 @@ export interface Lake {
   isBigWater?: boolean;
   isGreatLakesHarbor?: boolean;
   parentLakeSlug?: string;
+  harborSpecs?: {
+    basinDirection: string;
+    channelDepthFt: number;
+    breakwaterType: string;
+    primaryFetchHazard: string;
+    harborNotes: string;
+  };
   sharedRegionNote?: string;
   usSurfaceArea?: number;
   hydrologicSystemNote?: string;
