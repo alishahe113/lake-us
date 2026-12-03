@@ -266,7 +266,7 @@ export const LakeConditionsVisualizer: React.FC<LakeConditionsVisualizerProps> =
                     Full Pool Datum: <span className="text-slate-200 font-medium">{toElev(conditions.fullPoolElevation)}</span>
                   </div>
                   <div className="text-[11px] text-slate-400 mt-1.5 flex flex-wrap items-center gap-x-2 gap-y-0.5">
-                    <span>Data as of {effectiveTimestamp.split(' ')[0] || DATA_AS_OF_DATE}</span>
+                    <span>Data as of {effectiveTimestamp}</span>
                     <span aria-hidden="true">·</span>
                     <a
                       href={conditions.stationUrl}

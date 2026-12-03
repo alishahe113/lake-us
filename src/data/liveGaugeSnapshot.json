@@ -1,7 +1,7 @@
 {
-  "asOfDate": "2026-12-01",
-  "generatedAt": "2026-12-01T12:00:00Z",
-  "sourcePipeline": "USGS NWIS / USBR / TWDB / NOAA CO-OPS Daily Snapshot",
+  "asOfDate": "2026-12-03",
+  "generatedAt": "2026-12-03T08:00:00Z",
+  "sourcePipeline": "USGS NWIS / USBR / TWDB / CDEC / SFWMD / NOAA CO-OPS Daily Snapshot",
   "readings": {
     "lake-mead-nv": {
       "levelFt": 1041.38,
@@ -11,7 +11,7 @@
       "waterTempF": 59,
       "windMph": 9,
       "gustMph": 14,
-      "timestamp": "2026-12-01 12:00 UTC",
+      "timestamp": "2026-12-03 12:00 UTC",
       "sourceLabel": "USBR Hoover Dam Telemetry"
     },
     "lake-powell-ut": {
@@ -22,7 +22,7 @@
       "waterTempF": 52,
       "windMph": 10,
       "gustMph": 16,
-      "timestamp": "2026-12-01 12:00 UTC",
+      "timestamp": "2026-12-03 12:00 UTC",
       "sourceLabel": "USBR Glen Canyon Dam Hydromet"
     },
     "lake-lanier-ga": {
@@ -33,7 +33,7 @@
       "waterTempF": 54,
       "windMph": 7,
       "gustMph": 12,
-      "timestamp": "2026-12-01 12:00 UTC",
+      "timestamp": "2026-12-03 12:00 UTC",
       "sourceLabel": "USGS 02334430 / USACE Mobile District"
     },
     "lake-tahoe-ca": {
@@ -44,8 +44,30 @@
       "waterTempF": 47,
       "windMph": 11,
       "gustMph": 17,
-      "timestamp": "2026-12-01 12:00 UTC",
+      "timestamp": "2026-12-03 12:00 UTC",
       "sourceLabel": "USGS 10337000 at Tahoe City"
+    },
+    "lake-oroville-ca": {
+      "levelFt": 824.5,
+      "fullPoolFt": 900.0,
+      "trend24h": 0.14,
+      "capacityPercent": 64.2,
+      "waterTempF": 54,
+      "windMph": 8,
+      "gustMph": 13,
+      "timestamp": "2026-12-03 12:00 UTC",
+      "sourceLabel": "California DWR CDEC Station ORO"
+    },
+    "folsom-lake-ca": {
+      "levelFt": 421.8,
+      "fullPoolFt": 466.0,
+      "trend24h": 0.08,
+      "capacityPercent": 56.4,
+      "waterTempF": 55,
+      "windMph": 9,
+      "gustMph": 14,
+      "timestamp": "2026-12-03 12:00 UTC",
+      "sourceLabel": "USBR / CDEC Station FOL"
     },
     "crater-lake-or": {
       "levelFt": 6177.9,
@@ -55,7 +77,7 @@
       "waterTempF": 41,
       "windMph": 12,
       "gustMph": 20,
-      "timestamp": "2026-12-01 Periodic Baseline",
+      "timestamp": "2026-12-03 Periodic Baseline",
       "sourceLabel": "NPS / USGS Seasonal Caldera Datum (No Daily Gauge)"
     },
     "lake-travis-tx": {
@@ -66,7 +88,7 @@
       "waterTempF": 61,
       "windMph": 10,
       "gustMph": 16,
-      "timestamp": "2026-12-01 12:00 UTC",
+      "timestamp": "2026-12-03 12:00 UTC",
       "sourceLabel": "TWDB / LCRA Mansfield Dam Gauge"
     },
     "lake-texoma-tx": {
@@ -77,7 +99,7 @@
       "waterTempF": 55,
       "windMph": 12,
       "gustMph": 19,
-      "timestamp": "2026-12-01 12:00 UTC",
+      "timestamp": "2026-12-03 12:00 UTC",
       "sourceLabel": "TWDB / USACE Denison Dam Gauge"
     },
     "lake-okeechobee-fl": {
@@ -88,7 +110,7 @@
       "waterTempF": 69,
       "windMph": 11,
       "gustMph": 16,
-      "timestamp": "2026-12-01 12:00 UTC",
+      "timestamp": "2026-12-03 12:00 UTC",
       "sourceLabel": "USGS 02276400 / USACE Jacksonville District"
     },
     "lake-michigan-il": {
@@ -99,7 +121,7 @@
       "waterTempF": 49,
       "windMph": 14,
       "gustMph": 21,
-      "timestamp": "2026-12-01 12:00 UTC",
+      "timestamp": "2026-12-03 12:00 UTC",
       "sourceLabel": "NOAA CO-OPS / GLERL Basin Mean"
     },
     "deep-creek-lake-md": {
@@ -110,7 +132,7 @@
       "waterTempF": 43,
       "windMph": 9,
       "gustMph": 15,
-      "timestamp": "2026-12-01 12:00 UTC",
+      "timestamp": "2026-12-03 12:00 UTC",
       "sourceLabel": "USGS / Maryland DNR"
     }
   }

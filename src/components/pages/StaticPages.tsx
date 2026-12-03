@@ -50,8 +50,51 @@ export const NotFoundPage: React.FC<PageProps> = ({ onNavigate, onOpenSearch }) 
           </a>
         </div>
 
+        <div className="grid grid-cols-2 sm:grid-cols-4 gap-2.5 pt-4 text-xs text-left">
+          <a
+            href="/lakes-near-me/"
+            onClick={(e) => { e.preventDefault(); onNavigate('/lakes-near-me/'); }}
+            className="p-3 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-cyan-500/60 text-slate-200 hover:text-cyan-300 transition-colors"
+          >
+            <div className="font-semibold flex items-center justify-between">
+              <span>Lakes Near Me</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </div>
+          </a>
+          <a
+            href="/lake-depth-charts/"
+            onClick={(e) => { e.preventDefault(); onNavigate('/lake-depth-charts/'); }}
+            className="p-3 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-cyan-500/60 text-slate-200 hover:text-cyan-300 transition-colors"
+          >
+            <div className="font-semibold flex items-center justify-between">
+              <span>Depth Charts</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </div>
+          </a>
+          <a
+            href="/lakes-low-water-levels/"
+            onClick={(e) => { e.preventDefault(); onNavigate('/lakes-low-water-levels/'); }}
+            className="p-3 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-cyan-500/60 text-slate-200 hover:text-cyan-300 transition-colors"
+          >
+            <div className="font-semibold flex items-center justify-between">
+              <span>Low Water Tracker</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </div>
+          </a>
+          <a
+            href="/water-level-calculator/"
+            onClick={(e) => { e.preventDefault(); onNavigate('/water-level-calculator/'); }}
+            className="p-3 rounded-xl bg-slate-900/80 border border-slate-800 hover:border-cyan-500/60 text-slate-200 hover:text-cyan-300 transition-colors"
+          >
+            <div className="font-semibold flex items-center justify-between">
+              <span>Level Calculator</span>
+              <ArrowRight className="w-3.5 h-3.5" />
+            </div>
+          </a>
+        </div>
+
         <div className="pt-8 border-t border-slate-800 text-xs text-slate-500">
-          Lake Maps Registry • Error 404 • robots: noindex
+          Lake Maps Registry · HTTP 404 · robots: noindex
         </div>
       </div>
     </div>
@@ -183,7 +226,7 @@ export const PrivacyPage: React.FC = () => {
     <div className="min-h-screen bg-slate-950 text-slate-100 pb-20 pt-10">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-sm text-slate-300 leading-relaxed">
         <h1 className="text-3xl font-extrabold text-white">Privacy Policy</h1>
-        <p>Last updated: March 2026</p>
+        <p>Last updated: December 2026</p>
         <p>
           Lake Maps (<a href="/" className="text-cyan-400 hover:underline">https://lake-maps.us/</a>) respects your privacy. We do not sell, rent, or trade your personal information. Our mapping functions use client-side OpenStreetMap tiles without tracking cookies or advertising pixels.
         </p>
@@ -208,7 +251,7 @@ export const TermsPage: React.FC = () => {
     <div className="min-h-screen bg-slate-950 text-slate-100 pb-20 pt-10">
       <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 space-y-6 text-sm text-slate-300 leading-relaxed">
         <h1 className="text-3xl font-extrabold text-white">Terms of Use</h1>
-        <p>Last updated: March 2026</p>
+        <p>Last updated: December 2026</p>
         <p>
           By accessing Lake Maps (<a href="/" className="text-cyan-400 hover:underline">https://lake-maps.us/</a>), you agree to use our data responsibly. All hydrographic information, elevation gauges, coordinates, and depths are published for informational and recreational purposes.
         </p>

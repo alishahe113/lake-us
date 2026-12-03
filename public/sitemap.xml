@@ -2,634 +2,1866 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://lake-maps.us/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/water-level-calculator/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/largest-lakes/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/deepest-lakes/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake-depth-charts/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake-maps/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake-fishing/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake-boating/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake-camping/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake-water-temperature/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-low-water-levels/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near-me/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/dallas/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/austin/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/houston/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/atlanta/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/chicago/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/minneapolis/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/los-angeles/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/san-francisco/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/sacramento/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/orlando/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/tampa/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/miami/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/phoenix/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/las-vegas/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/salt-lake-city/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/seattle/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/denver/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/detroit/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/cleveland/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lakes-near/new-york/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake-water-quality/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake-ice-on-ice-off-dates/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake-comparisons/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
-    <loc>https://lake-maps.us/guides/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://lake-maps.us/guides/lake-mead-water-level-today/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://lake-maps.us/guides/lake-powell-water-level-today/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://lake-maps.us/guides/lake-lanier-full-pool-explained/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://lake-maps.us/guides/texas-lake-levels/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://lake-maps.us/guides/best-sailing-lakes-us/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://lake-maps.us/guides/safe-wind-speeds-boating/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://lake-maps.us/guides/lake-michigan-wind-forecast-by-city/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://lake-maps.us/guides/lake-erie-boating-conditions/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://lake-maps.us/guides/ice-thickness-safety-chart/</loc>
-    <lastmod>2026-11-18</lastmod>
-  </url>
-  <url>
-    <loc>https://lake-maps.us/guides/deepest-lakes-in-each-state/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <loc>https://lake-maps.us/compare/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/compare/lake-lanier-vs-lake-hartwell/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/compare/lake-mead-vs-lake-powell/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/compare/lake-tahoe-vs-crater-lake/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/compare/lake-travis-vs-lake-texoma/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/compare/lake-michigan-vs-lake-superior/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/compare/lake-erie-vs-lake-ontario/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/compare/lake-shasta-vs-lake-oroville/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/compare/lake-okeechobee-vs-lake-kissimmee/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/compare/kentucky-lake-vs-norris-lake/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/compare/lake-of-the-ozarks-vs-table-rock-lake/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/lake-mead-water-level-today/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/lake-powell-water-level-today/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/lake-lanier-full-pool-explained/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/texas-lake-levels/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/best-sailing-lakes-us/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/safe-wind-speeds-boating/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/lake-michigan-wind-forecast-by-city/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/lake-erie-boating-conditions/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/ice-thickness-safety-chart/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/deepest-lakes-in-each-state/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/how-to-read-a-lake-depth-map/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/lake-ice-safety-by-state/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/best-swimming-lakes-us/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/best-kayaking-lakes-us/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/california-lake-levels/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/florida-lake-levels/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/arizona-lake-levels/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/oklahoma-lake-levels/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/georgia-lake-levels/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/boat-launch-etiquette-ramp-fees/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/fishing-license-by-state/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/guides/monthly-lake-levels-december-2026/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/glossary/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake-conditions-widget/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/about/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/methodology/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/contact/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/privacy-policy/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/terms/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/alabama/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/alaska/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/arizona/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/arkansas/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/california/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/colorado/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/connecticut/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/delaware/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/florida/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/georgia/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/hawaii/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/idaho/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/illinois/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/indiana/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/iowa/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/kansas/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/kentucky/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/louisiana/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/maine/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/maryland/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/massachusetts/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/michigan/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/minnesota/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/mississippi/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/missouri/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/montana/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/nebraska/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/nevada/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/new-hampshire/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/new-jersey/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/new-mexico/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/new-york/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/north-carolina/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/north-dakota/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/ohio/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/oklahoma/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/oregon/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/pennsylvania/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/rhode-island/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/south-carolina/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/south-dakota/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/tennessee/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/texas/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/utah/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/vermont/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/virginia/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/washington/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/west-virginia/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/wisconsin/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lakes/wyoming/</loc>
-    <lastmod>2026-11-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-lanier-ga/</loc>
-    <lastmod>2026-03-15</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-tahoe-ca/</loc>
-    <lastmod>2026-03-10</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/crater-lake-or/</loc>
-    <lastmod>2026-02-28</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-mead-nv/</loc>
-    <lastmod>2026-03-20</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-powell-ut/</loc>
-    <lastmod>2026-03-12</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-superior-mi/</loc>
-    <lastmod>2026-03-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-michigan-il/</loc>
-    <lastmod>2026-03-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-erie-oh/</loc>
-    <lastmod>2026-03-10</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-huron-mi/</loc>
-    <lastmod>2026-03-05</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-ontario-ny/</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/great-salt-lake-ut/</loc>
-    <lastmod>2026-03-22</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-okeechobee-fl/</loc>
-    <lastmod>2026-03-11</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/flathead-lake-mt/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-chelan-wa/</loc>
-    <lastmod>2026-03-04</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-pend-oreille-id/</loc>
-    <lastmod>2026-03-09</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-champlain-vt/</loc>
-    <lastmod>2026-03-07</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-of-the-ozarks-mo/</loc>
-    <lastmod>2026-03-06</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-ouachita-ar/</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-texoma-tx/</loc>
-    <lastmod>2026-03-12</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/yellowstone-lake-wy/</loc>
-    <lastmod>2026-03-03</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-george-ny/</loc>
-    <lastmod>2026-03-09</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-winnebago-wi/</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/kentucky-lake-ky/</loc>
-    <lastmod>2026-03-13</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-cumberland-ky/</loc>
-    <lastmod>2026-03-10</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-hartwell-sc/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-norman-nc/</loc>
-    <lastmod>2026-03-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/toledo-bend-reservoir-la/</loc>
-    <lastmod>2026-03-05</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-sakakawea-nd/</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-oahe-sd/</loc>
-    <lastmod>2026-03-04</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-mille-lacs-mn/</loc>
-    <lastmod>2026-03-12</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-minnetonka-mn/</loc>
-    <lastmod>2026-03-07</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-havasu-az/</loc>
-    <lastmod>2026-03-15</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-winnipesaukee-nh/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/elephant-butte-reservoir-nm/</loc>
-    <lastmod>2026-03-01</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-mcconaughy-ne/</loc>
-    <lastmod>2026-03-10</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/bear-lake-ut/</loc>
-    <lastmod>2026-03-12</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-clark-ak/</loc>
-    <lastmod>2026-02-25</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-crescent-wa/</loc>
-    <lastmod>2026-03-02</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-guntersville-al/</loc>
-    <lastmod>2026-03-12</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/summersville-lake-wv/</loc>
-    <lastmod>2026-03-05</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/blue-mesa-reservoir-co/</loc>
-    <lastmod>2026-03-12</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/candlewood-lake-ct/</loc>
-    <lastmod>2026-03-10</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lums-pond-de/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-wawasee-in/</loc>
-    <lastmod>2026-03-05</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-monroe-in/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/spirit-lake-ia/</loc>
-    <lastmod>2026-03-09</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-red-rock-ia/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/milford-lake-ks/</loc>
-    <lastmod>2026-03-07</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/moosehead-lake-me/</loc>
-    <lastmod>2026-03-11</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/deep-creek-lake-md/</loc>
-    <lastmod>2026-03-09</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/quabbin-reservoir-ma/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/ross-barnett-reservoir-ms/</loc>
-    <lastmod>2026-03-09</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-hopatcong-nj/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-eufaula-ok/</loc>
-    <lastmod>2026-03-09</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/raystown-lake-pa/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/scituate-reservoir-ri/</loc>
-    <lastmod>2026-03-07</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/reelfoot-lake-tn/</loc>
-    <lastmod>2026-03-09</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/norris-lake-tn/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/smith-mountain-lake-va/</loc>
-    <lastmod>2026-03-08</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-shasta-ca/</loc>
-    <lastmod>2026-03-10</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-travis-tx/</loc>
-    <lastmod>2026-03-12</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/carlyle-lake-il/</loc>
-    <lastmod>2026-03-18</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-pontchartrain-la/</loc>
-    <lastmod>2026-03-19</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-of-the-woods-mn/</loc>
-    <lastmod>2026-03-16</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/spruce-run-reservoir-nj/</loc>
-    <lastmod>2026-03-14</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-michigan-chicago-il/</loc>
-    <lastmod>2026-03-20</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-michigan-milwaukee-wi/</loc>
-    <lastmod>2026-03-20</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-michigan-traverse-city-mi/</loc>
-    <lastmod>2026-03-19</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-michigan-door-county-wi/</loc>
-    <lastmod>2026-03-19</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-michigan-michigan-city-in/</loc>
-    <lastmod>2026-03-19</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-erie-cleveland-oh/</loc>
-    <lastmod>2026-03-20</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-erie-put-in-bay-oh/</loc>
-    <lastmod>2026-03-20</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-erie-sandusky-bay-oh/</loc>
-    <lastmod>2026-03-20</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-erie-toledo-oh/</loc>
-    <lastmod>2026-03-20</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-ontario-rochester-ny/</loc>
-    <lastmod>2026-03-19</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-ontario-sodus-bay-ny/</loc>
-    <lastmod>2026-03-19</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-ontario-oswego-ny/</loc>
-    <lastmod>2026-03-20</lastmod>
+    <lastmod>2026-12-03</lastmod>
   </url>
   <url>
     <loc>https://lake-maps.us/lake/lake-ontario-youngstown-niagara-ny/</loc>
-    <lastmod>2026-03-19</lastmod>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-fork-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/canyon-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-conroe-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/sam-rayburn-reservoir-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-buchanan-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-lbj-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-houston-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/toledo-bend-reservoir-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-livingston-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/possum-kingdom-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-ray-hubbard-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-lewisville-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-ray-roberts-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-grapevine-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-lavon-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/cedar-creek-reservoir-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/richland-chambers-reservoir-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/joe-pool-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/belton-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/stillhouse-hollow-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-whitney-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-waco-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/somerville-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/granger-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-georgetown-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/inks-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-amistad-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/falcon-international-reservoir-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/choke-canyon-reservoir-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-corpus-christi-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/medina-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-palestine-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-tawakoni-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-o-the-pines-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/caddo-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/wright-patman-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/cooper-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-cypress-springs-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-bob-sandlin-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-limestone-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-granbury-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/eagle-mountain-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-bridgeport-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-worth-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-benbrook-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/proctor-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-brownwood-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/hubbard-creek-reservoir-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/o-h-ivie-reservoir-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-meredith-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/alan-henry-reservoir-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-kemp-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-arrowhead-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-athens-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-bastrop-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/fayette-county-reservoir-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-texana-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-marble-falls-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/navarro-mills-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/aquilla-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/pat-mayse-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-fort-phantom-hill-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-nasworthy-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/twin-buttes-reservoir-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/e-v-spence-reservoir-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/coleto-creek-reservoir-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-calaveras-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/victor-braunig-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/martin-creek-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/fairfield-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/squaw-creek-reservoir-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/bardwell-lake-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-waxahachie-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-palo-pinto-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-leon-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-mexia-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-bryan-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/gibbons-creek-reservoir-tx/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-oroville-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/folsom-lake-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-berryessa-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/clear-lake-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/big-bear-lake-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-arrowhead-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/mono-lake-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/don-pedro-reservoir-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/new-melones-lake-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/millerton-lake-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-isabella-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/castaic-lake-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-perris-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/trinity-lake-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-george-fl/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-kissimmee-fl/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-apopka-fl/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-istokpoga-fl/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-tohopekaliga-fl/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/crescent-lake-fl/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-harris-fl/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/east-lake-tohopekaliga-fl/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-griffin-fl/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-monroe-fl/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-eustis-fl/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/leech-lake-mn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/upper-red-lake-mn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/winnibigoshish-lake-mn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/rainy-lake-mn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-vermilion-mn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/gull-lake-mn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-pepin-mn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-kabetogama-mn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/petenwell-lake-wi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/castle-rock-lake-wi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-mendota-wi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-geneva-wi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-monona-wi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/chippewa-flowage-wi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/houghton-lake-mi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/torch-lake-mi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-st-clair-mi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/burt-lake-mi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/mullett-lake-mi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/higgins-lake-mi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/seneca-lake-ny/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/cayuga-lake-ny/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/oneida-lake-ny/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/chautauqua-lake-ny/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/great-sacandaga-lake-ny/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-wilson-wahiawa-hi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/waita-reservoir-hi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-martin-al/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/smith-lake-al/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/kenai-lake-ak/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-pleasant-az/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/roosevelt-lake-az/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/saguaro-lake-az/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/canyon-lake-az/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/beaver-lake-ar/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/bull-shoals-lake-ar/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-granby-co/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/horsetooth-reservoir-co/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-lillinonah-ct/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/trap-pond-de/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-allatoona-ga/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-oconee-ga/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/west-point-lake-ga/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-coeur-d-alene-id/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/tuttle-creek-lake-ks/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-barkley-ky/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/sebago-lake-me/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/liberty-reservoir-md/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/wachusett-reservoir-ma/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/sardis-lake-ms/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/table-rock-lake-mo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/fort-peck-lake-mt/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lewis-and-clark-lake-ne/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-mohave-nv/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/pyramid-lake-nv/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/squam-lake-nh/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/navajo-lake-nm/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/kerr-lake-nc/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/jordan-lake-nc/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/devils-lake-nd/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/grand-lake-ok/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/tenkiller-ferry-lake-ok/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/broken-bow-lake-ok/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/upper-klamath-lake-or/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-wallenpaupack-pa/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/allegheny-reservoir-kinzua-pa/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/worden-pond-ri/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-murray-sc/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-marion-sc/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-francis-case-sd/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/dale-hollow-lake-tn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-bomoseen-vt/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-anna-va/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-washington-wa/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/franklin-d-roosevelt-lake-wa/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/cheat-lake-wv/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/jackson-lake-wy/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/chickamauga-lake-tn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/center-hill-lake-tn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/percy-priest-lake-tn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/old-hickory-lake-tn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/douglas-lake-tn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-keowee-sc/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-jocassee-sc/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-wylie-sc/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-gaston-nc/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/falls-lake-nc/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/high-rock-lake-nc/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-sinclair-ga/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-seminole-ga/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/wheeler-lake-al/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/pickwick-lake-al/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/weiss-lake-al/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/greers-ferry-lake-ar/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/degray-lake-ar/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/keystone-lake-ok/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/skiatook-lake-ok/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/harry-s-truman-reservoir-mo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/stockton-lake-mo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/mark-twain-lake-mo/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-shelbyville-il/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/rend-lake-il/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/chain-o-lakes-il/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/grand-lake-st-marys-oh/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/salt-fork-lake-oh/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/alum-creek-lake-oh/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/patoka-lake-in/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/barren-river-lake-ky/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/flaming-gorge-reservoir-ut/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/utah-lake-ut/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/priest-lake-id/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-cascade-id/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/canyon-ferry-lake-mt/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/detroit-lake-or/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-sammamish-wa/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/bartlett-lake-az/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-blackshear-ga/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/logan-martin-lake-al/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/fort-gibson-lake-ok/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/toledo-bend-reservoir-tx-side/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/brookville-lake-in/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-greenwood-sc/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-james-nc/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/smith-lake-ar-millwood/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-hamilton-ar/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/carters-lake-ga/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/hart-lake-hartwell-ga/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/clarks-hill-lake-sc/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/watts-bar-lake-tn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/tims-ford-lake-tn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/apache-lake-az/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-mcclure-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/pine-flat-lake-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-sonoma-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/silverwood-lake-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-casitas-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/new-hogan-lake-ca/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/bear-creek-lake-ar-norfork/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-tawakoni-tx-extra/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/ferris-lake-mn-whitefish/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/otter-tail-lake-mn/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/pelican-lake-wi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/green-lake-wi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-charlevoix-mi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-gogebic-mi/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/canandaigua-lake-ny/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/keuka-lake-ny/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-placid-ny/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-talquin-fl/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-tarpon-fl/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/moses-lake-wa/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/waldo-lake-or/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-conroe-extra-livingston/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/dillon-reservoir-co/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-champagne-ny-saranac/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/big-sand-lake-tx-extra-la/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-sacajawea-nd-sakakawea-oahe-twin/</loc>
+    <lastmod>2026-12-03</lastmod>
+  </url>
+  <url>
+    <loc>https://lake-maps.us/lake/lake-meade-pa-blue-marsh/</loc>
+    <lastmod>2026-12-03</lastmod>
   </url>
 </urlset>

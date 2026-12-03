@@ -1,7 +1,9 @@
 import { LAKES_DATA } from '../data/lakes';
 import { US_STATES } from '../data/states';
 import { GUIDES_META, COMPARISON_PAIRS } from '../data/guidesMeta';
+import { METRO_CITIES } from '../data/metroCities';
 import { BASE_CANONICAL_DOMAIN, getCanonicalUrl } from './canonical';
+import { DATA_AS_OF_DATE } from './waterConditions';
 
 export const CORE_PAGES = [
   { path: '/', priority: '1.0', changefreq: 'daily' },
@@ -9,20 +11,32 @@ export const CORE_PAGES = [
   { path: '/lakes/', priority: '0.9', changefreq: 'weekly' },
   { path: '/largest-lakes/', priority: '0.8', changefreq: 'weekly' },
   { path: '/deepest-lakes/', priority: '0.8', changefreq: 'weekly' },
+  { path: '/lake-depth-charts/', priority: '0.9', changefreq: 'weekly' },
   { path: '/lake-maps/', priority: '0.9', changefreq: 'weekly' },
   { path: '/lake-fishing/', priority: '0.8', changefreq: 'weekly' },
   { path: '/lake-boating/', priority: '0.8', changefreq: 'weekly' },
   { path: '/lake-camping/', priority: '0.8', changefreq: 'weekly' },
+  { path: '/lake-water-temperature/', priority: '0.85', changefreq: 'daily' },
+  { path: '/lakes-low-water-levels/', priority: '0.85', changefreq: 'daily' },
+  { path: '/lakes-near-me/', priority: '0.85', changefreq: 'weekly' },
+  ...METRO_CITIES.map(c => ({
+    path: `/lakes-near/${c.slug}/`,
+    priority: '0.8',
+    changefreq: 'weekly',
+  })),
+  { path: '/lake-water-quality/', priority: '0.8', changefreq: 'weekly' },
+  { path: '/lake-ice-on-ice-off-dates/', priority: '0.8', changefreq: 'weekly' },
   { path: '/lake-comparisons/', priority: '0.8', changefreq: 'weekly' },
+  { path: '/compare/', priority: '0.8', changefreq: 'weekly' },
+  ...COMPARISON_PAIRS.map(p => ({
+    path: `/compare/${p.slug}/`,
+    priority: '0.8',
+    changefreq: 'weekly',
+  })),
   { path: '/guides/', priority: '0.9', changefreq: 'weekly' },
   ...GUIDES_META.map(g => ({
     path: `/guides/${g.slug}/`,
     priority: '0.85',
-    changefreq: 'weekly',
-  })),
-  ...COMPARISON_PAIRS.map(p => ({
-    path: `/compare/${p.slug}/`,
-    priority: '0.8',
     changefreq: 'weekly',
   })),
   { path: '/glossary/', priority: '0.85', changefreq: 'monthly' },
@@ -35,7 +49,7 @@ export const CORE_PAGES = [
 ];
 
 export function generateAllUrlsSitemapXml(): string {
-  const currentDate = new Date().toISOString().split('T')[0];
+  const currentDate = DATA_AS_OF_DATE || '2026-12-03';
 
   const coreEntries = CORE_PAGES.map(p => `  <url>
     <loc>${getCanonicalUrl(p.path)}</loc>
@@ -62,7 +76,7 @@ ${allEntries}
 }
 
 export function generatePagesSitemapXml(): string {
-  const currentDate = new Date().toISOString().split('T')[0];
+  const currentDate = DATA_AS_OF_DATE || '2026-12-03';
   const urlEntries = CORE_PAGES.map(p => `  <url>
     <loc>${getCanonicalUrl(p.path)}</loc>
     <lastmod>${currentDate}</lastmod>
@@ -77,7 +91,7 @@ ${urlEntries}
 }
 
 export function generateStatesSitemapXml(): string {
-  const currentDate = new Date().toISOString().split('T')[0];
+  const currentDate = DATA_AS_OF_DATE || '2026-12-03';
   const urlEntries = US_STATES.map(s => `  <url>
     <loc>${getCanonicalUrl(`/lakes/${s.slug}/`)}</loc>
     <lastmod>${currentDate}</lastmod>
@@ -95,7 +109,7 @@ export function generateLakesSitemapXml(): string {
   const indexableLakes = LAKES_DATA.filter(l => l.indexable);
   const urlEntries = indexableLakes.map(l => `  <url>
     <loc>${getCanonicalUrl(`/lake/${l.slug}/`)}</loc>
-    <lastmod>${l.lastVerified}</lastmod>
+    <lastmod>${l.lastVerified || DATA_AS_OF_DATE}</lastmod>
     <changefreq>weekly</changefreq>
     <priority>${l.featured ? '0.9' : '0.8'}</priority>
   </url>`).join('\n');
@@ -107,7 +121,7 @@ ${urlEntries}
 }
 
 export function generateSitemapIndexXml(): string {
-  const currentDate = new Date().toISOString().split('T')[0];
+  const currentDate = DATA_AS_OF_DATE || '2026-12-03';
   return `<?xml version="1.0" encoding="UTF-8"?>
 <sitemapindex xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <sitemap>
@@ -138,10 +152,17 @@ Allow: /compare/
 Allow: /lake-conditions-widget/
 Allow: /largest-lakes/
 Allow: /deepest-lakes/
+Allow: /lake-depth-charts/
 Allow: /lake-maps/
 Allow: /lake-fishing/
 Allow: /lake-boating/
 Allow: /lake-camping/
+Allow: /lake-water-temperature/
+Allow: /lakes-low-water-levels/
+Allow: /lakes-near-me/
+Allow: /lakes-near/
+Allow: /lake-water-quality/
+Allow: /lake-ice-on-ice-off-dates/
 Allow: /lake-comparisons/
 
 # Block crawl parameters, widget embeds, and internal search queries

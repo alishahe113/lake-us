@@ -1,6 +1,6 @@
 import { Lake, StateData, SeoMetadata } from '../types/lake';
 import { BASE_CANONICAL_DOMAIN, getCanonicalUrl } from './canonical';
-import { getLakeWaterConditions } from './waterConditions';
+import { DATA_AS_OF_DATE, getLakeWaterConditions } from './waterConditions';
 import { GuideMeta } from '../data/guidesMeta';
 
 /**
@@ -26,29 +26,39 @@ function trimMetaText(text: string, maxLength: number): string {
 
 /**
  * Generate SEO metadata for an individual lake or Great Lakes harbor page
- * Targets <= 60 char title centered on "water level today" and <= 155 char description.
+ * Targets <= 60 char title and <= 155 char description.
  */
 export function generateLakeSeo(lake: Lake): SeoMetadata {
   const canonicalUrl = getCanonicalUrl(`/lake/${lake.slug}/`);
   const cond = getLakeWaterConditions(lake);
   const absImage = toAbsoluteUrl(lake.image);
+  const hasGauge = lake.hasLiveGauge !== false;
 
-  // Build concise <= 60 char title centered on highest-demand "water level today" intent
-  let title = `${lake.name} Water Level Today, Map & Depth (${lake.stateCode})`;
+  // Build concise <= 60 char title centered on intent (datum/depth for ungauged natural basins)
+  let title = hasGauge
+    ? `${lake.name} Water Level Today, Map & Depth (${lake.stateCode})`
+    : `${lake.name} Depth Chart, Datum & Map (${lake.stateCode})`;
+
   if (title.length > 60) {
-    title = `${lake.name} Water Level & Map (${lake.stateCode})`;
+    title = hasGauge
+      ? `${lake.name} Water Level & Map (${lake.stateCode})`
+      : `${lake.name} Depth & Map (${lake.stateCode})`;
   }
   if (title.length > 60) {
-    title = `${lake.name} Water Level (${lake.stateCode})`;
+    title = hasGauge
+      ? `${lake.name} Water Level (${lake.stateCode})`
+      : `${lake.name} Depth (${lake.stateCode})`;
   }
   if (title.length > 60) {
-    title = trimMetaText(`${lake.name} (${lake.stateCode}) Level`, 60).replace(/\.$/, '');
+    title = trimMetaText(`${lake.name} (${lake.stateCode}) ${hasGauge ? 'Level' : 'Map'}`, 60).replace(/\.$/, '');
   }
 
   // Build concise <= 155 char meta description with live water level, wind, and depth
   const deltaPrefix = cond.levelDelta >= 0 ? '+' : '';
   const deltaStr = `${deltaPrefix}${cond.levelDelta.toFixed(1)} ft vs full pool`;
-  const rawDesc = `${lake.name} (${lake.stateCode}) water level is ${cond.currentLevel.toFixed(1)} ft (${deltaStr}). Wind ${cond.windSpeedMph} mph, ${lake.maximumDepth.toLocaleString()} ft max depth, boat ramps & map.`;
+  const rawDesc = hasGauge
+    ? `${lake.name} (${lake.stateCode}) water level is ${cond.currentLevel.toFixed(1)} ft (${deltaStr}) as of ${DATA_AS_OF_DATE}. Wind ${cond.windSpeedMph} mph, ${lake.maximumDepth.toLocaleString()} ft depth & map.`
+    : `${lake.name} (${lake.stateCode}) datum ${lake.elevation.toLocaleString()} ft MSL, ${lake.maximumDepth.toLocaleString()} ft max depth, bathymetric depth chart, boat ramps & wind forecast (${DATA_AS_OF_DATE}).`;
   const description = trimMetaText(rawDesc, 155);
 
   const breadcrumbs = [
@@ -230,6 +240,7 @@ export function generateGuideSeo(guide: GuideMeta, faqs?: { question: string; an
     { name: guide.shortTitle, path },
   ];
 
+  const guideAbsImage = toAbsoluteUrl(guide.heroImage);
   const schemas: Record<string, unknown>[] = [
     {
       '@context': 'https://schema.org',
@@ -249,7 +260,7 @@ export function generateGuideSeo(guide: GuideMeta, faqs?: { question: string; an
         name: 'Lake Maps',
         url: `${BASE_CANONICAL_DOMAIN}/`,
       },
-      image: `${BASE_CANONICAL_DOMAIN}/og-image.jpg`,
+      image: guideAbsImage,
     },
     {
       '@context': 'https://schema.org',
@@ -281,7 +292,7 @@ export function generateGuideSeo(guide: GuideMeta, faqs?: { question: string; an
     canonicalUrl,
     h1: guide.title,
     ogType: 'article',
-    ogImage: `${BASE_CANONICAL_DOMAIN}/og-image.jpg`,
+    ogImage: guideAbsImage,
     schema: schemas,
     breadcrumbs,
   };

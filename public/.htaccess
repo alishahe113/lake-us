@@ -27,13 +27,18 @@ Options -Indexes -MultiViews
   RewriteCond %{REQUEST_URI} !(/$)
   RewriteRule ^(.*)$ https://lake-maps.us/$1/ [R=301,L]
 
-  # 3. Serve physical files or directories if they exist directly (all routes are pre-rendered)
+  # 3. Serve physical files or directories if they exist directly (all indexable routes are pre-rendered)
   RewriteCond %{REQUEST_FILENAME} -f [OR]
   RewriteCond %{REQUEST_FILENAME} -d
   RewriteRule ^ - [L]
+
+  # 4. Enforce genuine HTTP 404 status for non-existent paths (prevents soft 404s)
+  RewriteCond %{REQUEST_FILENAME} !-f
+  RewriteCond %{REQUEST_FILENAME} !-d
+  RewriteRule ^ - [R=404,L]
 </IfModule>
 
-# Genuine HTTP 404 for unknown / non-existent URLs (prevents soft 404s)
+# Genuine HTTP 404 body rendered via pre-rendered 404.html
 ErrorDocument 404 /404.html
 
 # Browser Caching Headers

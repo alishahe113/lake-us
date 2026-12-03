@@ -29,6 +29,29 @@ export default defineConfig(() => {
         },
       },
     ],
+    build: {
+      rollupOptions: {
+        output: {
+          manualChunks(id) {
+            if (id.includes('node_modules/react') || id.includes('node_modules/react-dom')) {
+              return 'react-vendor';
+            }
+            if (id.includes('node_modules/leaflet')) {
+              return 'leaflet-vendor';
+            }
+            if (id.includes('node_modules/lucide-react')) {
+              return 'icons-vendor';
+            }
+            if (id.includes('/src/data/additionalLakes') || id.includes('/src/data/lakes')) {
+              return 'lakes-data';
+            }
+            if (id.includes('/src/data/stateGuides') || id.includes('/src/data/guides')) {
+              return 'guides-data';
+            }
+          },
+        },
+      },
+    },
     resolve: {
       alias: {
         '@': path.resolve(import.meta.dirname || '.', '.'),

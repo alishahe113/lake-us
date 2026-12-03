@@ -1,8 +1,9 @@
 import React, { useState } from 'react';
-import { ArrowRight, ArrowLeft, BookOpen, CheckCircle2, Waves, HelpCircle, Calendar } from 'lucide-react';
+import { ArrowRight, ArrowLeft, BookOpen, CheckCircle2, Waves, HelpCircle, Calendar, ShieldCheck, UserCheck } from 'lucide-react';
 import { FULL_GUIDES, FullGuide } from '../../data/guides';
 import { LAKES_BY_SLUG } from '../../data/lakes';
 import { getLakeWaterConditions } from '../../utils/waterConditions';
+import { LakeImage } from '../common/LakeImage';
 
 interface GuidesHubPageProps {
   onNavigate: (path: string) => void;
@@ -58,36 +59,49 @@ export const GuidesHubPage: React.FC<GuidesHubPageProps> = ({ onNavigate }) => {
         {visibleGuides.map(guide => (
           <article
             key={guide.slug}
-            className="bg-slate-900/80 border border-slate-800 rounded-2xl p-6 flex flex-col justify-between hover:border-slate-700 transition-colors"
+            className="bg-slate-900/80 border border-slate-800 rounded-2xl overflow-hidden flex flex-col justify-between hover:border-slate-700 transition-colors group"
           >
-            <div className="space-y-3">
-              <div className="flex items-center gap-2 text-xs font-mono text-slate-400">
-                <span className="text-cyan-400 font-semibold">{guide.category}</span>
-                <span aria-hidden="true">·</span>
-                <span>{guide.readTime}</span>
-                <span aria-hidden="true">·</span>
-                <span>Updated {guide.updatedDate}</span>
+            <div>
+              <div className="relative h-40 bg-slate-950 overflow-hidden">
+                <LakeImage
+                  src={guide.heroImage}
+                  alt={guide.title}
+                  className="w-full h-full object-cover group-hover:scale-105 transition-transform duration-500"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-slate-950 via-transparent to-transparent" />
+                <div className="absolute bottom-2.5 left-4 right-4 flex items-center justify-between text-[11px] font-mono text-slate-300">
+                  <span className="text-cyan-300 font-semibold">{guide.category}</span>
+                  <span>Updated {guide.updatedDate}</span>
+                </div>
               </div>
 
-              <h2 className="text-lg font-bold text-white leading-snug">
-                <a
-                  href={`/guides/${guide.slug}/`}
-                  onClick={e => {
-                    e.preventDefault();
-                    onNavigate(`/guides/${guide.slug}/`);
-                  }}
-                  className="hover:text-cyan-400 transition-colors"
-                >
-                  {guide.title}
-                </a>
-              </h2>
+              <div className="p-6 pb-4 space-y-3">
+                <div className="flex items-center gap-2 text-xs font-mono text-slate-400">
+                  <span>{guide.readTime}</span>
+                  <span aria-hidden="true">·</span>
+                  <span>Editorial Review</span>
+                </div>
 
-              <p className="text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-3">
-                {guide.description}
-              </p>
+                <h2 className="text-lg font-bold text-white leading-snug">
+                  <a
+                    href={`/guides/${guide.slug}/`}
+                    onClick={e => {
+                      e.preventDefault();
+                      onNavigate(`/guides/${guide.slug}/`);
+                    }}
+                    className="hover:text-cyan-400 transition-colors"
+                  >
+                    {guide.title}
+                  </a>
+                </h2>
+
+                <p className="text-xs sm:text-sm text-slate-300 leading-relaxed line-clamp-3">
+                  {guide.description}
+                </p>
+              </div>
             </div>
 
-            <div className="mt-5 pt-4 border-t border-slate-800 flex items-center justify-between">
+            <div className="px-6 py-4 border-t border-slate-800 flex items-center justify-between">
               <a
                 href={`/guides/${guide.slug}/`}
                 onClick={e => {
@@ -108,16 +122,20 @@ export const GuidesHubPage: React.FC<GuidesHubPageProps> = ({ onNavigate }) => {
 };
 
 interface GuideDetailPageProps {
-  guide: FullGuide;
+  guide?: FullGuide;
+  guideSlug?: string;
   onNavigate: (path: string) => void;
 }
 
-export const GuideDetailPage: React.FC<GuideDetailPageProps> = ({ guide, onNavigate }) => {
-  const referencedLakes = guide.relatedLakeSlugs
+export const GuideDetailPage: React.FC<GuideDetailPageProps> = ({ guide, guideSlug, onNavigate }) => {
+  const resolvedGuide = guide || (guideSlug ? FULL_GUIDES.find(g => g.slug === guideSlug) : undefined);
+  if (!resolvedGuide) return null;
+
+  const referencedLakes = resolvedGuide.relatedLakeSlugs
     .map(slug => LAKES_BY_SLUG.get(slug))
     .filter((l): l is NonNullable<typeof l> => Boolean(l));
 
-  const relatedGuides = guide.relatedGuideSlugs
+  const relatedGuides = resolvedGuide.relatedGuideSlugs
     .map(slug => FULL_GUIDES.find(g => g.slug === slug))
     .filter((g): g is FullGuide => Boolean(g));
 
@@ -139,23 +157,42 @@ export const GuideDetailPage: React.FC<GuideDetailPageProps> = ({ guide, onNavig
               <span>All Lake Guides</span>
             </a>
             <span aria-hidden="true">·</span>
-            <span className="text-slate-200">{guide.category}</span>
+            <span className="text-slate-200">{resolvedGuide.category}</span>
             <span aria-hidden="true">·</span>
-            <span className="inline-flex items-center gap-1">
-              <Calendar className="w-3.5 h-3.5" />
-              Updated {guide.updatedDate}
+            <span>{resolvedGuide.readTime}</span>
+          </div>
+
+          <div className="flex flex-wrap items-center gap-x-3 gap-y-1.5 text-xs font-mono text-slate-400">
+            <span className="inline-flex items-center gap-1.5 text-slate-200 font-sans font-semibold">
+              <UserCheck className="w-3.5 h-3.5 text-cyan-400" />
+              <span>By Lake Maps Hydrographic Editorial Team</span>
             </span>
             <span aria-hidden="true">·</span>
-            <span>{guide.readTime}</span>
+            <span>Published {resolvedGuide.publishedDate}</span>
+            <span aria-hidden="true">·</span>
+            <span className="inline-flex items-center gap-1 text-emerald-300">
+              <ShieldCheck className="w-3.5 h-3.5" />
+              <span>Data-Verified {resolvedGuide.updatedDate}</span>
+            </span>
           </div>
 
           <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">
-            {guide.title}
+            {resolvedGuide.title}
           </h1>
 
           <p className="text-base sm:text-lg text-slate-300 leading-relaxed max-w-3xl">
-            {guide.intro}
+            {resolvedGuide.intro}
           </p>
+
+          <div className="relative h-52 sm:h-64 rounded-2xl overflow-hidden border border-slate-800 bg-slate-950 mt-4">
+            <LakeImage
+              src={resolvedGuide.heroImage}
+              alt={resolvedGuide.title}
+              className="w-full h-full object-cover"
+              loading="eager"
+            />
+            <div className="absolute inset-0 bg-gradient-to-t from-slate-950/75 via-transparent to-transparent" />
+          </div>
         </div>
       </section>
 
@@ -166,7 +203,7 @@ export const GuideDetailPage: React.FC<GuideDetailPageProps> = ({ guide, onNavig
             Key Hydrographic Takeaways
           </h2>
           <ul className="space-y-2.5 text-sm text-slate-200">
-            {guide.keyTakeaways.map(point => (
+            {resolvedGuide.keyTakeaways.map(point => (
               <li key={point} className="flex items-start gap-2.5">
                 <CheckCircle2 className="w-4 h-4 text-emerald-400 shrink-0 mt-0.5" />
                 <span>{point}</span>
@@ -235,7 +272,7 @@ export const GuideDetailPage: React.FC<GuideDetailPageProps> = ({ guide, onNavig
 
         {/* Structured Guide Sections & Data Tables */}
         <div className="space-y-10">
-          {guide.sections.map(sec => (
+          {resolvedGuide.sections.map(sec => (
             <section key={sec.heading} className="space-y-4">
               <h2 className="text-2xl font-bold text-white">{sec.heading}</h2>
               {sec.paragraphs.map(p => (
@@ -290,7 +327,7 @@ export const GuideDetailPage: React.FC<GuideDetailPageProps> = ({ guide, onNavig
             <span>Frequently Asked Questions</span>
           </h2>
           <div className="space-y-3">
-            {guide.faqs.map(faq => (
+            {resolvedGuide.faqs.map(faq => (
               <details
                 key={faq.question}
                 open

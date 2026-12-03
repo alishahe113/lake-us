@@ -5,12 +5,18 @@ import {
   ArrowRight,
   Filter,
   Search,
-  Activity
+  Activity,
+  Waves,
+  Ruler,
+  ExternalLink,
+  ShieldCheck,
+  BookOpen
 } from 'lucide-react';
 import { StateData, Lake } from '../../types/lake';
 import { StateMap } from '../map/StateMap';
 import { LakeImage } from '../common/LakeImage';
 import { getLakeWaterConditions } from '../../utils/waterConditions';
+import { STATE_GUIDES } from '../../data/stateGuides';
 
 interface StateDetailProps {
   state: StateData;
@@ -34,8 +40,11 @@ export const StateDetail: React.FC<StateDetailProps> = ({ state, lakes, onNaviga
       return a.name.localeCompare(b.name);
     });
 
-  const largestLake = lakes.length > 0 ? [...lakes].sort((a, b) => b.surfaceArea - a.surfaceArea)[0] : null;
-  const deepestLake = lakes.length > 0 ? [...lakes].sort((a, b) => b.maximumDepth - a.maximumDepth)[0] : null;
+  const topLargest = [...lakes].sort((a, b) => b.surfaceArea - a.surfaceArea).slice(0, 5);
+  const topDeepest = [...lakes].sort((a, b) => b.maximumDepth - a.maximumDepth).slice(0, 5);
+  const largestLake = topLargest[0] || null;
+  const deepestLake = topDeepest[0] || null;
+  const stateGuide = STATE_GUIDES[state.code];
 
   return (
     <div className="min-h-screen bg-[#07090E] text-slate-100 pb-20">
@@ -164,6 +173,75 @@ export const StateDetail: React.FC<StateDetailProps> = ({ state, lakes, onNaviga
                   })}
                 </tbody>
               </table>
+            </div>
+          </section>
+        )}
+
+        {/* Top Largest & Top Deepest Lakes in State */}
+        {lakes.length > 0 && (
+          <section aria-labelledby="state-rankings-heading" className="grid grid-cols-1 lg:grid-cols-2 gap-6">
+            <div className="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-4">
+              <div className="flex items-center justify-between">
+                <h2 id="state-rankings-heading" className="text-lg sm:text-xl font-bold text-white flex items-center gap-2">
+                  <Waves className="w-5 h-5 text-cyan-400" />
+                  <span>Largest Lakes in {state.name}</span>
+                </h2>
+                <span className="text-xs font-mono text-slate-400">By Surface Acres</span>
+              </div>
+              <ol className="divide-y divide-slate-800/80 text-xs sm:text-sm">
+                {topLargest.map((lk, idx) => (
+                  <li key={lk.slug} className="py-2.5 flex items-center justify-between gap-3">
+                    <div className="flex items-center gap-3 min-w-0">
+                      <span className="font-mono font-bold text-cyan-400 w-5">#{idx + 1}</span>
+                      <a
+                        href={`/lake/${lk.slug}/`}
+                        onClick={e => {
+                          e.preventDefault();
+                          onNavigate(`/lake/${lk.slug}/`);
+                        }}
+                        className="font-semibold text-white hover:text-cyan-300 truncate"
+                      >
+                        {lk.name}
+                      </a>
+                    </div>
+                    <span className="font-mono tabular-nums text-slate-300 shrink-0">
+                      {lk.surfaceArea.toLocaleString()} ac
+                    </span>
+                  </li>
+                ))}
+              </ol>
+            </div>
+
+            <div className="bg-slate-900/70 border border-slate-800 rounded-2xl p-6 space-y-4">
+              <div className="flex items-center justify-between">
+                <h2 className="text-lg sm:text-xl font-bold text-white flex items-center gap-2">
+                  <Ruler className="w-5 h-5 text-blue-400" />
+                  <span>Deepest Lakes in {state.name}</span>
+                </h2>
+                <span className="text-xs font-mono text-slate-400">By Max Sounding</span>
+              </div>
+              <ol className="divide-y divide-slate-800/80 text-xs sm:text-sm">
+                {topDeepest.map((lk, idx) => (
+                  <li key={lk.slug} className="py-2.5 flex items-center justify-between gap-3">
+                    <div className="flex items-center gap-3 min-w-0">
+                      <span className="font-mono font-bold text-blue-400 w-5">#{idx + 1}</span>
+                      <a
+                        href={`/lake/${lk.slug}/`}
+                        onClick={e => {
+                          e.preventDefault();
+                          onNavigate(`/lake/${lk.slug}/`);
+                        }}
+                        className="font-semibold text-white hover:text-blue-300 truncate"
+                      >
+                        {lk.name}
+                      </a>
+                    </div>
+                    <span className="font-mono tabular-nums text-slate-300 shrink-0">
+                      {lk.maximumDepth.toLocaleString()} ft
+                    </span>
+                  </li>
+                ))}
+              </ol>
             </div>
           </section>
         )}
@@ -329,26 +407,115 @@ export const StateDetail: React.FC<StateDetailProps> = ({ state, lakes, onNaviga
           )}
         </section>
 
-        {/* State Lake FAQ */}
-        <section aria-labelledby="state-faq-heading" className="bg-slate-900/60 border border-slate-800 p-6 sm:p-8 rounded-2xl">
-          <h2 id="state-faq-heading" className="text-xl sm:text-2xl font-bold text-white mb-4">
-            Frequently Asked Questions about Lakes in {state.name}
-          </h2>
-          <div className="space-y-4 text-xs sm:text-sm text-slate-300">
-            <div>
-              <h3 className="font-semibold text-white mb-1">What is the largest lake in {state.name}?</h3>
-              <p>
-                {largestLake
+        {/* State Watershed Overview, Monitoring Agencies & AIS Boating Rules */}
+        {stateGuide && (
+          <section aria-labelledby="state-watershed-heading" className="bg-slate-900/60 border border-slate-800 rounded-2xl p-6 sm:p-8 space-y-6">
+            <div className="flex flex-wrap items-start justify-between gap-4 border-b border-slate-800 pb-4">
+              <div>
+                <div className="text-xs font-mono uppercase tracking-wider text-cyan-400">
+                  Regional Hydrology &amp; State Authority Sources
+                </div>
+                <h2 id="state-watershed-heading" className="text-xl sm:text-2xl font-bold text-white mt-1">
+                  {state.name} Watershed Overview &amp; Boating Rules
+                </h2>
+              </div>
+              {stateGuide.relatedGuideSlug && (
+                <a
+                  href={`/guides/${stateGuide.relatedGuideSlug}/`}
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate(`/guides/${stateGuide.relatedGuideSlug}/`);
+                  }}
+                  className="inline-flex items-center gap-1.5 px-3.5 py-2 rounded-xl bg-cyan-600 hover:bg-cyan-500 text-xs font-semibold text-white transition-colors"
+                >
+                  <BookOpen className="w-3.5 h-3.5" />
+                  <span>Read {state.name} Water &amp; Boating Guide</span>
+                </a>
+              )}
+            </div>
+
+            <div className="grid grid-cols-1 lg:grid-cols-3 gap-6 text-xs sm:text-sm text-slate-300 leading-relaxed">
+              <div className="lg:col-span-2 space-y-4">
+                <div>
+                  <h3 className="text-sm font-bold text-white mb-1.5">Major River Basins &amp; Level Operations</h3>
+                  <p>{stateGuide.watershedOverview}</p>
+                </div>
+                <div>
+                  <h3 className="text-sm font-bold text-white mb-1.5 flex items-center gap-1.5">
+                    <ShieldCheck className="w-4 h-4 text-emerald-400" />
+                    <span>Boating Laws &amp; Aquatic Invasive Species (AIS)</span>
+                  </h3>
+                  <p>{stateGuide.boatingAndAisRules}</p>
+                </div>
+                <div>
+                  <h3 className="text-sm font-bold text-white mb-1.5">Public Ramp Access &amp; Fisheries</h3>
+                  <p>{stateGuide.fishingAndAccessNotes}</p>
+                </div>
+              </div>
+
+              <div className="bg-slate-950/70 border border-slate-800 rounded-xl p-4 space-y-3 h-fit">
+                <div className="text-xs font-bold uppercase tracking-wider text-cyan-400">
+                  Official {state.code} Data Sources
+                </div>
+                <ul className="space-y-3 text-xs">
+                  {stateGuide.primaryAgencies.map(ag => (
+                    <li key={ag.name} className="border-b border-slate-800/80 pb-2.5 last:border-b-0 last:pb-0">
+                      <a
+                        href={ag.url}
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        className="font-semibold text-white hover:text-cyan-300 inline-flex items-center gap-1"
+                      >
+                        <span>{ag.name}</span>
+                        <ExternalLink className="w-3 h-3 text-cyan-400 shrink-0" />
+                      </a>
+                      <div className="text-slate-400 mt-0.5">{ag.role}</div>
+                    </li>
+                  ))}
+                </ul>
+              </div>
+            </div>
+          </section>
+        )}
+
+        {/* State Lake FAQ (Rendered Open in Initial SSR HTML) */}
+        <section aria-labelledby="state-faq-heading" className="space-y-4">
+          <div className="flex items-center justify-between">
+            <h2 id="state-faq-heading" className="text-xl sm:text-2xl font-bold text-white">
+              Frequently Asked Questions about Lakes in {state.name}
+            </h2>
+            <span className="text-xs font-mono text-slate-400">
+              {(stateGuide?.faqs.length || 2)} answers
+            </span>
+          </div>
+          <div className="space-y-3">
+            {(stateGuide?.faqs || [
+              {
+                question: `What is the largest lake in ${state.name}?`,
+                answer: largestLake
                   ? `${largestLake.name} is the largest lake in ${state.name} documented in our directory, spanning roughly ${largestLake.surfaceArea.toLocaleString()} acres.`
-                  : `${state.name} contains numerous natural and impoundment basins monitored by state wildlife agencies.`}
-              </p>
-            </div>
-            <div>
-              <h3 className="font-semibold text-white mb-1">How many lakes does {state.name} have?</h3>
-              <p>
-                Hydrological surveys catalog approximately {state.lakeCountEstimate.toLocaleString()} named lakes, reservoirs, and ponds across {state.name}; Lake Maps publishes full bathymetry and gauge pages for profiled waters with agency data.
-              </p>
-            </div>
+                  : `${state.name} contains numerous natural and impoundment basins monitored by state wildlife agencies.`,
+              },
+              {
+                question: `How many lakes does ${state.name} have?`,
+                answer: `Hydrological surveys catalog approximately ${state.lakeCountEstimate.toLocaleString()} named lakes, reservoirs, and ponds across ${state.name}; Lake Maps publishes full bathymetry and gauge pages for profiled waters with agency data.`,
+              },
+            ]).map(faq => (
+              <details
+                key={faq.question}
+                open
+                className="border border-slate-800 rounded-xl bg-slate-900/70 overflow-hidden group"
+              >
+                <summary className="list-none py-3.5 px-4 font-semibold text-white flex items-center justify-between gap-4 hover:bg-slate-800/40 transition-colors cursor-pointer select-none text-sm sm:text-base">
+                  <span>{faq.question}</span>
+                  <span className="text-cyan-400 text-lg font-mono group-open:hidden">+</span>
+                  <span className="text-cyan-400 text-lg font-mono hidden group-open:inline">−</span>
+                </summary>
+                <div className="px-4 pb-4 pt-1 text-xs sm:text-sm text-slate-300 leading-relaxed border-t border-slate-800/60">
+                  {faq.answer}
+                </div>
+              </details>
+            ))}
           </div>
         </section>
       </div>

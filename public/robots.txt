@@ -4,23 +4,30 @@ Allow: /
 Allow: /water-level-calculator/
 Allow: /lake/
 Allow: /lakes/
-Allow: /largest-lakes/
-Allow: /deepest-lakes/
-Allow: /lake-maps/
-Allow: /lake-fishing/
-Allow: /lake-boating/
-Allow: /lake-camping/
-Allow: /lake-comparisons/
 Allow: /guides/
 Allow: /glossary/
 Allow: /compare/
 Allow: /lake-conditions-widget/
+Allow: /largest-lakes/
+Allow: /deepest-lakes/
+Allow: /lake-depth-charts/
+Allow: /lake-maps/
+Allow: /lake-fishing/
+Allow: /lake-boating/
+Allow: /lake-camping/
+Allow: /lake-water-temperature/
+Allow: /lakes-low-water-levels/
+Allow: /lakes-near-me/
+Allow: /lakes-near/
+Allow: /lake-water-quality/
+Allow: /lake-ice-on-ice-off-dates/
+Allow: /lake-comparisons/
 
-# Block internal search query parameters and embed iframe endpoints to protect crawl budget
+# Block crawl parameters, widget embeds, and internal search queries
 Disallow: /*?*
 Disallow: /widget/
 Disallow: /api/
 Disallow: /_dev/
 
-# XML Sitemap
+# Sitemaps
 Sitemap: https://lake-maps.us/sitemap.xml

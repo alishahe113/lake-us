@@ -20,10 +20,10 @@ export const FULL_GUIDES: FullGuide[] = [
   {
     ...GUIDES_META[0], // lake-mead-water-level-today
     intro:
-      'Lake Mead, impounded behind Hoover Dam on the Nevada–Arizona border, is the largest man-made reservoir in the United States by maximum volume (28.94 million acre-feet at full pool). Tracking Lake Mead water level today against its 1,221.4 ft full pool and 895 ft dead pool benchmarks is essential for houseboaters, launch planning, and Lower Colorado Basin water watchers.',
+      'Lake Mead, impounded behind Hoover Dam on the Nevada–Arizona border, is the largest man-made reservoir in the United States by maximum volume (28.94 million acre-feet at 1,229.0 ft spillway crest / 1,221.4 ft conservation pool). Tracking Lake Mead water level today (1,041.4 ft MSL as of December 2026) against 895 ft dead pool is essential for houseboaters, launch planning, and Lower Colorado Basin water watchers.',
     keyTakeaways: [
-      'Full conservation pool elevation sits at 1,221.4 ft MSL; dead pool (below Hoover Dam lowest intake) is 895.0 ft MSL.',
-      'Bureau of Reclamation Tier 1/2/3 shortage allocations are anchored around 1,075 ft, 1,050 ft, and 1,025 ft MSL January projections.',
+      'Spillway crest stands at 1,229.0 ft MSL (top of normal conservation storage at 1,221.4 ft MSL); dead pool (lowest Hoover Dam intake) is 895.0 ft MSL.',
+      'As of December 3, 2026, Bureau of Reclamation telemetry logs Lake Mead near 1,041.38 ft MSL (~187.6 ft below spillway datum).',
       'Only concrete ramps extending below 1,040 ft (such as Hemenway Harbor and Callville Bay extensions) remain reliably operational during multi-year drawdowns.',
     ],
     sections: [
@@ -34,9 +34,10 @@ export const FULL_GUIDES: FullGuide[] = [
         ],
         tableHeaders: ['Operational Elevation', 'Feet MSL', 'Hydrologic & Boating Significance'],
         tableRows: [
-          ['Full Pool (Spillway Crest)', '1,221.4 ft', 'Maximum design storage (~28.9M acre-feet); all historic marinas submerged to design depth'],
+          ['Spillway Crest Datum', '1,229.0 ft', 'Maximum structural dam crest (~28.9M acre-feet capacity)'],
+          ['Full Conservation Pool', '1,221.4 ft', 'Top of authorized normal conservation storage'],
           ['Tier 1 Shortage Trigger', '1,075.0 ft', 'Lower Basin statutory delivery cuts begin for AZ, NV, and Mexico'],
-          ['Current Conservation Range', '1,055–1,068 ft', 'Extended launch aprons open at Hemenway Harbor and Callville Bay; Echo Bay courtesy docks dry'],
+          ['Current Dec 2026 Level', '1,041.4 ft', 'Extended launch aprons open at Hemenway Harbor and Callville Bay; Echo Bay courtesy docks dry'],
           ['Minimum Power Pool', '950.0 ft', 'Hoover Dam hydroelectric turbines lose head efficiency and risk cavitation'],
           ['Dead Pool Elevation', '895.0 ft', 'Water can no longer flow downstream by gravity through Hoover Dam intakes'],
         ],
@@ -56,11 +57,11 @@ export const FULL_GUIDES: FullGuide[] = [
     faqs: [
       {
         question: 'What is full pool on Lake Mead?',
-        answer: 'Full pool on Lake Mead is 1,221.4 feet above mean sea level (MSL), which represents approximately 28.9 million acre-feet of storage when the reservoir reaches the Hoover Dam spillway crest.',
+        answer: 'Hoover Dam spillway crest datum is 1,229.0 feet MSL, with top of authorized normal conservation storage at 1,221.4 feet MSL (~28.9 million acre-feet total capacity).',
       },
       {
-        question: 'Which Lake Mead boat ramps are open at lower water levels?',
-        answer: 'Hemenway Harbor in Nevada and South Cove in Arizona maintain extended concrete aprons designed to operate well below 1,055 ft MSL, alongside Callville Bay Marina launches.',
+        question: 'Which Lake Mead boat ramps are open at 1,041 ft MSL?',
+        answer: 'Hemenway Harbor in Nevada and South Cove in Arizona maintain extended articulated concrete aprons engineered to operate down below 1,040 ft MSL, alongside Callville Bay Marina launches.',
       },
       {
         question: 'What is Lake Mead dead pool elevation?',
@@ -424,7 +425,440 @@ export const FULL_GUIDES: FullGuide[] = [
         answer: 'A cryptodepression is a lake whose bottom lies below mean sea level even though its water surface is above sea level—for example, Lake Superior’s floor extends more than 730 feet below sea level.',
       },
     ],
-    relatedGuideSlugs: ['lake-mead-water-level-today', 'lake-powell-water-level-today', 'ice-thickness-safety-chart'],
+      relatedGuideSlugs: ['lake-mead-water-level-today', 'lake-powell-water-level-today', 'ice-thickness-safety-chart'],
+  },
+  {
+    ...GUIDES_META[10], // how-to-read-a-lake-depth-map
+    intro:
+      'Understanding bathymetric depth charts separates guesswork from precision navigation and structure fishing. Whether inspecting contour rings on a natural alpine lake or submerged river bends inside a flood-control reservoir, depth isolines reveal drop-offs, shallow shoals, and fish-holding ledges at a glance.',
+    keyTakeaways: [
+      'Closely spaced contour lines signify steep vertical underwater drop-offs and cliff ledges; wide-spaced contours mean flat littoral shelves.',
+      'All bathymetric charts are calibrated to a reference datum—check current water level departure against Full Pool before trusting shallow shoal depths.',
+      'Old submerged creek channels and roadbeds inside reservoirs act as four-season fish migration highways.',
+    ],
+    sections: [
+      {
+        heading: 'Core Bathymetric Contour Features Explained',
+        paragraphs: [
+          'Every lake depth chart translates 3D basin floor topography onto a 2D coordinate plane using equal-depth lines (isobaths).',
+        ],
+        tableHeaders: ['Chart Pattern', 'Underwater Topography', 'Boating & Angling Significance'],
+        tableRows: [
+          ['Tightly Packed Lines', 'Steep cliff wall or channel edge', 'Primary summer/winter ambush ledges; safe vertical deep anchorage'],
+          ['Wide Concentric Rings', 'Gradual sand/mud flat', 'Spring spawning flats; watch propeller draft during low water'],
+          ['V-Shaped Bends', 'Submerged creek channel', 'High-percentage winter suspension lanes and boat trail paths'],
+          ['Isolated Closed Circles', 'Hump, reef, or sunken island', 'Top offshore walleye/smallmouth structure; mark shoals near surface'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What do close lines on a lake depth chart mean?',
+        answer: 'Closely spaced bathymetric contour lines indicate rapid depth change—such as a steep rocky drop-off, dam wall, or submerged river channel edge.',
+      },
+      {
+        question: 'Do depth charts adjust automatically when water levels drop?',
+        answer: 'No. Static depth charts are calibrated to full pool or Low Water Datum (LWD). Subtract any negative departure (for instance, -8 ft below full pool) from charted depths.',
+      },
+    ],
+    relatedGuideSlugs: ['deepest-lakes-in-each-state', 'boat-launch-etiquette-ramp-fees', 'california-lake-levels'],
+  },
+  {
+    ...GUIDES_META[11], // lake-ice-safety-by-state
+    intro:
+      'While safe clear ice thickness follows universal physics (4 inches minimum for foot travel), northern states govern ice fishing shanty removal deadlines, vehicle spacing, and winter aeration marking under distinct DNR statutes.',
+    keyTakeaways: [
+      'Minnesota, Wisconsin, Michigan, and North Dakota enforce clear spring ice-shelter removal deadlines (generally early-to-mid March by latitude zone).',
+      'Southern reservoirs like Lake Lanier and Lake Travis remain ice-free all year; deep alpine basins like Tahoe and Chelan never freeze solid.',
+      'Always double minimum required clear-ice inches when encountering opaque white snow-slush ice.',
+    ],
+    sections: [
+      {
+        heading: 'Northern Ice-Fishing State Shanty Rules & Benchmarks',
+        paragraphs: [
+          'Verify regional DNR zone dates before towing wheelhouses onto border lakes like Lake of the Woods or Lake Champlain.',
+        ],
+        tableHeaders: ['State', 'Governing Agency', 'Typical Safe Foot Ice Window', 'Shelter Removal Rule'],
+        tableRows: [
+          ['Minnesota', 'Minnesota DNR', 'Dec – Mid March', 'Zone dates: early March (South) to March 31 (Lake of the Woods)'],
+          ['Wisconsin', 'Wisconsin DNR', 'Dec – March', 'South/North zone removal dates in early-to-mid March'],
+          ['Michigan', 'Michigan DNR', 'Jan – March', 'Remove overnight shelters by March 15–31 depending on peninsula'],
+          ['North Dakota', 'ND Game & Fish', 'Dec – March', 'Permanent houses must be off public waters by March 15'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'When do ice houses have to be off Minnesota lakes?',
+        answer: 'Overnight shelters must be removed in early March across southern/central Minnesota and by March 31 on northern border waters like Lake of the Woods.',
+      },
+      {
+        question: 'Can you drive a pickup on 8 inches of lake ice?',
+        answer: 'No. State DNRs specify a minimum of 12 to 15 inches of clear, solid blue ice before driving medium pickup trucks onto frozen lakes.',
+      },
+    ],
+    relatedGuideSlugs: ['ice-thickness-safety-chart', 'deepest-lakes-in-each-state', 'monthly-lake-levels-december-2026'],
+  },
+  {
+    ...GUIDES_META[12], // best-swimming-lakes-us
+    intro:
+      'America’s top swimming lakes combine naturally low turbidity, sandy littoral beaches, gentle nearshore drop-offs, and warm summer thermoclines—avoiding harmful algal blooms and muddy silt flats.',
+    keyTakeaways: [
+      'Lake Tahoe (Emerald Bay/Sand Harbor) and Torch Lake (MI) deliver unmatched Caribbean-blue clarity.',
+      'Bear Lake (UT/ID), Lake George (NY), and Flathead Lake (MT) pair crisp mountain watersheds with sandy state-park swim beaches.',
+      'Check daily local health advisories for cyanobacteria or E. coli before swimming shallow warm coves in late summer.',
+    ],
+    sections: [
+      {
+        heading: 'Top Ranked Clear-Water US Swimming Lakes',
+        paragraphs: [
+          'Secchi clarity measurements and designated public beach access highlight the nation’s finest freshwater swimming spots:',
+        ],
+        tableHeaders: ['Lake', 'State', 'Secchi Clarity', 'Peak Swim Water Temp'],
+        tableRows: [
+          ['Lake Tahoe', 'CA / NV', '60 – 75 ft', '64°F – 68°F (July–Aug)'],
+          ['Torch Lake', 'MI', '25 – 35 ft', '70°F – 74°F (July–Aug)'],
+          ['Bear Lake', 'UT / ID', '18 – 28 ft', '68°F – 72°F (July–Aug)'],
+          ['Lake George', 'NY', '25 – 35 ft', '72°F – 76°F (July–Aug)'],
+          ['Summersville Lake', 'WV', '20 – 40 ft', '76°F – 81°F (July–Aug)'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is the clearest swimming lake in the United States?',
+        answer: 'Lake Tahoe and Crater Lake have the deepest clarity (60–100+ ft), while Crater Lake limits swimming strictly to Cleetwood Cove (~55°F cold water).',
+      },
+      {
+        question: 'Are life jackets recommended for open-lake swimming?',
+        answer: 'Yes—cold-water shock in deep alpine lakes like Tahoe or Chelan and boat traffic near non-buoyed shores make bright swim buoys and life jackets smart precautions.',
+      },
+    ],
+    relatedGuideSlugs: ['best-kayaking-lakes-us', 'safe-wind-speeds-boating', 'how-to-read-a-lake-depth-map'],
+  },
+  {
+    ...GUIDES_META[13], // best-kayaking-lakes-us
+    intro:
+      'Great kayaking lakes balance sheltered wind protection, intricate cove shorelines, wildlife viewing, and calm electric-only or no-wake zones away from heavy wake-boat traffic.',
+    keyTakeaways: [
+      'Reelfoot Lake (TN) and Caddo Lake (TX/LA) showcase surreal baldcypress paddle trails sheltered from high winds.',
+      'Lake Crescent (WA) and Lake Ouachita (AR) pair pristine undeveloped shorelines with island camping.',
+      'Avoid crossing wide Great Lakes expanses whenever sustained winds exceed 12 mph or gusts reach 18+ mph.',
+    ],
+    sections: [
+      {
+        heading: 'Top Flatwater Kayaking & SUP Basins by Region',
+        paragraphs: [
+          'Choose protected coves and electric-only park ponds whenever afternoon gusts build above 15 mph:',
+        ],
+        tableHeaders: ['Lake', 'State', 'Paddling Highlight', 'Motor Rules'],
+        tableRows: [
+          ['Reelfoot Lake', 'TN', 'Baldcypress knees & winter eagle trails', 'Low-speed stump channels'],
+          ['Lake Crescent', 'WA', '60-ft emerald Olympic Park clarity', 'Strict quiet speed zones'],
+          ['Lake Ouachita', 'AR', '200+ uninhabited National Forest islands', 'Open reservoir (calm mornings)'],
+          ['Lums Pond', 'DE', 'Shaded flatwater woodland cove trails', 'Electric/non-motorized only'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What wind speed is unsafe for kayaking on a lake?',
+        answer: 'Sustained winds of 13–17 mph or gusts of 18+ mph create tough headwinds and whitecaps for recreational kayaks and paddleboards.',
+      },
+      {
+        question: 'Where can you kayak through cypress trees?',
+        answer: 'Reelfoot Lake in Tennessee, Caddo Lake in Texas/Louisiana, and Trap Pond in Delaware feature navigable cypress forest paddle trails.',
+      },
+    ],
+    relatedGuideSlugs: ['safe-wind-speeds-boating', 'best-swimming-lakes-us', 'best-sailing-lakes-us'],
+  },
+  {
+    ...GUIDES_META[14], // california-lake-levels
+    intro:
+      'California water storage hinges on Sierra Nevada snowpack captured in massive Central Valley Project and State Water Project foothill reservoirs—led by Shasta Lake, Lake Oroville, Folsom Lake, San Luis Reservoir, and Lake Berryessa.',
+    keyTakeaways: [
+      'California Data Exchange Center (CDEC) tracks real-time storage in acre-feet and % of historical average across major dams.',
+      'Foothill reservoirs refill heavily from December–May before agricultural summer irrigation draws levels down June–October.',
+      'Lake Tahoe elevation tracks against its 6,223.0 ft natural rim and 6,229.1 ft legal maximum datum.',
+    ],
+    sections: [
+      {
+        heading: 'Major California Reservoir Benchmarks',
+        paragraphs: [
+          'Compare gross storage capacity, full pool datum, and operating authority for California’s premier reservoirs:',
+        ],
+        tableHeaders: ['Lake / Reservoir', 'Agency', 'Full Pool Datum', 'Max Depth'],
+        tableRows: [
+          ['Lake Shasta', 'USBR (CVP)', '1,067.0 ft MSL', '517 ft'],
+          ['Lake Oroville', 'California DWR (SWP)', '900.0 ft MSL', '770 ft'],
+          ['Folsom Lake', 'USBR (CVP)', '466.0 ft MSL', '266 ft'],
+          ['Lake Tahoe', 'USGS / TRPA', '6,229.1 ft MSL (legal max)', '1,645 ft'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'What is full pool at Lake Oroville?',
+        answer: 'Lake Oroville reaches top of spillway / conservation pool at 900.0 feet MSL, holding roughly 3.54 million acre-feet.',
+      },
+      {
+        question: 'Do California lakes require mussel inspections?',
+        answer: 'Yes. Tahoe, Folsom, Berryessa, Casitas, and Cachuma require pre-launch quagga/zebra mussel inspection checks.',
+      },
+    ],
+    relatedGuideSlugs: ['lake-mead-water-level-today', 'monthly-lake-levels-december-2026', 'best-swimming-lakes-us'],
+  },
+  {
+    ...GUIDES_META[15], // florida-lake-levels
+    intro:
+      'Florida freshwater basins respond rapidly to tropical wet-season rainfall (June–October) and winter dry seasons. Tracking Herbert Hoover Dike pool levels on Lake Okeechobee and Kissimmee Chain water control gates helps bass anglers navigate shallow hydrilla flats safely.',
+    keyTakeaways: [
+      'USACE Jacksonville District manages Lake Okeechobee generally between 12.5 ft and 15.5 ft NGVD29.',
+      'Shallow 9-foot average depths mean modest 2-foot drops can restrict shallow upper marsh channels.',
+      'SFWMD operates water control locks linking Lake Tohopekaliga, Cypress Lake, Hatchineha, and Lake Kissimmee.',
+    ],
+    sections: [
+      {
+        heading: 'Florida Major Lake Operating Datums',
+        paragraphs: [
+          'Review key elevation benchmarks across South and Central Florida’s premier bass and crappie fisheries:',
+        ],
+        tableHeaders: ['Lake', 'Basin', 'Normal Operating Elevation', 'Surface Acres'],
+        tableRows: [
+          ['Lake Okeechobee', 'Everglades Headwaters (USACE)', '13.0 – 15.5 ft', '467,200 ac'],
+          ['Lake Kissimmee', 'SFWMD Kissimmee Chain', '49.0 – 52.5 ft', '34,948 ac'],
+          ['Lake Tohopekaliga', 'Osceola County (SFWMD)', '52.0 – 55.0 ft', '18,810 ac'],
+          ['Lake George', 'St. Johns River (SJRWMD)', '0.5 – 2.5 ft (tidal influenced)', '46,000 ac'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Who manages Lake Okeechobee water level?',
+        answer: 'The U.S. Army Corps of Engineers Jacksonville District manages Lake Okeechobee releases alongside the South Florida Water Management District.',
+      },
+      {
+        question: 'What is the best time to launch on Lake Kissimmee?',
+        answer: 'Year-round concrete ramps at Camp Mack, Kissimmee State Park, and Joe Overstreet Landing remain open across normal seasonal pools.',
+      },
+    ],
+    relatedGuideSlugs: ['texas-lake-levels', 'georgia-lake-levels', 'monthly-lake-levels-december-2026'],
+  },
+  {
+    ...GUIDES_META[16], // arizona-lake-levels
+    intro:
+      'Arizona boaters track two distinct telemetry networks: Bureau of Reclamation Lower Colorado River dams (Mead, Mohave, Havasu) and Salt River Project (SRP) reservoirs serving Greater Phoenix (Roosevelt, Apache, Canyon, Saguaro).',
+    keyTakeaways: [
+      'Lake Havasu remains remarkably steady (~446–450 ft MSL) year-round regardless of upstream Lake Mead drought.',
+      'Theodore Roosevelt Lake fluctuates heavily with winter Mogollon Rim snowmelt before summer Verde/Salt irrigation draws.',
+      'Lake Pleasant (Central Arizona Project) fills each winter via canal pumping before summer recreational drawdowns.',
+    ],
+    sections: [
+      {
+        heading: 'Arizona Major Reservoir Elevations & Authorities',
+        paragraphs: [
+          'Verify ramp extensions and SRP percent-full capacity before towing desert cruisers:',
+        ],
+        tableHeaders: ['Reservoir', 'Operator', 'Full Pool Datum', 'Max Depth'],
+        tableRows: [
+          ['Lake Havasu', 'Bureau of Reclamation', '450.0 ft MSL', '90 ft'],
+          ['Theodore Roosevelt Lake', 'Salt River Project (SRP)', '2,151.0 ft MSL', '280 ft'],
+          ['Lake Pleasant', 'CAP / Maricopa County', '1,702.0 ft MSL', '260 ft'],
+          ['Saguaro Lake', 'Salt River Project (SRP)', '1,530.0 ft MSL', '128 ft'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does Lake Havasu drop like Lake Mead?',
+        answer: 'No. Lake Havasu acts as a diversion pool behind Parker Dam for Los Angeles and Phoenix aqueducts, holding near 446–450 ft year-round.',
+      },
+      {
+        question: 'Which Phoenix-area lake is largest?',
+        answer: 'Theodore Roosevelt Lake (~18,000+ acres at full conservation pool) is the largest reservoir wholly inside Arizona.',
+      },
+    ],
+    relatedGuideSlugs: ['lake-mead-water-level-today', 'lake-powell-water-level-today', 'california-lake-levels'],
+  },
+  {
+    ...GUIDES_META[17], // oklahoma-lake-levels
+    intro:
+      'Oklahoma ranks near the top nationwide for shoreline miles thanks to more than 200 Army Corps and GRDA reservoirs across the Red, Canadian, Arkansas, and Grand river valleys.',
+    keyTakeaways: [
+      'USACE Tulsa District manages Eufaula, Texoma, Keystone, Tenkiller, and Broken Bow flood-control stages.',
+      'Grand River Dam Authority (GRDA) publishes live gauges for Grand Lake O’ the Cherokees and Lake Hudson.',
+      'Watch summer blue-green algae advisories on shallow western prairie lakes during sustained August heatwaves.',
+    ],
+    sections: [
+      {
+        heading: 'Major Oklahoma Reservoir Conservation Datums',
+        paragraphs: [
+          'Compare normal conservation elevation and size across Oklahoma’s top navigable waters:',
+        ],
+        tableHeaders: ['Lake', 'Authority', 'Conservation Pool', 'Surface Area'],
+        tableRows: [
+          ['Lake Eufaula', 'USACE Tulsa District', '585.0 ft MSL', '102,200 ac'],
+          ['Lake Texoma', 'USACE Tulsa District', '617.0 ft MSL', '89,000 ac'],
+          ['Grand Lake', 'GRDA', '744.0 ft MSL', '46,500 ac'],
+          ['Broken Bow Lake', 'USACE Tulsa District', '599.5 ft MSL', '14,200 ac'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'How high does Lake Texoma flood during heavy spring rains?',
+        answer: 'Texoma’s flood pool climbs up to 640.0 ft MSL (+23 ft above normal 617.0 ft conservation pool) before Denison Dam spillway gates open.',
+      },
+      {
+        question: 'Does Broken Bow Lake have public boat ramps?',
+        answer: 'Yes—Beavers Bend State Park, Stevens Gap, and Carson Creek offer concrete multi-lane launches.',
+      },
+    ],
+    relatedGuideSlugs: ['texas-lake-levels', 'fishing-license-by-state', 'monthly-lake-levels-december-2026'],
+  },
+  {
+    ...GUIDES_META[18], // georgia-lake-levels
+    intro:
+      'Georgia lake levels balance winter flood protection, Buford and Savannah hydropower releases, and municipal water supply for Greater Atlanta along the Chattahoochee, Etowah, Oconee, and Savannah corridors.',
+    keyTakeaways: [
+      'Lake Lanier targets 1,071.0 ft summer pool and 1,070.0 ft winter guide curve; Lake Allatoona drops 17 ft every winter (840 ft to 823 ft).',
+      'Georgia Power operates pumped-storage Lake Oconee (435.0 ft steady band) and Lake Sinclair.',
+      'USACE Savannah District manages Hartwell (660 ft) and Clarks Hill / Thurmond (330 ft).',
+    ],
+    sections: [
+      {
+        heading: 'Georgia Reservoir Pool Guides Compared',
+        paragraphs: [
+          'Check conservation curves across major northern Georgia waters before launching:',
+        ],
+        tableHeaders: ['Reservoir', 'Operator', 'Summer Pool', 'Winter Guide'],
+        tableRows: [
+          ['Lake Lanier', 'USACE Mobile', '1,071.0 ft MSL', '1,070.0 ft MSL'],
+          ['Lake Allatoona', 'USACE Mobile', '840.0 ft MSL', '823.0 ft MSL'],
+          ['Lake Hartwell', 'USACE Savannah', '660.0 ft MSL', '656.0 ft MSL'],
+          ['Lake Oconee', 'Georgia Power', '435.0 ft MSL', '435.0 ft MSL (steady)'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Why does Lake Oconee stay so steady compared to Lake Allatoona?',
+        answer: 'Georgia Power operates Wallace Dam between Lake Oconee and Lake Sinclair as a closed pumped-storage hydro system, keeping Oconee within ~1.5 feet of 435.0 ft year-round.',
+      },
+      {
+        question: 'Where do you check official Lake Allatoona ramps?',
+        answer: 'USACE Mobile District posts daily elevation and ramp opening advisories; deep ramps like Victoria and Red Top Mountain handle low winter pools.',
+      },
+    ],
+    relatedGuideSlugs: ['lake-lanier-full-pool-explained', 'boat-launch-etiquette-ramp-fees', 'monthly-lake-levels-december-2026'],
+  },
+  {
+    ...GUIDES_META[19], // boat-launch-etiquette-ramp-fees
+    intro:
+      'Smooth boat ramp launches start in the prep staging lane—not on the concrete apron. Checking USACE $5 day-use passes, Clean-Drain-Dry AIS inspections, and low-water end-of-ramp drop-offs prevents trailer damage and weekend backups.',
+    keyTakeaways: [
+      'Unstrap stern tie-downs, install the transom drain plug, load coolers/gear, and raise outboard trim in the staging parking lot BEFORE backing onto the ramp.',
+      'Federal USACE ramps accept $5 daily day-use passes, $40 annual Corps passes, and America the Beautiful Senior/Access passes.',
+      'Never power-load trailers onto shallow dirt ramps—it carves giant washout holes right behind concrete slabs.',
+    ],
+    sections: [
+      {
+        heading: 'Pre-Launch Ramp Checklist & Fee Agencies',
+        paragraphs: [
+          'Follow five-minute staging habits and check applicable ramp fee systems before backing down:',
+        ],
+        tableHeaders: ['Ramp Operator', 'Typical Fee', 'Accepted Annual Pass'],
+        tableRows: [
+          ['U.S. Army Corps of Engineers', '$5 / day per vehicle+trailer', 'USACE Annual Day Use Pass ($40) or America the Beautiful Senior/Access'],
+          ['State Parks Ramps', '$5 – $15 / day', 'State Park Annual Vehicle Sticker'],
+          ['State Fish & Wildlife (TWRA/NCWRC)', 'Often Free ($0)', 'Covered by state fishing license or boat registration'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Does the National Parks America the Beautiful pass work at USACE ramps?',
+        answer: 'The Standard Interagency Pass covers National Park/NPS ramps (like Lake Mead & Glen Canyon), while USACE ramps honor Senior/Access/Military America the Beautiful passes or USACE annual passes.',
+      },
+      {
+        question: 'Should you put your drain plug in before backing down the ramp?',
+        answer: 'Always install the transom drain plug in the staging lot—never leave the drain plug loose during highway transport (illegal in most states) or forget it at launch.',
+      },
+    ],
+    relatedGuideSlugs: ['safe-wind-speeds-boating', 'lake-powell-water-level-today', 'georgia-lake-levels'],
+  },
+  {
+    ...GUIDES_META[20], // fishing-license-by-state
+    intro:
+      'Major river reservoirs like Lake Texoma, Toledo Bend, Lake Mead, Lake Champlain, and Kentucky Lake cross state boundaries. Knowing where reciprocal border licenses cover both shores—and where a second license or boundary stamp is mandatory—saves anglers steep out-of-state citations.',
+    keyTakeaways: [
+      'Lake Texoma offers a dedicated $12 Texoma Lake Special License valid across both TX and OK sides.',
+      'Toledo Bend and Caddo Lake honor either a valid Texas OR Louisiana license boat-to-boat across the main basin.',
+      'Lake Mead, Mohave, and Havasu allow reciprocal Nevada/Arizona/California shoreline or boat fishing with an inexpensive Colorado River Special Use Stamp.',
+    ],
+    sections: [
+      {
+        heading: 'Major U.S. Border Lakes Reciprocal License Summary',
+        paragraphs: [
+          'Verify whether your boat can cross mid-channel state lines legally on these multi-state reservoirs:',
+        ],
+        tableHeaders: ['Border Lake', 'States Shared', 'Reciprocal Rule Summary'],
+        tableRows: [
+          ['Lake Texoma', 'TX / OK', 'Dedicated Lake Texoma License covers full lake; without it, state line rules apply'],
+          ['Toledo Bend', 'TX / LA', 'Reciprocal main-lake boundary honor for TX and LA resident/nonresident licenses'],
+          ['Lake Mead & Mohave', 'NV / AZ', 'Home-state license + Colorado River Special Use Stamp covers boat angling across border'],
+          ['Lake Champlain', 'VT / NY', 'Most main-lake boundary waters accept either VT or NY license (excl. inland bays/tribs)'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Can I fish the Oklahoma side of Lake Texoma with a Texas license?',
+        answer: 'Only if you hold the Lake Texoma Special Fishing License OR an Oklahoma non-resident fishing license; a standard Texas freshwater license alone covers Texas waters.',
+      },
+      {
+        question: 'Do you need two licenses on Toledo Bend Reservoir?',
+        answer: 'No. Under the Sabine River reciprocal agreement, valid Texas or Louisiana fishing licenses cover boat anglers across the shared main reservoir.',
+      },
+    ],
+    relatedGuideSlugs: ['oklahoma-lake-levels', 'texas-lake-levels', 'lake-mead-water-level-today'],
+  },
+  {
+    ...GUIDES_META[21], // monthly-lake-levels-december-2026
+    intro:
+      'Our December 3, 2026 monthly hydrologic briefing summarizes national reservoir storage entering winter: stable California Shasta/Oroville baseline storage, ongoing multi-year Colorado Basin conservation at Lake Mead (1,041.38 ft) and Lake Powell (3,560.42 ft), Southeast USACE winter flood-buffer pools, and early upper-Midwest ice formation.',
+    keyTakeaways: [
+      'Lake Mead holds near 1,041.38 ft MSL (187.6 ft below spillway datum) while Lake Powell sits near 3,560.42 ft MSL.',
+      'Southeast USACE reservoirs (Lanier, Hartwell, Allatoona, Cumberland) hold lower winter guide curves ahead of January–March rainstorms.',
+      'Northern lakes including Lake of the Woods, Devils Lake, and Upper Red Lake enter early ice-cover season—always check 4-inch clear ice locally.',
+    ],
+    sections: [
+      {
+        heading: 'December 2026 National Reservoir Snapshot Benchmarks',
+        paragraphs: [
+          'Consolidated benchmark elevations recorded across key federal and state gauge stations as of December 3, 2026:',
+        ],
+        tableHeaders: ['Lake / Reservoir', 'State', 'Dec 3, 2026 Elevation', 'Full Pool Datum', 'Gauge Authority'],
+        tableRows: [
+          ['Lake Mead', 'NV / AZ', '1,041.38 ft', '1,229.0 ft spillway', 'USBR 09421000'],
+          ['Lake Powell', 'UT / AZ', '3,560.42 ft', '3,700.0 ft', 'USBR 09379901'],
+          ['Lake Oroville', 'CA', '824.50 ft', '900.0 ft', 'CDEC ORO'],
+          ['Lake Lanier', 'GA', '1,070.48 ft', '1,071.0 ft', 'USGS 02334430'],
+          ['Lake Travis', 'TX', '663.10 ft', '681.0 ft', 'USGS 08154510'],
+        ],
+      },
+    ],
+    faqs: [
+      {
+        question: 'Are Southeast boat ramps still open during December winter pools?',
+        answer: 'Yes. Deep concrete USACE ramps on Lanier, Hartwell, Kentucky Lake, and Texoma remain ice-free and operable throughout winter.',
+      },
+      {
+        question: 'When will Lake Powell and Lake Mead next experience peak inflows?',
+        answer: 'Upper Colorado River snowmelt peaks annually between May and July following winter Rocky Mountain snowfall accumulation.',
+      },
+    ],
+    relatedGuideSlugs: ['lake-mead-water-level-today', 'california-lake-levels', 'ice-thickness-safety-chart'],
   },
 ];
 

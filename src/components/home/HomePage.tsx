@@ -584,7 +584,7 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
           <div className="bg-slate-900/70 border border-slate-800 p-6 rounded-2xl space-y-4 flex flex-col justify-between">
             <div className="space-y-3">
               <div className="flex items-center justify-between">
-                <h2 className="text-lg font-bold text-white">Water Level Guides, Glossary &amp; Embeds</h2>
+                <h2 className="text-lg font-bold text-white">Water Level Guides, Glossary &amp; Hubs</h2>
                 <a
                   href="/guides/"
                   onClick={e => {
@@ -593,42 +593,98 @@ export const HomePage: React.FC<HomePageProps> = ({ onNavigate, onOpenSearch }) 
                   }}
                   className="text-xs text-cyan-400 hover:underline font-semibold"
                 >
-                  All 10 Guides →
+                  All 22 Guides →
                 </a>
               </div>
               <div className="space-y-2 text-xs">
                 <a
-                  href="/guides/lake-mead-water-level-today/"
+                  href="/lake-depth-charts/"
                   onClick={e => {
                     e.preventDefault();
-                    onNavigate('/guides/lake-mead-water-level-today/');
+                    onNavigate('/lake-depth-charts/');
                   }}
-                  className="flex items-center justify-between p-2.5 rounded-lg bg-slate-950/70 border border-slate-800 hover:border-slate-700 text-slate-200 hover:text-cyan-300"
+                  className="flex items-center justify-between p-2.5 rounded-lg bg-slate-950/70 border border-slate-800 hover:border-cyan-500/60 text-cyan-300 hover:text-cyan-200 font-semibold"
                 >
-                  <span>Lake Mead Water Level Today: Chart, History &amp; Ramps</span>
+                  <span>Lake Depth Charts &amp; Bathymetric Contour Profiles</span>
                   <ArrowRight className="w-3.5 h-3.5 shrink-0" />
                 </a>
                 <a
-                  href="/guides/lake-lanier-full-pool-explained/"
+                  href="/lakes-near-me/"
                   onClick={e => {
                     e.preventDefault();
-                    onNavigate('/guides/lake-lanier-full-pool-explained/');
+                    onNavigate('/lakes-near-me/');
                   }}
                   className="flex items-center justify-between p-2.5 rounded-lg bg-slate-950/70 border border-slate-800 hover:border-slate-700 text-slate-200 hover:text-cyan-300"
                 >
-                  <span>Lake Lanier Full Pool (1,071 ft) &amp; Drawdown Explained</span>
+                  <span>Lakes Near Me &amp; 20 US Metro City Distance Finders</span>
                   <ArrowRight className="w-3.5 h-3.5 shrink-0" />
                 </a>
+                <a
+                  href="/lakes-low-water-levels/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lakes-low-water-levels/');
+                  }}
+                  className="flex items-center justify-between p-2.5 rounded-lg bg-slate-950/70 border border-slate-800 hover:border-slate-700 text-slate-200 hover:text-cyan-300"
+                >
+                  <span>Low Water Levels &amp; Reservoir Drawdown Tracker</span>
+                  <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                </a>
+                <a
+                  href="/lake-water-temperature/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lake-water-temperature/');
+                  }}
+                  className="flex items-center justify-between p-2.5 rounded-lg bg-slate-950/70 border border-slate-800 hover:border-slate-700 text-slate-200 hover:text-cyan-300"
+                >
+                  <span>US Lake Water Temperature Map, Clarity &amp; Ice Dates</span>
+                  <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                </a>
+              </div>
+              <div className="flex flex-wrap gap-2 pt-1 text-[11px]">
+                <a
+                  href="/lake-water-quality/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lake-water-quality/');
+                  }}
+                  className="text-cyan-400 hover:underline"
+                >
+                  Water Clarity
+                </a>
+                <span className="text-slate-600">·</span>
+                <a
+                  href="/lake-ice-on-ice-off-dates/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lake-ice-on-ice-off-dates/');
+                  }}
+                  className="text-cyan-400 hover:underline"
+                >
+                  Ice-On / Ice-Off Dates
+                </a>
+                <span className="text-slate-600">·</span>
                 <a
                   href="/glossary/"
                   onClick={e => {
                     e.preventDefault();
                     onNavigate('/glossary/');
                   }}
-                  className="flex items-center justify-between p-2.5 rounded-lg bg-slate-950/70 border border-slate-800 hover:border-slate-700 text-slate-200 hover:text-cyan-300"
+                  className="text-cyan-400 hover:underline"
                 >
-                  <span>Hydrology Glossary: Full Pool, Seiche, Acre-Feet &amp; Knots</span>
-                  <ArrowRight className="w-3.5 h-3.5 shrink-0" />
+                  Hydrology Glossary
+                </a>
+                <span className="text-slate-600">·</span>
+                <a
+                  href="/compare/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/compare/');
+                  }}
+                  className="text-cyan-400 hover:underline"
+                >
+                  10 Comparisons
                 </a>
               </div>
             </div>

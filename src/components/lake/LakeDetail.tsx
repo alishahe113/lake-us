@@ -22,6 +22,7 @@ import {
 import { Lake } from '../../types/lake';
 import { LakeMap } from '../map/LakeMap';
 import { LakeConditionsVisualizer } from './LakeConditionsVisualizer';
+import { BathymetricDepthChart } from './BathymetricDepthChart';
 import { LAKES_DATA } from '../../data/lakes';
 import { getCanonicalUrl } from '../../utils/canonical';
 import { LakeImage } from '../common/LakeImage';
@@ -46,30 +47,36 @@ function getSeasonalFishingPatterns(lake: Lake) {
   const isShallowTidalOrMarsh = lake.maximumDepth <= 35 && lake.latitude < 33;
 
   if (isGreatLakes) {
+    const primaryFish = lake.fishSpecies.slice(0, 3).join(', ') || 'salmon and lake trout';
+    const primaryMarina = lake.marinas[0] || lake.name;
+    const primaryRamp = lake.boatRamps[0] || `${lake.state} public launch`;
+    const cityLabel = lake.cities[0]?.name || lake.county;
+    const channelFt = lake.harborSpecs?.channelDepthFt || 20;
+
     return [
       {
         season: 'Spring (March – May)',
-        phase: 'Nearshore Thermal Bar',
+        phase: `${cityLabel} Nearshore Warming`,
         color: 'text-emerald-400',
-        body: `Shoreline warming along tributaries, pierheads, and sandbars concentrates coho salmon, brown trout, and staging walleye in 8–25 ft near warm river plumes.`,
+        body: `Spring thermal plumes outside ${primaryMarina} draw ${primaryFish} into shallow 10–25 ft coastal bars along ${lake.county} County. Boats launching from ${primaryRamp} troll flatline crankbaits and flasher rigs along shoreline color lines.`,
       },
       {
         season: 'Summer (June – August)',
-        phase: 'Offshore Thermocline',
+        phase: `${lake.stateCode} Offshore Thermocline`,
         color: 'text-amber-400',
-        body: `Chinook salmon, lake trout, and steelhead suspend along offshore thermal breaks (40–90 ft down over 80–200+ ft water). Trollers rely on downriggers, dipsey divers, and flasher-fly spreads.`,
+        body: `Summer stratification pushes feeding schools into deeper offshore contour breaks outside the ${channelFt}-ft ${cityLabel} shipping corridor. Downrigger spreads set between 40–90 ft target cold-water salmonids and cool bottom reefs.`,
       },
       {
         season: 'Autumn (Sept – November)',
-        phase: 'Tributary Staging & Reefs',
+        phase: `${cityLabel} Breakwall Staging`,
         color: 'text-cyan-400',
-        body: `Mature salmonids stage outside harbor breakwaters before ascending feeder rivers while fall walleye and yellow perch school heavily on shallow reefs.`,
+        body: `Cooling autumn squalls bring mature spawners inside harbor approaches near ${lake.parks[0] || primaryMarina}, concentrating tributary runs and nearshore jigging along rock riprap and pierheads.`,
       },
       {
         season: 'Winter (Dec – February)',
-        phase: 'River Steelhead & Harbors',
+        phase: `${cityLabel} Harbor Basin & Thermal Flows`,
         color: 'text-blue-400',
-        body: `Protected harbor basins and sheltered bays may form nearshore ice during sustained cold snaps (never venture near open shipping lanes or moving Niagara/pierhead currents).`,
+        body: `Sheltered backwaters inside ${primaryMarina} offer cold-weather trout action during calm windows, while open main-lake navigation corridors require heavy-weather vigilance.`,
       },
     ];
   }
@@ -219,10 +226,14 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
           <div className="flex flex-col lg:flex-row lg:items-end justify-between gap-6">
             <div>
               <h1 className="text-3xl sm:text-4xl lg:text-5xl font-extrabold tracking-tight text-white leading-tight">
-                {lake.name} Water Level, Wind & Map ({lake.stateCode})
+                {lake.hasLiveGauge === false
+                  ? `${lake.name} Bathymetric Depth, Datum & Map (${lake.stateCode})`
+                  : `${lake.name} Water Level, Wind & Map (${lake.stateCode})`}
               </h1>
               <p className="mt-3 text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed">
-                Current water level vs. full pool, wind gust advisory status, bathymetric depth ({lake.maximumDepth.toLocaleString()} ft max), public boat ramps, and shoreline recreation guide.
+                {lake.hasLiveGauge === false
+                  ? `Seasonal datum reference, bathymetric depth contours (${lake.maximumDepth.toLocaleString()} ft max), wind forecast, and public access guide.`
+                  : `Current water level vs. full pool, wind gust advisory status, bathymetric depth (${lake.maximumDepth.toLocaleString()} ft max), public boat ramps, and shoreline recreation guide.`}
               </p>
             </div>
 
@@ -442,6 +453,62 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
                 </a>
               </div>
             </section>
+
+            {/* 1b. Bathymetric Depth Chart & Contour Profile */}
+            <BathymetricDepthChart lake={lake} onNavigate={onNavigate} />
+
+            {/* 1c. Harbor Marine Geometry & Fetch Exposure (Great Lakes Harbor Sector Pages) */}
+            {lake.harborSpecs && (
+              <section
+                aria-labelledby="harbor-geometry-heading"
+                className="bg-slate-900/90 border border-slate-800 rounded-2xl p-5 sm:p-7 space-y-5"
+              >
+                <div className="flex flex-wrap items-start justify-between gap-3 border-b border-slate-800 pb-4">
+                  <div>
+                    <div className="text-xs font-mono uppercase tracking-wider text-cyan-400">
+                      Local Marine Geometry &amp; Fetch Profile
+                    </div>
+                    <h2 id="harbor-geometry-heading" className="text-xl sm:text-2xl font-bold text-white mt-1 flex items-center gap-2">
+                      <Anchor className="w-5 h-5 text-cyan-400" />
+                      <span>Harbor Marine Geometry &amp; Fetch Exposure</span>
+                    </h2>
+                  </div>
+                  <span className="text-xs font-mono text-slate-300 bg-slate-950 border border-slate-800 px-3 py-1 rounded-lg">
+                    Entrance Depth: {lake.harborSpecs.channelDepthFt} ft LWD
+                  </span>
+                </div>
+
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-3 text-xs">
+                  <div className="bg-slate-950/70 border border-slate-800 rounded-xl p-3.5">
+                    <div className="text-slate-400 mb-1">Basin Aspect</div>
+                    <div className="font-bold text-white">{lake.harborSpecs.basinDirection}</div>
+                  </div>
+                  <div className="bg-slate-950/70 border border-slate-800 rounded-xl p-3.5">
+                    <div className="text-slate-400 mb-1">Federal Channel Depth</div>
+                    <div className="font-bold text-cyan-300 font-mono tabular-nums">
+                      {lake.harborSpecs.channelDepthFt} ft ({(lake.harborSpecs.channelDepthFt * 0.3048).toFixed(1)} m)
+                    </div>
+                  </div>
+                  <div className="bg-slate-950/70 border border-slate-800 rounded-xl p-3.5">
+                    <div className="text-slate-400 mb-1">Breakwater Protection</div>
+                    <div className="font-bold text-white">{lake.harborSpecs.breakwaterType}</div>
+                  </div>
+                  <div className="bg-slate-950/70 border border-slate-800 rounded-xl p-3.5">
+                    <div className="text-slate-400 mb-1">Primary Fetch Hazard</div>
+                    <div className="font-bold text-amber-300">{lake.harborSpecs.primaryFetchHazard}</div>
+                  </div>
+                </div>
+
+                <div className="text-sm text-slate-300 leading-relaxed bg-slate-950/50 border border-slate-800 rounded-xl p-4 space-y-3">
+                  <p>{lake.harborSpecs.harborNotes}</p>
+                  {lake.harborSpecs.harborDetailsParagraphs?.map(para => (
+                    <p key={para} className="text-slate-300 leading-relaxed">
+                      {para}
+                    </p>
+                  ))}
+                </div>
+              </section>
+            )}
 
             {/* 2. Where is [Lake Name]? */}
             <section aria-labelledby="location-heading" className="bg-slate-900/60 border border-slate-800 p-6 sm:p-8 rounded-2xl">
@@ -693,19 +760,27 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
               {/* Navigation & AIS Requirements */}
               <div className="bg-slate-900/50 border border-slate-800 rounded-xl p-5 text-xs text-slate-300 space-y-3">
                 <h3 className="font-bold text-sm flex items-center gap-2 text-cyan-400">
-                  <ShieldCheck className="w-4 h-4" /> Navigation Rules & Aquatic Invasive Species (AIS)
+                  <ShieldCheck className="w-4 h-4" /> Navigation Rules &amp; Aquatic Invasive Species (AIS)
                 </h3>
                 <div className="grid grid-cols-1 md:grid-cols-2 gap-4 pt-1">
                   <div className="space-y-1">
-                    <span className="font-semibold text-slate-200 block">No-Wake & Buffer Zones</span>
+                    <span className="font-semibold text-slate-200 block">
+                      {lake.harborSpecs ? `${lake.name} Breakwater & Channel Transit` : 'No-Wake & Buffer Zones'}
+                    </span>
                     <p className="text-slate-400 leading-relaxed">
-                      Observe mandatory 100–200 ft idle-speed buffers around public launch ramps, fuel docks, marinas, bridges, and swimmers. Verify launch depth clearances if elevation is below normal full pool.
+                      {lake.harborSpecs
+                        ? `Maintain idle speed past ${lake.marinas.slice(0, 2).join(' and ')} slips and monitor commercial vessel traffic in the ${lake.harborSpecs.channelDepthFt}-ft ${lake.cities[0]?.name || lake.county} approach channel.`
+                        : 'Observe mandatory 100–200 ft idle-speed buffers around public launch ramps, fuel docks, marinas, bridges, and swimmers. Verify launch depth clearances if elevation is below normal full pool.'}
                     </p>
                   </div>
                   <div className="space-y-1">
-                    <span className="font-semibold text-slate-200 block">Safety Gear & Aquatic Invasive Species (AIS)</span>
+                    <span className="font-semibold text-slate-200 block">
+                      {lake.harborSpecs ? `${lake.state} Vessel Equipment & AIS Decontamination` : 'Safety Gear & Aquatic Invasive Species (AIS)'}
+                    </span>
                     <p className="text-slate-400 leading-relaxed">
-                      Coast Guard-approved PFDs are required for every person aboard. Boaters must complete Clean, Drain, and Dry aquatic invasive species (AIS) decontamination before launching to block zebra/quagga mussels and hydrilla.
+                      {lake.harborSpecs
+                        ? `Federal inland navigation lights, VHF Ch. 16 watch, and ${lake.state} Aquatic Invasive Species (AIS) Clean-Drain-Dry bilge inspections apply before moving boats from ${lake.cities[0]?.name || lake.county} ramps to inland lakes.`
+                        : 'Coast Guard-approved PFDs are required for every person aboard. Boaters must complete Clean, Drain, and Dry aquatic invasive species (AIS) decontamination before launching to block zebra/quagga mussels and hydrilla.'}
                     </p>
                   </div>
                 </div>
@@ -899,6 +974,19 @@ export const LakeDetail: React.FC<LakeDetailProps> = ({ lake, onNavigate }) => {
                 <span>Reference Guides & Tools</span>
               </h3>
               <ul className="space-y-2 text-xs">
+                <li>
+                  <a
+                    href="/lake-depth-charts/"
+                    onClick={e => {
+                      e.preventDefault();
+                      onNavigate('/lake-depth-charts/');
+                    }}
+                    className="text-slate-300 hover:text-cyan-400 flex items-center justify-between py-1"
+                  >
+                    <span>US Lake Depth Charts Directory</span>
+                    <ArrowRight className="w-3 h-3 text-slate-500" />
+                  </a>
+                </li>
                 <li>
                   <a
                     href={`/lake-comparisons/`}

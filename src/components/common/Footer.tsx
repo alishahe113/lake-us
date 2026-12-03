@@ -106,6 +106,42 @@ export const Footer: React.FC<FooterProps> = ({
               </li>
               <li>
                 <a
+                  href="/lake-depth-charts/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lake-depth-charts/');
+                  }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer text-cyan-300 block"
+                >
+                  Lake Depth Charts &amp; Bathymetry
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/lakes-near-me/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lakes-near-me/');
+                  }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
+                >
+                  Lakes Near Me &amp; Metro Hubs
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/lakes-low-water-levels/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lakes-low-water-levels/');
+                  }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
+                >
+                  Low Water Levels Tracker
+                </a>
+              </li>
+              <li>
+                <a
                   href="/largest-lakes/"
                   onClick={e => {
                     e.preventDefault();
@@ -130,26 +166,14 @@ export const Footer: React.FC<FooterProps> = ({
               </li>
               <li>
                 <a
-                  href="/compare/lake-lanier-vs-lake-hartwell/"
+                  href="/compare/"
                   onClick={e => {
                     e.preventDefault();
-                    onNavigate('/compare/lake-lanier-vs-lake-hartwell/');
+                    onNavigate('/compare/');
                   }}
                   className="hover:text-cyan-400 transition-colors cursor-pointer block"
                 >
-                  Lake Lanier vs Lake Hartwell
-                </a>
-              </li>
-              <li>
-                <a
-                  href="/compare/lake-mead-vs-lake-powell/"
-                  onClick={e => {
-                    e.preventDefault();
-                    onNavigate('/compare/lake-mead-vs-lake-powell/');
-                  }}
-                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
-                >
-                  Lake Mead vs Lake Powell
+                  Head-to-Head Lake Comparisons (10)
                 </a>
               </li>
               <li>
@@ -194,7 +218,43 @@ export const Footer: React.FC<FooterProps> = ({
                   }}
                   className="hover:text-cyan-400 transition-colors cursor-pointer text-cyan-300 block"
                 >
-                  Water Level &amp; Wind Guides (10)
+                  Water Level &amp; Wind Guides (22)
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/lake-water-temperature/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lake-water-temperature/');
+                  }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
+                >
+                  US Lake Water Temperature Map
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/lake-water-quality/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lake-water-quality/');
+                  }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
+                >
+                  Water Clarity &amp; Algae Advisories
+                </a>
+              </li>
+              <li>
+                <a
+                  href="/lake-ice-on-ice-off-dates/"
+                  onClick={e => {
+                    e.preventDefault();
+                    onNavigate('/lake-ice-on-ice-off-dates/');
+                  }}
+                  className="hover:text-cyan-400 transition-colors cursor-pointer block"
+                >
+                  Ice-On &amp; Ice-Off Dates
                 </a>
               </li>
               <li>

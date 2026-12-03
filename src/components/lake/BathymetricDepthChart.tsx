@@ -1,5 +1,5 @@
-import React, { useState } from 'react';
-import { Layers, Ruler, Info, ArrowRight } from 'lucide-react';
+import React, { useRef, useState } from 'react';
+import { Layers, Ruler, Info, ArrowRight, Download } from 'lucide-react';
 import { Lake } from '../../types/lake';
 
 interface BathymetricDepthChartProps {
@@ -23,6 +23,25 @@ interface ContourStratum {
 export const BathymetricDepthChart: React.FC<BathymetricDepthChartProps> = ({ lake, onNavigate }) => {
   const [activeRingIndex, setActiveRingIndex] = useState<number>(3);
   const [units, setUnits] = useState<'ft' | 'm'>('ft');
+  const svgRef = useRef<SVGSVGElement>(null);
+
+  const handleDownloadSvg = () => {
+    if (!svgRef.current || typeof window === 'undefined') return;
+    const serializer = new XMLSerializer();
+    let svgString = serializer.serializeToString(svgRef.current);
+    if (!svgString.includes('xmlns="http://www.w3.org/2000/svg"')) {
+      svgString = svgString.replace('<svg', '<svg xmlns="http://www.w3.org/2000/svg"');
+    }
+    const blob = new Blob([svgString], { type: 'image/svg+xml;charset=utf-8' });
+    const url = URL.createObjectURL(blob);
+    const link = document.createElement('a');
+    link.href = url;
+    link.download = `${lake.slug}-depth-chart.svg`;
+    document.body.appendChild(link);
+    link.click();
+    document.body.removeChild(link);
+    URL.revokeObjectURL(url);
+  };
 
   const maxDepth = Math.max(10, lake.maximumDepth);
   const avgDepth = lake.averageDepth || Math.round(maxDepth * 0.36);
@@ -116,7 +135,7 @@ export const BathymetricDepthChart: React.FC<BathymetricDepthChartProps> = ({ la
           <p className="text-xs text-slate-400 mt-1">{sourceCaption}</p>
         </div>
 
-        <div className="flex items-center gap-2">
+        <div className="flex flex-wrap items-center gap-2">
           <div className="inline-flex items-center bg-slate-950 p-1 rounded-lg border border-slate-800 text-xs">
             <button
               type="button"
@@ -138,6 +157,16 @@ export const BathymetricDepthChart: React.FC<BathymetricDepthChartProps> = ({ la
             </button>
           </div>
 
+          <button
+            type="button"
+            onClick={handleDownloadSvg}
+            className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg bg-slate-950 hover:bg-slate-800 text-xs font-semibold text-slate-200 border border-slate-700 cursor-pointer transition-colors"
+            title={`Download ${lake.name} bathymetric depth chart as SVG`}
+          >
+            <Download className="w-3.5 h-3.5 text-cyan-400" />
+            <span>Download SVG</span>
+          </button>
+
           {onNavigate && (
             <a
               href="/lake-depth-charts/"
@@ -158,10 +187,11 @@ export const BathymetricDepthChart: React.FC<BathymetricDepthChartProps> = ({ la
         {/* SVG Bathymetric Contour Chart */}
         <div className="lg:col-span-7 bg-[#060B12] border border-slate-800 rounded-xl p-4">
           <svg
+            ref={svgRef}
             viewBox="0 0 420 240"
             className="w-full h-auto"
             role="img"
-            aria-label={`Bathymetric depth chart showing contour zones down to ${maxDepth.toLocaleString()} feet for ${lake.name}`}
+            aria-label={`${lake.name} bathymetric depth chart showing contour zones down to ${maxDepth.toLocaleString()} feet`}
           >
             <defs>
               <pattern id={`grid-${lake.slug}`} width="24" height="24" patternUnits="userSpaceOnUse">

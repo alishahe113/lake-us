@@ -108,7 +108,50 @@ export const Header: React.FC<HeaderProps> = ({
               </button>
 
               {resourcesOpen && (
-                <div className="absolute top-full right-0 mt-2 w-56 bg-slate-900 border border-slate-800 rounded-xl shadow-xl py-1.5 z-50">
+                <div className="absolute top-full right-0 mt-2 w-60 bg-slate-900 border border-slate-800 rounded-xl shadow-xl py-1.5 z-50">
+                  <a
+                    href="/lake-depth-charts/"
+                    onClick={e => handleNav('/lake-depth-charts/', e)}
+                    className="w-full text-left px-4 py-2 text-xs text-cyan-300 hover:text-white hover:bg-slate-800 block font-semibold"
+                  >
+                    Lake Depth Charts &amp; Contours
+                  </a>
+                  <a
+                    href="/lakes-near-me/"
+                    onClick={e => handleNav('/lakes-near-me/', e)}
+                    className="w-full text-left px-4 py-2 text-xs text-slate-300 hover:text-white hover:bg-slate-800 block"
+                  >
+                    Lakes Near Me Finder
+                  </a>
+                  <a
+                    href="/lakes-low-water-levels/"
+                    onClick={e => handleNav('/lakes-low-water-levels/', e)}
+                    className="w-full text-left px-4 py-2 text-xs text-slate-300 hover:text-white hover:bg-slate-800 block"
+                  >
+                    Low Water Levels Tracker
+                  </a>
+                  <a
+                    href="/lake-water-temperature/"
+                    onClick={e => handleNav('/lake-water-temperature/', e)}
+                    className="w-full text-left px-4 py-2 text-xs text-slate-300 hover:text-white hover:bg-slate-800 block"
+                  >
+                    Water Temperature Map
+                  </a>
+                  <a
+                    href="/lake-water-quality/"
+                    onClick={e => handleNav('/lake-water-quality/', e)}
+                    className="w-full text-left px-4 py-2 text-xs text-slate-300 hover:text-white hover:bg-slate-800 block"
+                  >
+                    Water Clarity &amp; Quality
+                  </a>
+                  <a
+                    href="/lake-ice-on-ice-off-dates/"
+                    onClick={e => handleNav('/lake-ice-on-ice-off-dates/', e)}
+                    className="w-full text-left px-4 py-2 text-xs text-slate-300 hover:text-white hover:bg-slate-800 block"
+                  >
+                    Ice-On &amp; Ice-Out Dates
+                  </a>
+                  <div className="my-1 border-t border-slate-800" />
                   <a
                     href="/largest-lakes/"
                     onClick={e => handleNav('/largest-lakes/', e)}
@@ -221,6 +264,34 @@ export const Header: React.FC<HeaderProps> = ({
             <span>Lake Levels &amp; Map Explorer</span>
           </a>
           <a
+            href="/lake-depth-charts/"
+            onClick={e => handleNav('/lake-depth-charts/', e)}
+            className="w-full text-left py-2 px-3 rounded-lg text-cyan-300 hover:bg-slate-800 text-sm font-medium block"
+          >
+            Lake Depth Charts
+          </a>
+          <a
+            href="/lakes-near-me/"
+            onClick={e => handleNav('/lakes-near-me/', e)}
+            className="w-full text-left py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 text-sm font-medium block"
+          >
+            Lakes Near Me
+          </a>
+          <a
+            href="/lakes-low-water-levels/"
+            onClick={e => handleNav('/lakes-low-water-levels/', e)}
+            className="w-full text-left py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 text-sm font-medium block"
+          >
+            Low Water Levels
+          </a>
+          <a
+            href="/lake-water-temperature/"
+            onClick={e => handleNav('/lake-water-temperature/', e)}
+            className="w-full text-left py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 text-sm font-medium block"
+          >
+            Water Temperature Map
+          </a>
+          <a
             href="/lakes/"
             onClick={e => handleNav('/lakes/', e)}
             className="w-full text-left py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 flex items-center gap-2 text-sm font-medium"
@@ -234,7 +305,7 @@ export const Header: React.FC<HeaderProps> = ({
             className="w-full text-left py-2 px-3 rounded-lg text-slate-200 hover:bg-slate-800 flex items-center gap-2 text-sm font-medium"
           >
             <BookOpen className="w-4 h-4 text-cyan-400" />
-            <span>Water Level &amp; Wind Guides</span>
+            <span>Water Level &amp; Wind Guides (22)</span>
           </a>
           <a
             href="/glossary/"

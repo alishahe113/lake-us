@@ -61,6 +61,7 @@ export interface Lake {
     breakwaterType: string;
     primaryFetchHazard: string;
     harborNotes: string;
+    harborDetailsParagraphs?: string[];
   };
   sharedRegionNote?: string;
   usSurfaceArea?: number;

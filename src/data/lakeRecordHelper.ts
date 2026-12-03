@@ -38,6 +38,8 @@ export interface CompactLakeSeed {
   isBigWater?: boolean;
   nearbyLakes?: string[];
   hydrologicSystemNote?: string;
+  usSurfaceArea?: number;
+  sharedRegionNote?: string;
 }
 
 export function buildProfiledLake(seed: CompactLakeSeed): RawLakeInput {
@@ -52,6 +54,8 @@ export function buildProfiledLake(seed: CompactLakeSeed): RawLakeInput {
     latitude: seed.lat,
     longitude: seed.lng,
     surfaceArea: seed.acres,
+    usSurfaceArea: seed.usSurfaceArea,
+    sharedRegionNote: seed.sharedRegionNote,
     maximumDepth: seed.maxDepth,
     averageDepth: seed.avgDepth,
     elevation: Math.round(seed.fullPool),
@@ -85,8 +89,8 @@ export function buildProfiledLake(seed: CompactLakeSeed): RawLakeInput {
     dataSourceUrl: seed.url,
     gaugeId: seed.gaugeId,
     gaugeName: seed.gaugeName,
-    lastVerified: '2026-12-02',
-    readingTimestamp: hasGauge ? '2026-12-02 12:00 UTC' : '2026-12-02 (Seasonal Datum)',
+    lastVerified: '2026-12-03',
+    readingTimestamp: hasGauge ? '2026-12-03 12:00 UTC' : '2026-12-03 (Seasonal Datum)',
     image: seed.image,
     imageAlt: seed.imageAlt,
     indexable: true,

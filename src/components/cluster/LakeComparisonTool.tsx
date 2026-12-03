@@ -85,9 +85,7 @@ export const LakeComparisonTool: React.FC<LakeComparisonToolProps> = ({
                     : 'bg-slate-900 border-slate-800 text-cyan-300 hover:border-slate-700'
                 }`}
               >
-                {pair.slug === 'lake-lanier-vs-lake-hartwell'
-                  ? 'Lake Lanier vs Lake Hartwell'
-                  : 'Lake Mead vs Lake Powell'}
+                {pair.shortLabel || pair.title}
               </a>
             ))}
           </div>
@@ -361,6 +359,32 @@ export const LakeComparisonTool: React.FC<LakeComparisonToolProps> = ({
             </div>
           </div>
         </div>
+
+        {/* All 10 Dedicated Comparison Directory Pages */}
+        <section aria-labelledby="compare-directory-heading" className="bg-slate-900/50 border border-slate-800 rounded-2xl p-6 space-y-4">
+          <h2 id="compare-directory-heading" className="text-lg font-bold text-white">
+            All Head-to-Head Lake Comparison Reports ({COMPARISON_PAIRS.length})
+          </h2>
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-3 text-xs">
+            {COMPARISON_PAIRS.map(pair => (
+              <a
+                key={pair.slug}
+                href={`/compare/${pair.slug}/`}
+                onClick={e => {
+                  e.preventDefault();
+                  onNavigate(`/compare/${pair.slug}/`);
+                }}
+                className="p-4 rounded-xl bg-slate-950/70 hover:bg-slate-900 border border-slate-800 hover:border-cyan-500/50 transition-colors flex items-center justify-between gap-3"
+              >
+                <div>
+                  <div className="font-bold text-white">{pair.title}</div>
+                  <div className="text-slate-400 mt-1 line-clamp-1">{pair.description}</div>
+                </div>
+                <ArrowRight className="w-4 h-4 text-cyan-400 shrink-0" />
+              </a>
+            ))}
+          </div>
+        </section>
       </div>
     </div>
   );
